@@ -1,0 +1,4200 @@
+[
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p042",
+    "usable": true,
+    "total": 17,
+    "car": 13,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, glare at far end. Near: white car cut off at right edge, yellow-green taxi, dark SUV, white SUV, white pickup, motorcycle with rider in left lane. Mid: white car, white box truck, dark car, car in left lane, 2 motorcycles. Far: white car, tall van, 2 cars, plus 1 car seen only as headlight glare. Far-end counts are approximate."
+   },
+   {
+    "id": "p043",
+    "usable": true,
+    "total": 39,
+    "car": 10,
+    "motorcycle": 27,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Very dense, low-res queue at a stop line under an elevated road. About 27 motorcycles crowded at the crosswalk and between cars; this is a best-effort count, uncertainty about +/-5. Cars: white car, grey pickup/van, dark car in the shadow, white van, white car, blue car, plus about 4 further up. Buses: cream city bus and orange bus. Blue vehicle next to the bus counted as a car."
+   },
+   {
+    "id": "p044",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Maroon car roof cut off at the bottom edge, dark pickup, white SUV in the left carriageway, beige car, dark car far, 1 far car at the top. Motorcycles: 1 mid plus 2 far (one red). Orange/white city bus at the right curb, in traffic."
+   },
+   {
+    "id": "p045",
+    "usable": true,
+    "total": 9,
+    "car": 5,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White SUV at right; 3 motorcycles in the near/mid lanes and 1 far right; 4 small cars at the far top (2 partly cut off at the top edge). Shapes behind the trees at top-left could not be identified and were not counted."
+   },
+   {
+    "id": "p046",
+    "usable": true,
+    "total": 33,
+    "car": 16,
+    "motorcycle": 16,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Two roads. Left road: 9 cars (dark car at bottom-left, 2 white, yellow, dark, white, orange, red, white far) and about 7 motorcycles. Main road (right): about 9 motorcycles in the mid/far area, about 7 small far cars, and a large red vehicle counted as a bus. Far end is blurry, so counts there are approximate."
+   },
+   {
+    "id": "p047",
+    "usable": true,
+    "total": 11,
+    "car": 7,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Mostly empty wide road. 2 clear motorcycles mid-road plus 2 small far ones (likely motorcycles). Cars: white car with a grey car ahead, white car and red/white car in the left lane, about 3 small cars at the far end."
+   },
+   {
+    "id": "p048",
+    "usable": true,
+    "total": 4,
+    "car": 0,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Washed out and heavily compressed, but still countable. 1 clear motorcycle mid-road and about 3 small dark motorcycle shapes further up the center lanes. No cars seen. Figure on the wall at right is not a vehicle."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p000",
+    "usable": true,
+    "total": 12,
+    "car": 6,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Junction. Cars: black sedan on the left, silver sedan in the foreground, white SUV, green-yellow taxi, silver car and white SUV in the back. Motorcycles: green delivery scooter, three riders at the crosswalk, and a red-helmet rider with a blue box behind the silver sedan. Truck: blue-cab truck behind the taxi."
+   },
+   {
+    "id": "p001",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Bridge road. Cars: white car in the foreground, 2 yellow taxis, white car in the center lane, white van at the far left, plus about 4 small cars at the far end (dark, white, white, white). Motorcycles: one bottom left, one near the left taxi. The far-end cars are small and blurry."
+   },
+   {
+    "id": "p002",
+    "usable": true,
+    "total": 11,
+    "car": 7,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 1,
+    "parked": 5,
+    "notes": "Truck: pink box truck. Cars: white pickup with canopy at the right front, yellow-roofed vehicle (likely a taxi) and white car ahead in traffic, white pickup parked at the left curb, and 3 parked on the right (white van, dark car, white car). Other: tuk-tuk-like 3-wheeler parked at the left curb. Motorcycles: 2 in the lane. Not counted: a possible parked scooter on the left sidewalk (too unclear)."
+   },
+   {
+    "id": "p003",
+    "usable": true,
+    "total": 1,
+    "car": 1,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Road almost empty. One faint small car at the vanishing point (about x=270, y=155). Borderline: could be 0 if read as a shadow."
+   },
+   {
+    "id": "p004",
+    "usable": true,
+    "total": 27,
+    "car": 18,
+    "motorcycle": 8,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Main road: white van in the foreground, grey car cut off at bottom left, white car, silver car, white van, silver van, then about 8 small cars further back, plus 1 dark bus or truck in the right lane and 2 motorcycles. Frontage road under the BTS: silver sedan, grey car, 6 motorcycles (one partly cut off at the left edge), and 2 cars parked at the far left. The far cars are approximate."
+   },
+   {
+    "id": "p005",
+    "usable": true,
+    "total": 12,
+    "car": 6,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Dim, under the elevated structure. Cars: black car in the foreground, black car mid-road, dark car, car with headlights, white car, and a white car on the far road at the right. Motorcycles: 4 moving (left lane, plus a cluster near the island) and 2 parked on the left sidewalk. Not counted: headlight blurs at the far right junction, a yellow sign, a pedestrian."
+   },
+   {
+    "id": "p006",
+    "usable": true,
+    "total": 12,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: white van in the foreground, white pickup, dark SUV, white car, grey car, yellow car, dark car at the far end, and 2 motorcycles. Upper-left road: long white vehicle with blue livery (likely a bus), a white car, and a white car at the top. The bus call is uncertain."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p021",
+    "usable": true,
+    "total": 15,
+    "car": 9,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Hazy. Left carriageway: white van, red car plus silver car behind it, orange car cut off at the left edge, white car, yellow taxi, 1 motorcycle near the bus-lane marking (could be a pedestrian). Right carriageway: 3 motorcycles in the near/mid area, white car, far white car, grey car in the right lane, 2 small dark far blobs counted as motorcycles."
+   },
+   {
+    "id": "p022",
+    "usable": true,
+    "total": 14,
+    "car": 7,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Motorcycles: 2 near (one under the timestamp), 1 mid, 1 at the road text, 3 at the far crosswalk. Cars: white van in the right lane, white car near the crosswalk, white car cut off at the left edge on the other carriageway, 4 blurry cars beyond the gantry."
+   },
+   {
+    "id": "p023",
+    "usable": true,
+    "total": 27,
+    "car": 17,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Trucks: white box truck at the bottom, yellow cement mixer on the left road. Long white vehicle in the middle is a pickup with a tall cargo box (counted as a car). Left road: blue taxi, silver SUV, white pickup. Middle lane: 3 cars, 1 motorcycle. Right road: about 11 cars, near to far; the farthest 3-4 are blurry. Motorcycles: 3 near and 4 mid/far on the right road."
+   },
+   {
+    "id": "p024",
+    "usable": true,
+    "total": 23,
+    "car": 18,
+    "motorcycle": 3,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Main road: white van cut off at the bottom, yellow-green taxi, about 8 cars and 2 motorcycles ahead, and a bus-like large vehicle at the far end. White car among the trees at the right is off the road (parked). Left road: red bus seen from behind (partly hidden by a tree), grey car, dark car, motorcycle at the left edge, dark car, and about 4 far cars in a blurry cluster."
+   },
+   {
+    "id": "p025",
+    "usable": true,
+    "total": 3,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Rainy, quiet street. White car stopped at the right curb by people (parked), black motorcycle parked by the shops, red motorcycle cut off at the right edge. Pedestrians not counted."
+   },
+   {
+    "id": "p026",
+    "usable": true,
+    "total": 15,
+    "car": 7,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Intersection with a red crosswalk. Cars: blue SUV at the left, white SUV, maroon SUV, grey car, white car, dark car far away, white car at the far right. Motorcycles: 1 cut off at the left edge, 1 with a rider at the left crosswalk, 1 with two riders, 2 red scooters, and 3 more riders mid/far."
+   },
+   {
+    "id": "p027",
+    "usable": true,
+    "total": 5,
+    "car": 5,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Silver pickup in the near right, white sedan, dark SUV, red car, small far car at the left. A dark reddish shape at the bottom-right edge could not be identified and was not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p042",
+    "usable": true,
+    "total": 16,
+    "car": 12,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy view of a street at dusk. Nearby: motorcycle in the left lane, pickup, white car, white SUV, dark sedan, yellow-green taxi, and a white car cut off at the right edge. White box truck. Farther back: pink sedan, white van or minibus behind it, 2 motorcycles, a dark car behind the pickup, and 3 white cars in the distance. Far-off headlights not counted."
+   },
+   {
+    "id": "p043",
+    "usable": true,
+    "total": 35,
+    "car": 11,
+    "motorcycle": 22,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense queue under the flyover. Buses: yellow/white and orange. About 22 motorcycles bunched at the stop line, too packed and blurry to count exactly. Cars include vans, a blue vehicle, and 1 car on the flyover deck. Shapes under the flyover at bottom left are probably pedestrians, not counted."
+   },
+   {
+    "id": "p044",
+    "usable": true,
+    "total": 12,
+    "car": 8,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red/orange bus. White pickup on the left road. Yellowish car, gray pickup, 2 dark cars, and 2 faint far cars. Maroon car roof cut off at the bottom edge. 3 motorcycles."
+   },
+   {
+    "id": "p045",
+    "usable": true,
+    "total": 11,
+    "car": 6,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 0,
+    "notes": "Main road: white SUV, 2 dark cars, white car at the top, 4 motorcycles, and a narrow dark vehicle that looks like a tuk-tuk. Also 2 likely cars, partly hidden, on a side road behind the trees at left (unsure)."
+   },
+   {
+    "id": "p046",
+    "usable": true,
+    "total": 32,
+    "car": 16,
+    "motorcycle": 15,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Left parallel road: queue of 10 cars (white, yellow, dark, orange, red) and 7 motorcycles, including 1 at the left edge. Main road far end: about 8 motorcycles, 5 white cars, and a red cluster read as a red bus plus a red car."
+   },
+   {
+    "id": "p047",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Mostly empty road. 2 white cars close together in the left lane, a white car in the middle, 3 small far cars, and 4 motorcycles (2 near, 2 small at mid-distance)."
+   },
+   {
+    "id": "p048",
+    "usable": true,
+    "total": 6,
+    "car": 0,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Nearly empty road. 6 small motorcycles in the distance. Figure by the wall at right is a pedestrian, not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p021",
+    "usable": true,
+    "total": 14,
+    "car": 10,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Hazy. Left (oncoming) road: white van, red car, grey pickup, white car, yellow taxi, orange car cut off at the left edge, 1 motorcycle. Right road: white car plus 3 faint far cars, 3 motorcycles in the centre lanes."
+   },
+   {
+    "id": "p022",
+    "usable": true,
+    "total": 12,
+    "car": 6,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White van and white car on the right, 3 far cars past the gantry, white car on the left frontage road behind trees. 6 motorcycles: 2 at the crosswalk, 1 just past it, 1 mid-road, a yellow one lower right, 1 at bottom left under the timestamp."
+   },
+   {
+    "id": "p023",
+    "usable": true,
+    "total": 25,
+    "car": 16,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense divided road. Left carriageway: cement mixer truck, blue taxi, white pickup, white SUV, 4 cars further up, 1 motorcycle. Right carriageway: white box truck at the bottom, white van, 8 more cars, 6 motorcycles. Far vanishing-point blur not counted."
+   },
+   {
+    "id": "p024",
+    "usable": true,
+    "total": 21,
+    "car": 16,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Near side: yellow-green taxi, grey car, white van, white van cut off at the bottom, 5 cars further back, 2 motorcycles. Left road: red city bus (rear view), 2 grey cars, 4 far cars, 2 motorcycles (one at the left edge). White car parked behind trees on the right."
+   },
+   {
+    "id": "p025",
+    "usable": true,
+    "total": 3,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Rainy, almost empty street. White car stopped at the right curb by pedestrians, not counted as parked. 2 motorcycles parked at the right roadside/shop front, one cut off at the right edge."
+   },
+   {
+    "id": "p026",
+    "usable": true,
+    "total": 16,
+    "car": 7,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Junction with a red crosswalk. Cars: dark SUV at the left curb, white SUV, maroon car, grey car, white car, dark car, white car at far right. Motorcycles: 9, including one with 2 riders and one partly visible at the bottom-left edge."
+   },
+   {
+    "id": "p027",
+    "usable": true,
+    "total": 6,
+    "car": 6,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Silver pickup lower right, white sedan, dark SUV, red car, and 2 small far cars (dark, plus a white one ahead of it)."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p035",
+    "usable": true,
+    "total": 33,
+    "car": 26,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 7,
+    "notes": "Dense multi-lane main road. Near: pickup, white car, white SUV. Mid/far queue in 3 lanes (about 5 cars per lane) plus a white box truck in the middle lane, and 3 motorcycles weaving between lanes. Left parallel road: 1 dark car and 2 motorcycles. Right frontage road: about 5 cars parked along the shopfronts, plus a white car near the median, a parked small box truck and a parked white minivan. Far horizon blobs above y~80 not counted. A yellow-clad figure on the right road was treated as a person."
+   },
+   {
+    "id": "p036",
+    "usable": true,
+    "total": 2,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Foggy/hazy frame. One clear white car mid-road, plus a faint white car far up the road (~308,28). A small blob at ~(355,40) might be a motorcycle but is too faint to count."
+   },
+   {
+    "id": "p037",
+    "usable": true,
+    "total": 11,
+    "car": 10,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: silver car, far dark car with headlights, white car partly behind a tree, white van (minibus), and 1 motorcycle (rider in blue raincoat) at the bottom. Left road behind the BTS pillar: 4 cars near the top and 2 white cars lower left (one partly hidden by a tree). An ambiguous dark object at the right curb (~393,195) was not counted."
+   },
+   {
+    "id": "p038",
+    "usable": true,
+    "total": 8,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "2 white vans, 2 yellow-green taxis, 1 orange taxi cut off at the right edge, 1 dark car cut off at the top edge; 2 motorcycles with riders (red scooter at the bottom, one mid-road). The right-lane vehicles look queued in traffic, not clearly parked."
+   },
+   {
+    "id": "p039",
+    "usable": true,
+    "total": 32,
+    "car": 25,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road (right): 7 cars and 4 motorcycles. Left road (heavy jam beyond the BTS pillar): about 18 cars (minivan, white car, dark sedans, black SUV, blue car, red/pink cars, vans, one partial at the left edge), 2 white box trucks and 1 motorcycle. A tall roofed structure above the box truck was not counted (it may be a shelter or part of the truck)."
+   },
+   {
+    "id": "p040",
+    "usable": true,
+    "total": 11,
+    "car": 4,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Silver pickup with a covered load, white BMW SUV, white SUV at the left beside the pillar, white/yellow van on the left road at the edge. 7 motorcycles with riders. A dark sliver cut off at the top edge was not counted. Pedestrians on the sidewalk not counted."
+   },
+   {
+    "id": "p041",
+    "usable": true,
+    "total": 19,
+    "car": 15,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Queue stopped at a crosswalk: white pickup, dark car beside it, dark SUV, white SUV, grey car, and about 7 more cars/vans queued behind; 4 motorcycles (3 near the front of the queue, 1 further back). Opposite/left lane: 2 cars. 1 dark car parked on the left roadside. The far queue is dense, so the count there is approximate."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p035",
+    "usable": true,
+    "total": 29,
+    "car": 25,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 7,
+    "notes": "Main road, near to far. Near: gray pickup, white car, white SUV. Mid: white box truck, white cars to the left and right of it, a dark car, and a white car ahead. Far: a dense queue of about 9 small white or dark cars plus 1 motorcycle (the far end is blurry, so this part is approximate). Left frontage road: 1 dark car and 1 motorcycle. Right shop-row road: 6 white cars along the shops and roadside, plus a white box truck and a white SUV/van next to the building. 7 of these are counted as parked. A yellow figure near the shop-row cars is not counted."
+   },
+   {
+    "id": "p036",
+    "usable": true,
+    "total": 3,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Heavy haze/fog. One white car in the center lane. One faint car at the far top center (~x310,y28). One small rider on a motorcycle at far top (~x355,y38). The person on the left sidewalk is not counted."
+   },
+   {
+    "id": "p037",
+    "usable": true,
+    "total": 12,
+    "car": 11,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: motorcycle with a rider in a blue raincoat at the bottom; white Commuter van (counted as car) in the curb lane, with a white car behind it; dark SUV by the tree; silver car in the left lane; dark car coming out from under the overpass. Left road behind the pillar: 6 cars (2 white at the top near the overpass, 1 white, 1 dark, 1 white at the left edge, 1 white partly hidden by the tree)."
+   },
+   {
+    "id": "p038",
+    "usable": true,
+    "total": 8,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "2 motorcycles with riders (red bike near, one far). 2 white vans and 2 yellow-green taxis queued in the right lanes, an orange car cut off at the right edge, and a dark car at the very top behind the van. They look queued rather than clearly parked."
+   },
+   {
+    "id": "p039",
+    "usable": true,
+    "total": 32,
+    "car": 26,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road on the right: 2 near cars, 2 silver cars mid, 2 white cars far, a white van far, and 1 more far white car; 3 motorcycles. Left road, in a jam beyond the BTS pillar: Alphard, white car, dark car, a car cut off at the left edge, a white car behind the pillar, dark car, dark SUV, silver car, then blue, silver, white van, red, white and 4 dark/white cars further up, plus 1 far car; 3 white box trucks in the far queue. The far queue is dense and partly approximate."
+   },
+   {
+    "id": "p040",
+    "usable": true,
+    "total": 11,
+    "car": 4,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Silver pickup with a covered bed near the bottom; 7 motorcycles with riders, spread from near to the top edge; white BMW SUV in the right lane; white SUV and a yellow/blue-marked van on the left road beyond the pillar. Pedestrians on the right sidewalk are not counted."
+   },
+   {
+    "id": "p041",
+    "usable": true,
+    "total": 17,
+    "car": 14,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "White pickup near the crosswalk, with a dark SUV behind it. Queue: dark SUV, silver car, dark car, light car, dark car, then white cars x4 and 2 more white cars further up the road. 3 motorcycles with riders (dark rider on the right, 2 green/white riders on the left). 1 dark car parked on the left roadside area (~x268,y213)."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p028",
+    "usable": true,
+    "total": 23,
+    "car": 21,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Main road: 7 clear near cars (red, white, pink-white, blue, silver, dark, white) plus about 11 farther cars stacked in 3 lanes; the far blur beyond that was not counted. Opposite road: white SUV, 2 cars, 1 motorcycle rider. 1 motorcycle parked on the right sidewalk."
+   },
+   {
+    "id": "p029",
+    "usable": true,
+    "total": 36,
+    "car": 32,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Heavy jam. Left lane: 5 near cars plus about 4 far. Middle lane: 3 cars, white box truck, about 6 far cars. Right lane: 3 cars, red bus, about 3 far cars, 2 motorcycles. Left road under the BTS: 3 near cars plus about 3 behind the pillar. Right forecourt: dark pickup and white car, both parked. Far counts are approximate."
+   },
+   {
+    "id": "p030",
+    "usable": true,
+    "total": 34,
+    "car": 23,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 5,
+    "other": 0,
+    "parked": 8,
+    "notes": "Near road: pickup, 2 dark cars, white car, yellow taxi, dark van, blue van, 2 far cars, grey minivan by the median, big lorry, 5 motorcycles. Upper road past the median: 3 white box trucks, 3 cars. Right of the bridge pillar: white box truck plus about 10 cars and 1 motorcycle. 8 of those (the angled red, green and teal cars, etc.) look parked."
+   },
+   {
+    "id": "p031",
+    "usable": true,
+    "total": 12,
+    "car": 10,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: white-red van, white car, yellow car, 3 more cars plus about 2 far ones, 2 motorcycles. A white van turning in from the right service road. 1 white car on the left road under the expressway. The colorful shapes under the expressway are signage, not counted."
+   },
+   {
+    "id": "p032",
+    "usable": true,
+    "total": 13,
+    "car": 13,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Light traffic. Near: white car on the left, white pickup in front. Mid: yellow taxi, white car. About 9 small far cars, blurry, so that part is approximate. No vehicles under the BTS on the left."
+   },
+   {
+    "id": "p033",
+    "usable": true,
+    "total": 17,
+    "car": 5,
+    "motorcycle": 12,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Left road (going away): 8 motorcycles (some with passengers, counted once), yellow taxi, dark red car, far yellow taxi, 1 far car. Right road (oncoming): 4 motorcycles, 1 car. A few tiny far specks were not counted."
+   },
+   {
+    "id": "p034",
+    "usable": true,
+    "total": 38,
+    "car": 22,
+    "motorcycle": 15,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Busy junction. Foreground: dark sedan, silver sedan, partial white cars at the left, bottom and bottom-right edges, many motorcycles (incl. yellow scooter). Middle: white pickup, silver car, white sedan, white cars, dark SUV by the building (probably parked). Back of the queue: white van, white Toyota, yellow taxi, silver and white cars, red bus, 3 motorcycles on the left lane."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p000",
+    "usable": true,
+    "total": 12,
+    "car": 7,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Junction/bridge approach. Cars: dark sedan near left, silver sedan near right, white pickup/SUV, yellow-green taxi, grey car, white car, and a dark car partly hidden between grey and white car. Truck with roof marker lights behind the taxi. Motorcycles: green rider, dark motorcycle on left, white scooter with pillion counted once, red-helmet rider beside the silver sedan."
+   },
+   {
+    "id": "p001",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Hazy far area. Near: white car centre lane, motorcycle on left lane. Far: 2 yellow taxis, white car, white van, a dark car behind the white car, 3 small white cars in the far right lanes. 1 far motorcycle on the left. Excluded a few tiny blobs at the vanishing point and a figure by the right curb."
+   },
+   {
+    "id": "p002",
+    "usable": true,
+    "total": 11,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 1,
+    "parked": 5,
+    "notes": "Rainy street. White pickup with canopy at the right curb, bottom right (parked). 2 moving motorcycles. Pink box truck and a yellow-topped truck behind it. Far white car and dark car in the lanes. Parked on the right: a white canopied vehicle and a white car further up. Parked on the left: a white vehicle, plus a tuk-tuk/cart at the left curb (other). The red figure at the barrier is a pedestrian."
+   },
+   {
+    "id": "p003",
+    "usable": true,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Clear daytime frame with an empty road. The faint dark band far up the road is a shadow, not a vehicle."
+   },
+   {
+    "id": "p004",
+    "usable": true,
+    "total": 29,
+    "car": 21,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Main road (right of median): white minibus van near, grey car cut off at the bottom left, white car, silver car, 2 white vans, a dark box truck, then a queue of about 8 more cars (white, dark, pink) up to the vanishing point. 1 motorcycle at the bottom centre and 1 between the far lanes. Frontage road under the BTS: silver car, a grey car on the service road, a dark vehicle cut off at the left edge, 5 motorcycles. 3 cars parked under the BTS on the left. The BTS structure is not counted."
+   },
+   {
+    "id": "p005",
+    "usable": true,
+    "total": 14,
+    "car": 8,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Dim, overcast. Cars: dark car near, dark car mid, dark green car far, dark car with headlights, white car, white car on the far right road, and 2 vehicles shown only by headlight clusters behind the pillar on the right. Motorcycles: one with a red tail light far left, 3 in the cluster by the crosswalk, and 2 parked by the left sidewalk. The pedestrian on the crosswalk, the yellow sign and the green billboard are not counted."
+   },
+   {
+    "id": "p006",
+    "usable": true,
+    "total": 10,
+    "car": 8,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Expressway-style road. White Commuter van, white pickup, dark SUV, white car, dark car, yellow taxi at the far end. 2 motorcycles in the right lane. On the parallel road at top left: a white car/van and a blue car. The road on the right is empty."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p014",
+    "usable": true,
+    "total": 13,
+    "car": 12,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Interchange with elevated expressways. Left (outbound) carriageway: blue box truck plus 3 small cars far back. Right carriageway: 4 far cars, plus a car mid-road, a white van and a silver car in the foreground. 2 cars on the curved overpass. A blurry yard of parked vehicles at upper left is not counted because no single vehicle can be made out. The blue box vehicle could be a bus."
+   },
+   {
+    "id": "p015",
+    "usable": true,
+    "total": 33,
+    "car": 21,
+    "motorcycle": 10,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 4,
+    "notes": "Busy shophouse street with a gantry blocking the lower middle. Parked: silver SUV and dark SUV at the left curb, a dark car under the shop awning, and 1 motorcycle at the curb. Near: white box truck roof, white pickup, silver pickup, white van under the gantry. Middle: tall dark-blue goods vehicle (truck), white car, blue car, silver car, dark SUV, white car at right. The far queue of about 6-8 cars is very blurry, so counts there are approximate. About 10 motorcycles, some showing only riders' heads above the gantry."
+   },
+   {
+    "id": "p016",
+    "usable": true,
+    "total": 19,
+    "car": 18,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Queue in 3 lanes. Left lane: 2 white SUVs, 2 silver cars, 2 far white cars. Middle lane: grey Mercedes SUV, red car, dark car, white car, 2 far cars. Right lane: black SUV and 3 cars ahead. Opposite road: 1 white car partly hidden by the camera housing. 1 motorcycle filtering between lanes. 1 car looks parked in the forecourt at far left, but this is low confidence."
+   },
+   {
+    "id": "p017",
+    "usable": true,
+    "total": 18,
+    "car": 2,
+    "motorcycle": 16,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Intersection made up mostly of motorcycles. 5 motorcycles turning in the foreground and middle (one at the right edge carries 2 riders). About 7 in the far lanes. 1 at the right curb plus 1 far along the right curb (low confidence). 3 at the left corner near the crosswalk, apparently a waiting motorcycle-taxi group, 2 of them counted as parked. 1 dark car in the far lane plus 1 dark car at the top edge. Pedestrians not counted."
+   },
+   {
+    "id": "p018",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy evening, close-up of 3-4 lanes. Top: partial car at top-left, silver car, dark car, white car. Middle: dark sedan at left, white Audi SUV in the centre. Bottom: silver car, white car at right, partial white car at bottom-left. 2 motorcycles: a rider in green rain gear near the right curb and a rider between the left-lane cars. The dark plate on the road is not a vehicle."
+   },
+   {
+    "id": "p019",
+    "usable": true,
+    "total": 45,
+    "car": 22,
+    "motorcycle": 21,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Under an elevated structure with heavy queueing. A large cluster of about 13 motorcycles waits at the stop line, too dense to separate individually, so that count is approximate. 3 more motorcycles in the left lanes, 3 in the foreground, a blue scooter with a rider stopped at the left curb, and 1 parked at the far left edge. Cars: white SUV, blue box-canopy pickup at right, partial white car bottom-right, and about 19 cars queued at mid and far distance (approximate). A tall red/orange vehicle far back is probably a bus. A large white vehicle far back is counted as a truck."
+   },
+   {
+    "id": "p020",
+    "usable": true,
+    "total": 27,
+    "car": 23,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Top-down view of a jammed multi-lane road. Leftmost lane: partial red car plus 2 dark vehicles (low-moderate confidence). Next lane: 5 cars (2 yellow taxis, a silver car, a black car, a far car) plus a white box truck at bottom-left. Centre lane: 6 cars including a blue car, a yellow taxi and a big yellow taxi at the bottom. Next lane: 5 cars (3 far, a black car, a white SUV at the bottom). Right lane: green taxi, grey car, white pickup/van, black car at bottom-right. A dark-box truck with a white cab. 2 motorcycles: 1 between lanes at the bottom, 1 near the right curb."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p056",
+    "usable": true,
+    "total": 18,
+    "car": 11,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Black SUV and white sedan front-left, silver pickup, blue and red cars, city bus, about 6 cars further back. 6 motorcycles, including one partly cut off at the bottom edge."
+   },
+   {
+    "id": "p057",
+    "usable": true,
+    "total": 11,
+    "car": 10,
+    "motorcycle": 0,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Coach/bus in the right lane, silver and black SUVs, white car at the right edge, grey car at the bottom, white car beside the bus, about 4 cars further back."
+   },
+   {
+    "id": "p058",
+    "usable": true,
+    "total": 7,
+    "car": 3,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Yellow taxi at the bottom. White pickup and dark car parked on the right. 2 motorcycles in mid-frame plus 2 small ones at the top."
+   },
+   {
+    "id": "p059",
+    "usable": true,
+    "total": 12,
+    "car": 8,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wet road. White sedan, black SUV on the right, white box truck, several red/white cars further back, 3 motorcycles."
+   },
+   {
+    "id": "p060",
+    "usable": true,
+    "total": 14,
+    "car": 11,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "3 dark SUVs in the left lanes, white car with a motorcycle on the right, about 7 cars far back. One motorcycle near the left sidewalk."
+   },
+   {
+    "id": "p061",
+    "usable": true,
+    "total": 13,
+    "car": 6,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Black pickup, white van left, white van and dark SUV on the right, 2 cars far. Moving motorcycles plus 2 parked bikes at the roadside."
+   },
+   {
+    "id": "p062",
+    "usable": true,
+    "total": 34,
+    "car": 28,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 2,
+    "other": 1,
+    "parked": 2,
+    "notes": "Dense jam over several lanes. Many pickups and cars, 2 trucks far back, a possible tuk-tuk mid-frame, 3 motorcycles. The far-back count is approximate."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p063",
+    "usable": true,
+    "total": 26,
+    "car": 17,
+    "motorcycle": 2,
+    "bus": 6,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Wide intersection under BTS; blue city bus centre, red buses far and close bottom-right, taxis left, many cars right of roundabout; parked motorcycle right"
+   },
+   {
+    "id": "p064",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Dusk street; queue of cars along curb, white truck and cars parked on right, motorcycle bottom"
+   },
+   {
+    "id": "p065",
+    "usable": true,
+    "total": 16,
+    "car": 12,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 1,
+    "notes": "Pickups, pink taxis, yellow taxi, small white truck; grey van parked right"
+   },
+   {
+    "id": "p066",
+    "usable": true,
+    "total": 8,
+    "car": 5,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "White pickup left, blue box truck, motorcycles, cars on right lane"
+   },
+   {
+    "id": "p067",
+    "usable": true,
+    "total": 19,
+    "car": 15,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "White box truck centre, another truck behind, many cars queued far under overpass"
+   },
+   {
+    "id": "p068",
+    "usable": true,
+    "total": 13,
+    "car": 7,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Cluster of motorcycles bottom left, two motorcycles crossing, cars far"
+   },
+   {
+    "id": "p069",
+    "usable": true,
+    "total": 2,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Black SUV and one motorcycle at top"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p077",
+    "usable": true,
+    "total": 15,
+    "car": 7,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Busy junction under BTS. Yellow taxi, white SUV, yellow car and several cars in back queue; motorcycle cluster bottom-right plus 2 at bottom center and 1 moving right; partial truck at right edge. Background is blurry."
+   },
+   {
+    "id": "p078",
+    "usable": true,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Empty elevated expressway, no vehicles."
+   },
+   {
+    "id": "p079",
+    "usable": true,
+    "total": 9,
+    "car": 7,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Wet road. 2 white vans, white SUV and white car at bottom, far car; truck at far end; 1 motorcycle; 2 cars parked on right side."
+   },
+   {
+    "id": "p080",
+    "usable": true,
+    "total": 11,
+    "car": 7,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Black car foreground, white sedan, red car, dark SUV, several far cars, white truck, 3 motorcycles."
+   },
+   {
+    "id": "p081",
+    "usable": true,
+    "total": 3,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Motorcycle with rider, dark SUV, red car partly cut off at right edge."
+   },
+   {
+    "id": "p082",
+    "usable": true,
+    "total": 18,
+    "car": 13,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Black sedan foreground, several SUVs and cars at junction, white bus at right background, motorcycles; 3 cars parked on left side."
+   },
+   {
+    "id": "p083",
+    "usable": true,
+    "total": 14,
+    "car": 14,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, dim expressway. Cars on left deck including pickup cut off at edge, queue of cars in middle lower road with headlights, red car at bottom, one car on right deck. Far headlights not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p077",
+    "usable": true,
+    "total": 13,
+    "car": 7,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Under elevated rail junction; far cluster blurry (yellow taxi, white SUV, several cars); motorcycles queued at bottom right and bottom center"
+   },
+   {
+    "id": "p078",
+    "usable": true,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Empty elevated expressway, no vehicles"
+   },
+   {
+    "id": "p079",
+    "usable": true,
+    "total": 11,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Rainy junction; 2 white vans, 2 white cars near, box truck far, red bus far right, 2 cars parked behind right fence"
+   },
+   {
+    "id": "p080",
+    "usable": true,
+    "total": 11,
+    "car": 7,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Black, white, red cars near; white truck and several cars far; 3 motorcycles"
+   },
+   {
+    "id": "p081",
+    "usable": true,
+    "total": 3,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "One motorcycle on crosswalk, dark SUV, red car cut off at right edge"
+   },
+   {
+    "id": "p082",
+    "usable": true,
+    "total": 22,
+    "car": 16,
+    "motorcycle": 5,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Ratchadamnoen Nok junction; many cars far, white bus right, parked cars on left side"
+   },
+   {
+    "id": "p083",
+    "usable": true,
+    "total": 16,
+    "car": 14,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy flyover; queue on center lower road hard to separate, counted by headlight pairs; pickup cut off left, dark vehicle cut off right"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p084",
+    "usable": true,
+    "total": 11,
+    "car": 8,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 6,
+    "notes": "Orange city bus; parked row of white SUV, black sedan, 2 dark SUVs plus 2 red motorcycles on left curb; 4 more cars further up"
+   },
+   {
+    "id": "p085",
+    "usable": true,
+    "total": 30,
+    "car": 21,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy junction; many cars incl. 2 yellow taxis, motorcycle cluster waiting at right"
+   },
+   {
+    "id": "p086",
+    "usable": true,
+    "total": 35,
+    "car": 13,
+    "motorcycle": 20,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "White SUV turning, long line of motorcycles crossing, dense queue of cars and motorcycles behind; far traffic approximate"
+   },
+   {
+    "id": "p087",
+    "usable": true,
+    "total": 12,
+    "car": 5,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White sedan, cluster of ~4 motorcycles at left edge, yellow bus and cars in background"
+   },
+   {
+    "id": "p088",
+    "usable": true,
+    "total": 26,
+    "car": 16,
+    "motorcycle": 8,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Junction under BTS; red bus, taxis partly cut off at edges; far cars small"
+   },
+   {
+    "id": "p089",
+    "usable": true,
+    "total": 6,
+    "car": 3,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Rainy, lens smudge; silver minivan, car top-left, car cut off right edge; parked motorcycles near sidewalk"
+   },
+   {
+    "id": "p090",
+    "usable": true,
+    "total": 7,
+    "car": 7,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Heavy compression artifacts; counts low-confidence, mostly cars parked left and distant traffic"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p014",
+    "usable": true,
+    "total": 13,
+    "car": 12,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Elevated expressway, light traffic; blue truck on left ramp, small far cars on overpasses"
+   },
+   {
+    "id": "p015",
+    "usable": true,
+    "total": 31,
+    "car": 19,
+    "motorcycle": 10,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 4,
+    "notes": "Busy shophouse street, camera housing occludes centre; white box truck bottom-left, blue goods vehicle mid; parked cars/motorbike on left curb"
+   },
+   {
+    "id": "p016",
+    "usable": true,
+    "total": 17,
+    "car": 17,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Queue of cars on multi-lane road, all cars"
+   },
+   {
+    "id": "p017",
+    "usable": true,
+    "total": 16,
+    "car": 1,
+    "motorcycle": 15,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Intersection dominated by motorcycles; one car far"
+   },
+   {
+    "id": "p018",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy evening close-up, dense cars, two motorcycles"
+   },
+   {
+    "id": "p019",
+    "usable": true,
+    "total": 37,
+    "car": 15,
+    "motorcycle": 19,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 2,
+    "notes": "Under elevated structure; large motorcycle cluster at stop line, far section dense and hard to separate"
+   },
+   {
+    "id": "p020",
+    "usable": true,
+    "total": 27,
+    "car": 23,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Congested multi-lane road, many yellow-green taxis; white truck bottom-left, covered pickup truck mid-right"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p070",
+    "usable": true,
+    "total": 5,
+    "car": 4,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 1,
+    "notes": "Silver pickup and silver sedan near left, partial car at right edge, red car at top center, small tuk-tuk/vehicle parked by stall at top left"
+   },
+   {
+    "id": "p071",
+    "usable": true,
+    "total": 26,
+    "car": 17,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 15,
+    "notes": "About 10 cars parked in lot at left, 1 car on left road, about 6 cars on far road (3 parked at curb), 2 motorcycles at lot crosswalk, 2 on left road, 1 bottom center, 2 parked at right curb, 2 small far. Far-field counts approximate due to low resolution"
+   },
+   {
+    "id": "p072",
+    "usable": true,
+    "total": 6,
+    "car": 6,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Black SUV on crosswalk, white car at bottom foreground, 4 cars far right incl. yellow taxi near curb"
+   },
+   {
+    "id": "p073",
+    "usable": true,
+    "total": 4,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Red Coca-Cola delivery truck parked at curb, scooter parked on sidewalk, blue bus at right, white parked vehicle roof behind at top left (uncertain)"
+   },
+   {
+    "id": "p074",
+    "usable": true,
+    "total": 5,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 2,
+    "parked": 0,
+    "notes": "Silver minivan, white SUV, cyclist on right (bicycle), blurred motorcycle rider at left, partial tuk-tuk-like vehicle at top right edge. Rainy"
+   },
+   {
+    "id": "p075",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1,
+    "other": 1,
+    "parked": 3,
+    "notes": "Orange bus, dark car, white pickup, red car, dark box truck, motorcycle, loaded cart/tuk-tuk at right; 2 parked cars far left plus one more dark car"
+   },
+   {
+    "id": "p076",
+    "usable": true,
+    "total": 19,
+    "car": 14,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red city bus at left, dense queue of cars under elevated road (white Mirage, white SUV, white car, black car, many behind), white car at right edge, motorcycles weaving between lanes. Far queue approximate"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p049",
+    "usable": true,
+    "total": 16,
+    "car": 10,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 5,
+    "notes": "Main road 4 cars + ~5 motorcycles; side lot on right with parked white/red/gray/dark cars, a dark vehicle near clinic and a motorcycle on frontage road"
+   },
+   {
+    "id": "p050",
+    "usable": true,
+    "total": 18,
+    "car": 16,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "White box truck near left; dense far traffic counted approximately car by car; one motorcycle mid-left"
+   },
+   {
+    "id": "p051",
+    "usable": true,
+    "total": 15,
+    "car": 3,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Many motorcycles far up the road; white small box truck far; tarp-covered car and red motorcycle parked on right; rider on crosswalk bottom right"
+   },
+   {
+    "id": "p052",
+    "usable": true,
+    "total": 6,
+    "car": 3,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "3 motorcycles on main road, white car far; dark pickup and white car on left side road"
+   },
+   {
+    "id": "p053",
+    "usable": true,
+    "total": 19,
+    "car": 12,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road 5 clear cars + ~5 far, several motorcycles; left road has white pickup, green-yellow taxi and 2 motorcycles"
+   },
+   {
+    "id": "p054",
+    "usable": true,
+    "total": 15,
+    "car": 13,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Near car cut off at bottom; white van, gray car, far traffic ~10 cars; white truck stopped at right side; one motorcycle"
+   },
+   {
+    "id": "p055",
+    "usable": true,
+    "total": 9,
+    "car": 3,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 6,
+    "notes": "Quiet road; covered car and ~4 motorcycles parked on left sidewalk; pushcart on right; far vehicles at top; pedestrian not counted"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p049",
+    "usable": true,
+    "total": 15,
+    "car": 10,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 6,
+    "notes": "Road: 4 cars (3 in a row mid-distance plus white car near), about 5 motorcycles far up the road. 6 cars parked along the right frontage by the building."
+   },
+   {
+    "id": "p050",
+    "usable": true,
+    "total": 19,
+    "car": 16,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense inbound traffic. White box truck, black SUV, white car near, about 8 mid-distance cars, about 6 far cars, 2 motorcycles. The far cars are hard to separate."
+   },
+   {
+    "id": "p051",
+    "usable": true,
+    "total": 16,
+    "car": 6,
+    "motorcycle": 10,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "White car, grey car, white van, far car. About 8 motorcycles up the road, 1 at bottom right. Parked: blue-covered car, white car and a red motorcycle on the right sidewalk."
+   },
+   {
+    "id": "p052",
+    "usable": true,
+    "total": 7,
+    "car": 4,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "3 motorcycles on the main road, white car and a dark far car at the top. Dark pickup and white car on the left frontage road."
+   },
+   {
+    "id": "p053",
+    "usable": true,
+    "total": 18,
+    "car": 12,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: black, grey, dark, white pickup, red and about 5 far cars, plus 4 motorcycles. Left road: green-yellow taxi, white pickup and 2 motorcycles."
+   },
+   {
+    "id": "p054",
+    "usable": true,
+    "total": 16,
+    "car": 13,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "White van, grey car, black car cut off at the bottom, about 10 far cars. White truck on the right lane far away, 2 motorcycles. Person in red at the curb not counted."
+   },
+   {
+    "id": "p055",
+    "usable": true,
+    "total": 8,
+    "car": 3,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 5,
+    "notes": "Mostly empty road. 2 far cars, 1 far motorcycle (uncertain). Parked: white car and about 3 motorcycles on the left sidewalk, plus a flatbed cart on the right."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p063",
+    "usable": true,
+    "total": 24,
+    "car": 17,
+    "motorcycle": 1,
+    "bus": 3,
+    "truck": 3,
+    "other": 0,
+    "parked": 4,
+    "notes": "Big BTS intersection. Near: 1 motorcycle, white box truck, dark van, 2 yellow taxis, blue city bus. Mid/far: dark lorry, dark bus, red bus, red truck under BTS, plus several white/dark cars. Right: cars in the lot by the kiosk and along the building, some of them parked. Far-left distant cluster counted only where a car could be made out."
+   },
+   {
+    "id": "p064",
+    "usable": true,
+    "total": 14,
+    "car": 12,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 8,
+    "notes": "Dusk, dim. Helmeted rider at the bottom edge counted as a motorcycle. Row of cars parked along the left curb (about 5). Right curb has a white box truck and parked cars. Far headlights counted only where a car was visible."
+   },
+   {
+    "id": "p065",
+    "usable": true,
+    "total": 18,
+    "car": 13,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 4,
+    "notes": "Red and pink cars near, white pickups, a white truck ahead, a taxi, a grey van parked on the right, a white SUV, 3 motorcycles, a far yellowish truck, a few far cars."
+   },
+   {
+    "id": "p066",
+    "usable": true,
+    "total": 8,
+    "car": 5,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "White pickup at near left, blue lorry far, 2 motorcycles, silver, white and dark cars on the right, yellow car far."
+   },
+   {
+    "id": "p067",
+    "usable": true,
+    "total": 21,
+    "car": 14,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Under-BTS junction. White box pickup and grey box pickup counted as trucks. Several white sedans. Queue at the far stop line includes about 4 motorcycles. Motorcycle at bottom-left counted. The orange item at the left is a cart/sign and was not counted."
+   },
+   {
+    "id": "p068",
+    "usable": true,
+    "total": 13,
+    "car": 7,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "3 motorcycles at near-left corner, 2 crossing/far motorcycles, 1 parked motorcycle by the shops. Cars: white pickups, sedans, a dark red car. Silver and dark cars parked at the right curb."
+   },
+   {
+    "id": "p069",
+    "usable": true,
+    "total": 2,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Quiet road. Only a dark SUV and a motorcycle with rider at the top."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p070",
+    "usable": true,
+    "total": 5,
+    "car": 4,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 1,
+    "notes": "Silver pickup, silver sedan behind it, car cut off at right edge, red car at far top; tuk-tuk/cart rear at top-left by roadside (counted as other, parked)."
+   },
+   {
+    "id": "p071",
+    "usable": true,
+    "total": 27,
+    "car": 20,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 6,
+    "notes": "Wide junction view. About 11 cars queued in left approach plus white car at left edge; white van and dark car on main street; about 4 cars parked along right curb and 2 far away. Motorcycles: 2 at left stop line, 2 lower-left, 1 moving bottom-center, 2 parked by the shops. Far counts are approximate because of low resolution."
+   },
+   {
+    "id": "p072",
+    "usable": true,
+    "total": 6,
+    "car": 6,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White car at bottom, black SUV on crossing, 2 yellow/green taxis and 2 more cars at far right."
+   },
+   {
+    "id": "p073",
+    "usable": true,
+    "total": 4,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Red Coca-Cola delivery truck parked at curb, blue bus on right, motorcycle parked on sidewalk, car parked behind at left."
+   },
+   {
+    "id": "p074",
+    "usable": true,
+    "total": 5,
+    "car": 3,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 0,
+    "notes": "Rainy scene. Silver MPV, white SUV, white vehicle at right edge, blurred motorcycle on left, bicycle on right."
+   },
+   {
+    "id": "p075",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 1,
+    "other": 1,
+    "parked": 1,
+    "notes": "Under bridge. Orange bus, dark car, white pickup, motorcycle, red car, dark truck behind, 3 small cars far left, colorful vendor cart/tuk-tuk parked on right."
+   },
+   {
+    "id": "p076",
+    "usable": true,
+    "total": 17,
+    "car": 14,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red city bus, white hatchback, white car at right edge, white car at left edge, plus about 11 cars queued under the BTS viaduct (black sedan, white SUV, white sedan, van, others far back) and 2 motorcycles between lanes. Far cars are approximate."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p007",
+    "usable": true,
+    "total": 46,
+    "car": 45,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, dense jam. Main road has 3 queued lanes, about 30 vehicles counted down to the far vanishing point, including a blue small truck in the middle lane (it could also be a songthaew). Left road behind the pillars has about 16 cars (taxis and red cars). The far-end counts are approximate."
+   },
+   {
+    "id": "p008",
+    "usable": true,
+    "total": 39,
+    "car": 26,
+    "motorcycle": 9,
+    "bus": 2,
+    "truck": 2,
+    "other": 0,
+    "parked": 1,
+    "notes": "Red city bus at the far left. A large white vehicle cut off at the right edge is counted as a bus. Two white box trucks, one of them at the left curb and likely parked. 9 motorcycles. About 6 small cars far up the road."
+   },
+   {
+    "id": "p009",
+    "usable": true,
+    "total": 28,
+    "car": 22,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Hazy. Several lanes of cars queued near the camera. Green small truck and white truck in the middle distance. About 6 far cars counted roughly. 4 motorcycles."
+   },
+   {
+    "id": "p010",
+    "usable": true,
+    "total": 36,
+    "car": 25,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 4,
+    "other": 0,
+    "parked": 6,
+    "notes": "Trucks: cement mixer, white box truck, grey box truck at bottom left, and a far white truck. About 7 far cars counted roughly. 5 motorcycles parked on sidewalks and 1 white car parked at the right curb."
+   },
+   {
+    "id": "p011",
+    "usable": true,
+    "total": 27,
+    "car": 21,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 9,
+    "notes": "Ambulance van and about 5 other cars in the angled parking strip on the left, counted as parked. Yellow DHL van on the far road. Cart or tuk-tuk-like vehicle near the pillar, counted as other. A cluster of about 3 motorcycles parked on the right sidewalk."
+   },
+   {
+    "id": "p012",
+    "usable": true,
+    "total": 9,
+    "car": 3,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Light traffic. 5 motorcycles on the main road. White car and white SUV on the left road. Truck cut off at the left edge. A partial white vehicle at bottom left is counted as a car but is uncertain."
+   },
+   {
+    "id": "p013",
+    "usable": true,
+    "total": 7,
+    "car": 3,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Side street. 4 motorcycles. Silver pickup and white SUV at the right curb look parked. Dark SUV in front of them. Person with a cart at the top left not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p112",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Corrupted, smeared frame with vertical streaks. Nothing can be counted."
+   },
+   {
+    "id": "p113",
+    "usable": true,
+    "total": 12,
+    "car": 5,
+    "motorcycle": 5,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "White box truck at the bottom edge, orange bus, and a motorcycle beside the bus. Two motorcycles on the crosswalk and one more to the right of it. Two cars and one motorcycle far up the road. About 3 cars parked on the right sidewalk; this number is uncertain."
+   },
+   {
+    "id": "p114",
+    "usable": true,
+    "total": 11,
+    "car": 10,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red-shirted motorcyclist, a dark car, a white car and a yellow taxi in the near lanes, then about 6 small cars in the distance. The far cars are hard to tell apart."
+   },
+   {
+    "id": "p115",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Green-and-white bus on the left, blue bus stopped at the right curb (probably at a stop, so not counted as parked), and a motorcycle near it. About 5-6 small cars and one motorcycle far back."
+   },
+   {
+    "id": "p116",
+    "usable": true,
+    "total": 2,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red bus far up the road and one motorcycle in the middle. A possible dark vehicle by the right-side trees was too unclear to count. Timestamp reads 1970."
+   },
+   {
+    "id": "p117",
+    "usable": true,
+    "total": 4,
+    "car": 3,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Silver van at the bottom right, motorcycle with rider behind it, plus a white pickup and a red car further up. The two figures on the left are pedestrians and are not counted."
+   },
+   {
+    "id": "p118",
+    "usable": true,
+    "total": 6,
+    "car": 3,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 0,
+    "notes": "Rainy scene. Blue tuk-tuk at the bottom right, motorcycle with a green-bag rider, and a white car on the right. A dark car and a motorcycle near the far crossing and a white car far right. The far vehicles are blurred."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p091",
+    "usable": true,
+    "total": 16,
+    "car": 8,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 8,
+    "notes": "Quiet street. 3 moving motos (center, far, one ahead of far car) plus a likely moto at left edge; ~4 parked motorbikes cluster right (red ones); 4 parked cars along right curb, 1 white car parked far left, 3 far cars in traffic."
+   },
+   {
+    "id": "p092",
+    "usable": true,
+    "total": 7,
+    "car": 7,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Rainy. Gray sedan near, 2 cars parked at left curb, 2 white SUVs right lane, 2 far cars at top edge."
+   },
+   {
+    "id": "p093",
+    "usable": true,
+    "total": 22,
+    "car": 17,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense queue. Near: white, silver, red, gray, white cars; white box truck, red truck, dark truck at right curb. Far queue cars counted approx one by one (~12) but very blurry; 2 motos."
+   },
+   {
+    "id": "p094",
+    "usable": true,
+    "total": 14,
+    "car": 3,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Light traffic, mostly motorcycles strung along the road; 2 far cars plus a dark far-left vehicle; ~2 parked motos at right sidewalk far."
+   },
+   {
+    "id": "p095",
+    "usable": true,
+    "total": 24,
+    "car": 5,
+    "motorcycle": 19,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Near pickup with ladders and dark SUV; dense motorcycle pack waiting at far intersection (~17, blurry, counted approx); oncoming moto left lane."
+   },
+   {
+    "id": "p096",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 2,
+    "notes": "Intersection. White SUV, silver SUV, moto with large cargo load; top-left parked white pickup and dark parked small vehicle (tuk-tuk-like), green-jacket rider; right side 3 cars and a rider."
+   },
+   {
+    "id": "p097",
+    "usable": true,
+    "total": 21,
+    "car": 15,
+    "motorcycle": 2,
+    "bus": 3,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wide rainy view. Blue/red bus, red/white bus, far orange bus; many small far cars (~9) counted approx; 2 motos near bottom; dark truck behind white car."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p112",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Corrupted/glitched frame with vertical smearing, can't count"
+   },
+   {
+    "id": "p113",
+    "usable": true,
+    "total": 10,
+    "car": 4,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Orange bus, white box truck cut off at bottom, 2 far cars, a motorcycle far up the road and one beside the bus, 2 motorcycles at the crosswalk, 2 cars parked on the right sidewalk side"
+   },
+   {
+    "id": "p114",
+    "usable": true,
+    "total": 9,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Light traffic under the elevated rail: black car, red motorcycle rider, white car, yellow taxi, and about 5 small distant cars"
+   },
+   {
+    "id": "p115",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Green-white bus on the left road, blue bus at the stop on the right, motorcycle rider beside it, another motorcycle far away, about 6 cars, mostly distant"
+   },
+   {
+    "id": "p116",
+    "usable": true,
+    "total": 2,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red bus far up the road and one motorcycle rider; timestamp shows 1970 (clock not set) but the image is fine"
+   },
+   {
+    "id": "p117",
+    "usable": true,
+    "total": 4,
+    "car": 3,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White car, pink taxi, white van in the bottom-right foreground, one motorcycle rider; pedestrians not counted"
+   },
+   {
+    "id": "p118",
+    "usable": true,
+    "total": 6,
+    "car": 3,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 0,
+    "notes": "Rainy scene: motorcycle rider in front, tuk-tuk at bottom right, white car on the right edge, dark car and a possible motorcycle far ahead, white car on the far road"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p056",
+    "usable": true,
+    "total": 21,
+    "car": 13,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Near: white sedan, black SUV, motorcycle cut off at bottom, motorcycle mid-lane, grey pickup, blue car, red car, 2 motorcycles in the right lanes, green bus with 2 motorcycles beside it, beige truck far away, and a queue of about 8 small far cars. The far cars are hard to separate."
+   },
+   {
+    "id": "p057",
+    "usable": true,
+    "total": 12,
+    "car": 10,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Large bus in the right lane. Cars: grey car at bottom, silver SUV, black SUV, white car cut off at the right edge, white car beside the bus, black SUV, red car, a far car in the left lane, and 2 white cars behind the bus. One motorcycle next to the bus."
+   },
+   {
+    "id": "p058",
+    "usable": true,
+    "total": 7,
+    "car": 3,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Hazy. Yellow taxi at bottom, white pickup and dark car stopped at the right curb (counted as parked), 2 motorcycles mid-frame, and 2 small motorcycles at the top edge."
+   },
+   {
+    "id": "p059",
+    "usable": true,
+    "total": 17,
+    "car": 10,
+    "motorcycle": 5,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy and blurry far away. White sedan, black car on the right, a white box truck/van, motorcycles in the middle and right lanes, and a queue of cars in the left lanes with a tall white bus far away. The far count is uncertain."
+   },
+   {
+    "id": "p060",
+    "usable": true,
+    "total": 15,
+    "car": 12,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "3 black SUVs on the left, white van, and about 7 small cars at the top. White car and motorcycle on the right, another motorcycle at the far right, and a motorcycle on the left sidewalk (counted as parked)."
+   },
+   {
+    "id": "p061",
+    "usable": true,
+    "total": 14,
+    "car": 6,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 4,
+    "notes": "Black pickup, white minibus, 2 far white cars. White van and black SUV at the right curb (counted as parked). 6 moving motorcycles (bottom, left side, right lane, far crossing). 2 parked motorcycles at the sidewalk stalls."
+   },
+   {
+    "id": "p062",
+    "usable": true,
+    "total": 44,
+    "car": 34,
+    "motorcycle": 5,
+    "bus": 1,
+    "truck": 3,
+    "other": 1,
+    "parked": 7,
+    "notes": "Dense jam on the left lanes: 28 moving cars counted lane by lane (pickups, taxi, sedans), 3 white box trucks, a red bus-like vehicle at the top, and 1 tuk-tuk. 4 moving motorcycles, including 2 in the right lane. Parked: 5 cars and 1 motorcycle along the left side, plus a white car on the right. The far vehicles are approximate."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p105",
+    "usable": true,
+    "total": 22,
+    "car": 5,
+    "motorcycle": 15,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Large blue city bus in foreground plus a dark bus under the overpass. Cars: white car at bottom left, dark SUV, dark car, white car in background, green-yellow taxi. Motorcycles: 1 rider in centre-left, 2 parked at the left edge, and about 12 in the waiting cluster at the right. The cluster count is approximate."
+   },
+   {
+    "id": "p106",
+    "usable": true,
+    "total": 19,
+    "car": 3,
+    "motorcycle": 14,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Frame is badly corrupted, with ghosting and block artifacts, so counts are low confidence. Buses: 1 at left and 1 white bus in the background at right. Cars: dark vehicle under the bus, yellow taxi, dark car in centre-right. Motorcycles: about 10 in the right cluster, 1 in centre, 1 at left, 2 at bottom right."
+   },
+   {
+    "id": "p107",
+    "usable": true,
+    "total": 8,
+    "car": 1,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Wet road. One white car. Motorcycles: 1 at bottom right, 3 in the far lane, and 3 parked on the right sidewalk."
+   },
+   {
+    "id": "p108",
+    "usable": true,
+    "total": 10,
+    "car": 1,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "One dark car in the distance. Nine motorcycles spread across the lanes, including the yellow one in the foreground."
+   },
+   {
+    "id": "p109",
+    "usable": true,
+    "total": 5,
+    "car": 3,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Timestamp reads 1970. Cars: 1 green-yellow taxi and 2 small cars far away. Motorcycles: 1 in the centre lane and 1 rider at bottom right by the curb."
+   },
+   {
+    "id": "p110",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Colour-bar test pattern (gst-launch window), not a camera frame."
+   },
+   {
+    "id": "p111",
+    "usable": true,
+    "total": 15,
+    "car": 12,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Heavy rain at dusk. Cars in the background queue were counted from headlights, about 12, so that count is low confidence. Motorcycles: 1 rider in the centre and 2 among the people at bottom right."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p084",
+    "usable": true,
+    "total": 12,
+    "car": 9,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 6,
+    "notes": "Orange city bus; left curb parked: white SUV, black sedan, 2 dark cars, ~2 red motorcycles; 5 small cars far up the road"
+   },
+   {
+    "id": "p085",
+    "usable": true,
+    "total": 29,
+    "car": 19,
+    "motorcycle": 10,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy junction; cluster of ~8 motorcycles waiting at right, 2 yellow taxis, many white/silver cars; far vehicles blurry"
+   },
+   {
+    "id": "p086",
+    "usable": true,
+    "total": 36,
+    "car": 15,
+    "motorcycle": 20,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "White SUV turning; column of ~7 motorcycles plus many filtering through dense 3-lane queue; far queue hard to separate, estimate uncertain"
+   },
+   {
+    "id": "p087",
+    "usable": true,
+    "total": 12,
+    "car": 4,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "White Camry; 3-4 scooters at near-left stop line, 2 motorcycles upstream, orange bus, small truck and 2 cars far"
+   },
+   {
+    "id": "p088",
+    "usable": true,
+    "total": 28,
+    "car": 16,
+    "motorcycle": 9,
+    "bus": 1,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Under BTS; red bus, black sedan, white SUV, grey sedan, taxi; far left lane cars and trucks; several riders at crosswalk"
+   },
+   {
+    "id": "p089",
+    "usable": true,
+    "total": 7,
+    "car": 4,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, hazy lens; silver minivan, small motorcycle group near curb, a far car, partial dark car at right edge"
+   },
+   {
+    "id": "p090",
+    "usable": true,
+    "total": 6,
+    "car": 6,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Heavy codec corruption/glitch blocks; only a few cars identifiable (2 at left curb likely parked), count low-confidence"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p098",
+    "usable": true,
+    "total": 29,
+    "car": 24,
+    "motorcycle": 1,
+    "bus": 1,
+    "truck": 3,
+    "other": 0,
+    "parked": 0,
+    "notes": "Multi-level interchange. Lower road: bus, 6 cars, 1 small truck. Upper left deck: white SUV, a pickup with a cage load, a motorcyclist, a white box truck, and about 4 cars plus 1 truck in the distance. Right ramp has dense far traffic, about 12 cars (approximate)."
+   },
+   {
+    "id": "p099",
+    "usable": true,
+    "total": 16,
+    "car": 12,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Flyover: 9 cars/vans, a yellow taxi and 3 motorcycles. Under the flyover at the bottom: 1 red car, 1 dark car and 1 motorcyclist in yellow. White stalls/tents in the left lot not counted because they cannot be confirmed as vehicles."
+   },
+   {
+    "id": "p100",
+    "usable": true,
+    "total": 11,
+    "car": 7,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "White car near the crosswalk, silver car and dark car at the curb, white car further up, 2 far cars, a reddish bus far away, a car in the right-side lot, a motorcyclist in the center, and 2 motorcycles at the curb. Parked: curbside dark car, white car, and the lot car."
+   },
+   {
+    "id": "p101",
+    "usable": true,
+    "total": 13,
+    "car": 9,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: pink taxi, 6 small far cars, 4 motorcycles. Left road: black van and a silver car."
+   },
+   {
+    "id": "p102",
+    "usable": true,
+    "total": 9,
+    "car": 4,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "4 near motorcycles, 1 far motorcycle, white van, silver car, 1 far car, and a white car partly hidden on the right side road."
+   },
+   {
+    "id": "p103",
+    "usable": true,
+    "total": 4,
+    "car": 0,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 3,
+    "notes": "Green tuk-tuk in the lane. About 3 motorcycles parked at the top-left sidewalk (blurry). Pedestrians not counted."
+   },
+   {
+    "id": "p104",
+    "usable": true,
+    "total": 2,
+    "car": 0,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Mostly empty intersection. 1 motorcycle (possibly with a sidecar) far up the road, and 1 rider on a motorcycle stopped on the right sidewalk."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p105",
+    "usable": true,
+    "total": 31,
+    "car": 8,
+    "motorcycle": 20,
+    "bus": 1,
+    "truck": 1,
+    "other": 1,
+    "parked": 3,
+    "notes": "Large blue bus in the foreground. Partial white car at bottom left. SUV and dark car on the left road. A motorcycle with rider in the middle. About 14 motorcycles waiting in the cluster on the far right, plus a green-yellow taxi and a white car. Far cars and motorcycles under the BTS. A dark truck-like vehicle under the bridge (uncertain). Parked: 2 motorcycles at bottom left and a bicycle near the front of the bus. The far motorcycle cluster is approximate."
+   },
+   {
+    "id": "p106",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Corrupted, ghosted frame: two frames are blended with heavy smearing and block artifacts. A bus, cars and a far motorcycle cluster show only as overlapping ghosts, so a reliable count is not possible."
+   },
+   {
+    "id": "p107",
+    "usable": true,
+    "total": 9,
+    "car": 2,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Wet road. Motorcycle with rider in the near right lane. White car mid-road. 2 motorcycles in the left lanes and 1 far motorcycle. 1 far car. About 3 motorcycles parked along the right curb or sidewalk (uncertain)."
+   },
+   {
+    "id": "p108",
+    "usable": true,
+    "total": 11,
+    "car": 2,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Light traffic: 9 motorcycles, including the yellow scooter in front, one rider near the right curb and several far ones. A dark SUV or car in the middle distance and one more dark vehicle partly cut off at the top edge."
+   },
+   {
+    "id": "p109",
+    "usable": true,
+    "total": 5,
+    "car": 3,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Nearly empty road. Motorcycle in the middle lane. Green-yellow taxi near the right curb. 2 far cars. Motorcycle with person on the sidewalk at bottom right, counted as parked. The timestamp shows 1970."
+   },
+   {
+    "id": "p110",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "SMPTE color-bar test pattern (gst-launch window). No camera image."
+   },
+   {
+    "id": "p111",
+    "usable": true,
+    "total": 16,
+    "car": 13,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Heavy rain and dark. Motorcycle with rider in the foreground. Far queue under the flyover counted from headlight and car shapes, about 13 cars. 2 motorcycles with red tail lights among people in raincoats at bottom right. The far count is approximate because of rain blur."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p091",
+    "usable": true,
+    "total": 17,
+    "car": 8,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 9,
+    "notes": "Two moving motorcycles in the middle and near distance. Far traffic: 3 cars, 2 motorcycles, 1 pickup. 4 cars parked along the right curb, 4 motorcycles parked at the right edge, and a possible motorcycle with a person at the left edge."
+   },
+   {
+    "id": "p092",
+    "usable": true,
+    "total": 7,
+    "car": 7,
+    "bus": 0,
+    "truck": 0,
+    "motorcycle": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Grey sedan in front and two silver cars parked along the left curb. White SUV and white car moving on the right. Two cars cut off at the top edge."
+   },
+   {
+    "id": "p093",
+    "usable": true,
+    "total": 26,
+    "car": 21,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 0,
+    "notes": "Busy approach with 3 trucks: red, white box and grey box on the right. About 16 cars in three lanes behind and 5 small cars in the distance. One motorcycle near the red truck and one on the right."
+   },
+   {
+    "id": "p094",
+    "usable": true,
+    "total": 17,
+    "car": 7,
+    "motorcycle": 10,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Light traffic, mostly motorcycles: 9 moving along the left side and right lanes. 2 cars parked on the left, 5 cars far away, and 1 possible parked motorcycle on the right sidewalk."
+   },
+   {
+    "id": "p095",
+    "usable": true,
+    "total": 26,
+    "car": 3,
+    "motorcycle": 23,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "A crowd of about 22 motorcycles waiting at the far crosswalk (blurry, so the count is approximate), plus 1 motorcycle on the left. Pickup in front, a dark car, and 1 far car."
+   },
+   {
+    "id": "p096",
+    "usable": true,
+    "total": 10,
+    "car": 6,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Silver SUV, white car and a motorcycle carrying a cargo cart in the junction. White pickup parked top left with a motorcycle beside it. Rider in green at the left edge. On the right: 3 dark vehicles and 1 rider."
+   },
+   {
+    "id": "p097",
+    "usable": true,
+    "total": 25,
+    "car": 19,
+    "motorcycle": 2,
+    "bus": 3,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Rainy wide view with 3 buses (red/blue, red/white, orange far right) and 1 box truck. 5 near white cars on the left, 2 likely parked. About 14 small cars far away, an approximate count. 2 motorcycle riders at the bottom."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p028",
+    "usable": true,
+    "total": 28,
+    "car": 25,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Dense queue on main road (about 22 cars, far end blurred). Service road on left has 3 cars and 1 motorcycle. 2 motorcycles parked on the right sidewalk."
+   },
+   {
+    "id": "p029",
+    "usable": true,
+    "total": 38,
+    "car": 33,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Heavy jam under the BTS: red city bus, white box truck, about 26 cars in 3 lanes (far end dense and blurred). 5 cars on the left road and 2 at the right driveway."
+   },
+   {
+    "id": "p030",
+    "usable": true,
+    "total": 34,
+    "car": 25,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 4,
+    "other": 0,
+    "parked": 11,
+    "notes": "Main road: 12 cars, 1 large truck, 5 motorcycles. Far right road: about 3 cars and 2 trucks. Right-side lot has about 11 parked vehicles (10 cars, 1 white truck)."
+   },
+   {
+    "id": "p031",
+    "usable": true,
+    "total": 10,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Light traffic. White box light truck with red cab in front, scattered cars, 1 motorcycle. White van on the right service road, likely parked."
+   },
+   {
+    "id": "p032",
+    "usable": true,
+    "total": 12,
+    "car": 12,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "White pickup near, white SUV on the left, yellow taxi, and a cluster of about 9 cars far away (far ones blurred)."
+   },
+   {
+    "id": "p033",
+    "usable": true,
+    "total": 15,
+    "car": 4,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Mostly motorcycles on both carriageways. 2 yellow taxis, 1 dark red car, 1 far car."
+   },
+   {
+    "id": "p034",
+    "usable": true,
+    "total": 35,
+    "car": 21,
+    "motorcycle": 13,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Busy intersection: many cars queued, white van, pickup, about 13 motorcycles. Red bus or truck far away. Dark SUV and gray car at the right roadside, likely parked."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p007",
+    "usable": true,
+    "total": 43,
+    "car": 41,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, very dense jam. Right road, 3 lanes: about 22 clearly visible cars plus about 5 distant ones. One of them is a small blue minibus, counted as car under the rules. Left road behind the BTS pillar: about 8 near cars and about 6 in a distant column of tail lights. 2 motorcycles in the distance. Distant counts are approximate because of blur."
+   },
+   {
+    "id": "p008",
+    "usable": true,
+    "total": 40,
+    "car": 26,
+    "motorcycle": 10,
+    "bus": 2,
+    "truck": 2,
+    "other": 0,
+    "parked": 2,
+    "notes": "Wide arterial road. Buses: a red-orange city bus and a white bus cut off at the right edge. Trucks: two white box trucks on the left. 10 motorcycles: 3 riders in the centre lanes, 2 on the left road, 1 parked by the curb, plus distant ones. Many distant cars, about 2 to 3 of them approximate. Parked: the box truck at the left curb and 1 motorcycle."
+   },
+   {
+    "id": "p009",
+    "usable": true,
+    "total": 29,
+    "car": 22,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 2,
+    "other": 0,
+    "parked": 0,
+    "notes": "Queue at a roundabout or intersection: several yellow taxis, black SUVs and vans, and red and pink cars. Trucks: a green small cargo truck and a white box truck further up. Motorcycles: 1 on the roundabout, 1 in the middle, about 3 in the right lane. About 5 distant cars."
+   },
+   {
+    "id": "p010",
+    "usable": true,
+    "total": 34,
+    "car": 23,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 4,
+    "other": 0,
+    "parked": 7,
+    "notes": "Trucks: concrete mixer, grey box truck, white box truck, and a distant white truck. Moving motorcycles: a rider in the right lane and one far up. About 5 motorcycles parked on the sidewalks. A silver car parked on the right curb and a white van parked on the left curb."
+   },
+   {
+    "id": "p011",
+    "usable": true,
+    "total": 28,
+    "car": 22,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 7,
+    "notes": "Junction with a stopping lane on the left: ambulance van with its door open, plus dark, red and white cars. DHL van top left. A dark cargo truck near the pillar. About 7 cars in the top-right area. 2 moving motorcycles and about 3 parked on the right sidewalk. Parked: the ambulance, 3 cars in the left bay, and 3 motorcycles."
+   },
+   {
+    "id": "p012",
+    "usable": true,
+    "total": 8,
+    "car": 2,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Light traffic. Main road: 2 motorcycles near the centre and 3 in the distance. Opposite road on the left: white car and white SUV. A teal-and-white truck cut off at the left edge, apparently stopped at the curb."
+   },
+   {
+    "id": "p013",
+    "usable": true,
+    "total": 8,
+    "car": 3,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Quiet street. Motorcycles: a green-jacket delivery rider at the left curb, 1 rider in the centre, 1 at the top left, and 2 at the top right. Cars: dark SUV, white SUV, and a silver pickup parked at the right curb. Pedestrians standing on the right were not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p119",
+    "usable": true,
+    "total": 7,
+    "car": 4,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Pink taxi bottom right, red car and a grey car behind it on the right, green-yellow taxi at the top, 2 motorcycles at the top near the pillar, 1 motorcycle with rider on the left sidewalk."
+   },
+   {
+    "id": "p120",
+    "usable": true,
+    "total": 22,
+    "car": 6,
+    "motorcycle": 16,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Mostly motorcycles on the main road, counted one by one. Car at the bottom center, 2 white vans in the distance, 1 far car. Dark blue car and white car parked on the right service lane. Far cluster is blurry, so the count may be off by 1-2."
+   },
+   {
+    "id": "p121",
+    "usable": true,
+    "total": 9,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rain-blurred. Right carriageway: white car, motorcycle, vehicle at the top edge. Left carriageway is blurry: yellow taxi, 2 white cars at the top, 1 small car, red car and dark car at the left edge."
+   },
+   {
+    "id": "p122",
+    "usable": true,
+    "total": 10,
+    "car": 4,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Large intersection under a viaduct. 2 motorcycles in the middle (one rider in green), 3 at the bottom (left and bottom right). Far row of small cars under the viaduct and a white truck cab on the right. Orange box at the bottom left was left out because it is unclear."
+   },
+   {
+    "id": "p123",
+    "usable": true,
+    "total": 13,
+    "car": 12,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Frame partly corrupted with grey artifacts, but the road is visible. Cars along the central road, cars on the left road at the top, a yellow car at the bottom left and 1 motorcycle."
+   },
+   {
+    "id": "p124",
+    "usable": true,
+    "total": 4,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "2 white cars, a motorcycle next to the nearer white car, and a dark green truck parked at the left curb."
+   },
+   {
+    "id": "p125",
+    "usable": true,
+    "total": 7,
+    "car": 5,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Elevated road on the left: dark car, truck, 1 far car. Lower road: 1 car and 1 motorcycle. 2 cars in the distance on the right."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p098",
+    "usable": true,
+    "total": 29,
+    "car": 22,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 4,
+    "other": 0,
+    "parked": 0,
+    "notes": "Multi-level interchange. Lower road: coach, small flatbed truck, 6 cars. Upper deck near: cargo truck, 2 cars, 1 motorcycle. Upper deck far: white box truck, dark truck, about 4 cars, 1 motorcycle. Right ramp queue: about 10 cars, too dense and blurry to count exactly."
+   },
+   {
+    "id": "p099",
+    "usable": true,
+    "total": 22,
+    "car": 18,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Elevated road: about 16 cars including a yellow taxi, plus 3 motorcycles; the far-end dots are small. Under the flyover: 1 motorcycle (rider in yellow vest) and 1 dark car, both unclear. 1 dark car parked in the ground lot on the left. Market stall roofs on the left were not counted."
+   },
+   {
+    "id": "p100",
+    "usable": true,
+    "total": 14,
+    "car": 10,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 6,
+    "notes": "White car at crosswalk, motorcycle at curb, motorcycle in center lane, motorcycle beside parked cars. Silver and dark cars parked at the curb, white car at the far curb, 3 cars parked in the lot behind the fence on the right. Reddish truck far away, plus 3 far cars."
+   },
+   {
+    "id": "p101",
+    "usable": true,
+    "total": 14,
+    "car": 10,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road: pink taxi, 4 motorcycles, about 7 far cars (some faint). Left road: dark van and a white car behind it. Pedestrian on the left not counted."
+   },
+   {
+    "id": "p102",
+    "usable": true,
+    "total": 10,
+    "car": 3,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "4 near motorcycles, 2 motorcycles in the middle distance, 1 far motorcycle. White car, silver car, white far car."
+   },
+   {
+    "id": "p103",
+    "usable": true,
+    "total": 4,
+    "car": 0,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 3,
+    "notes": "Green tuk-tuk on the road. 3 motorcycles parked at the top-left curb (1 red). Pedestrians not counted."
+   },
+   {
+    "id": "p104",
+    "usable": true,
+    "total": 2,
+    "car": 0,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 1,
+    "notes": "Dark, low quality. Three-wheeler or tuk-tuk far up the road. Person in pink apparently on a scooter at a shopfront on the right, counted as a parked motorcycle (uncertain)."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p064",
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Dusk, dim. Left curb lane, front to back: white car with red tail light, dark car, light/blue car, then about 2 distant cars with headlights near the top. One white car in the middle of the road in the distance. Right side: a car with headlights near the far end, then a white box truck, a car behind it and a silver car. The truck and the 2 cars behind it look parked. One helmeted motorcycle rider at the bottom edge behind the tree."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p126",
+    "usable": true,
+    "total": 13,
+    "car": 5,
+    "motorcycle": 7,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Left carriageway: red double-decker bus, dark car beside it, dark car ahead, white car, white van, a far car, 2 motorcycles. Right carriageway: 5 motorcycles."
+   },
+   {
+    "id": "p127",
+    "usable": true,
+    "total": 9,
+    "car": 4,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 5,
+    "notes": "4 cars parked along the left kerb, 1 parked food cart at the lower left, 4 motorcycles moving. The standing figure ahead is counted as a pedestrian."
+   },
+   {
+    "id": "p128",
+    "usable": true,
+    "total": 12,
+    "car": 4,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 4,
+    "notes": "Distant cluster of motorcycles plus a white car near the junction. 3 cars and 1 red motorcycle parked on the right side. Small and blurry."
+   },
+   {
+    "id": "p129",
+    "usable": true,
+    "total": 9,
+    "car": 4,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 1,
+    "parked": 0,
+    "notes": "Far side under the overpass: white pickup, dark cars, a dark/blue truck, a small cart-like vehicle. Motorcycles cut off at the bottom edge."
+   },
+   {
+    "id": "p130",
+    "usable": true,
+    "total": 19,
+    "car": 15,
+    "motorcycle": 2,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wet road. Right carriageway: box truck, cars, 2 motorcycles. Left lower road: about 8 cars. A red bus-like vehicle in the far distance."
+   },
+   {
+    "id": "p131",
+    "usable": true,
+    "total": 17,
+    "car": 10,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 6,
+    "other": 1,
+    "parked": 0,
+    "notes": "Expressway interchange: green container truck, several white trucks, a truck cut off at the bottom, a truck on the left overpass, a yellow construction machine in the median (counted as other)."
+   },
+   {
+    "id": "p132",
+    "usable": true,
+    "total": 8,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road is almost empty: 1 far motorcycle, plus 1 motorcycle on the right side road. About 6 cars on the lower road at the top left, partly hidden by trees."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p147",
+    "usable": true,
+    "total": 33,
+    "car": 17,
+    "motorcycle": 11,
+    "bus": 4,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Junction under BTS; red bus at bottom right and a white lorry; 9 moving motorcycles plus 2 parked on the right sidewalk; 3 red buses far back; about 4 distant cars on the left"
+   },
+   {
+    "id": "p148",
+    "usable": true,
+    "total": 7,
+    "car": 5,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wet road; 2 motorcycles in the middle, 2 cars ahead, about 3 small distant cars"
+   },
+   {
+    "id": "p149",
+    "usable": true,
+    "total": 4,
+    "car": 3,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Two cars stopped at the left curb (counted as parked), a blue taxi, and 1 motorcycle"
+   },
+   {
+    "id": "p150",
+    "usable": true,
+    "total": 36,
+    "car": 31,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "Dense jam over 4 lanes; bus partly cut off at the left edge; white small cargo truck; about 8 distant cars estimated individually; 1 motorcycle may be parked on the right sidewalk"
+   },
+   {
+    "id": "p151",
+    "usable": true,
+    "total": 21,
+    "car": 18,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Queue in the left lanes; white box truck; red pickup; about 5 small distant cars"
+   },
+   {
+    "id": "p152",
+    "usable": true,
+    "total": 48,
+    "car": 26,
+    "motorcycle": 20,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Very dense; a column of motorcycles on the right side; blue bus and red bus at the top; 3 motorcycles parked at the right edge; motorcycle count is approximate"
+   },
+   {
+    "id": "p153",
+    "usable": true,
+    "total": 25,
+    "car": 15,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 3,
+    "other": 0,
+    "parked": 2,
+    "notes": "White box truck, red truck and a white truck further up; red bus far back; 2 vehicles that look parked on the right sidewalk; about 6 distant cars"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p147",
+    "usable": true,
+    "total": 35,
+    "car": 17,
+    "motorcycle": 12,
+    "bus": 5,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Large intersection under BTS; 4 red buses in background plus red bus roof at bottom; black/white truck right; 2 parked motorcycles on right sidewalk; tiny far-left cars approximate"
+   },
+   {
+    "id": "p148",
+    "usable": true,
+    "total": 6,
+    "car": 4,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wet road, light traffic; 2 motorcycles mid-road, cars far ahead"
+   },
+   {
+    "id": "p149",
+    "usable": true,
+    "total": 4,
+    "car": 3,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Blue taxi moving, two cars parked at curb, one motorcycle"
+   },
+   {
+    "id": "p150",
+    "usable": true,
+    "total": 31,
+    "car": 27,
+    "motorcycle": 3,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Dense queue with many taxis; blue vehicle partial at left edge counted as bus; distant cars approximate"
+   },
+   {
+    "id": "p151",
+    "usable": true,
+    "total": 19,
+    "car": 16,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Queue in left lanes with white box truck; red pickup and white car at bottom edge"
+   },
+   {
+    "id": "p152",
+    "usable": true,
+    "total": 52,
+    "car": 26,
+    "motorcycle": 24,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 3,
+    "notes": "Very dense; long motorcycle queue on right lane (approx 14), several parked motorcycles at right edge"
+   },
+   {
+    "id": "p153",
+    "usable": true,
+    "total": 24,
+    "car": 11,
+    "motorcycle": 9,
+    "bus": 1,
+    "truck": 3,
+    "other": 0,
+    "parked": 2,
+    "notes": "White box truck and red box truck front left; red bus in distance; motorcycles in right lanes; parked bikes on right sidewalk"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p133",
+    "usable": true,
+    "total": 20,
+    "car": 9,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Intersection; SUV + white taxi foreground, 7 cars up the road, 11 motorcycles incl. far small ones"
+   },
+   {
+    "id": "p134",
+    "usable": true,
+    "total": 10,
+    "car": 9,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 4,
+    "notes": "Hazy; 2 parked silver/white cars left curb, parked taxi and dark van right, oncoming queue of ~5 cars, 1 motorcycle foreground right"
+   },
+   {
+    "id": "p135",
+    "usable": true,
+    "total": 8,
+    "car": 3,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Yellow taxi at curb, covered motorcycle and scooter parked, rider by taxi, 2 far motorcycles, far white van and dark car"
+   },
+   {
+    "id": "p136",
+    "usable": true,
+    "total": 31,
+    "car": 19,
+    "motorcycle": 10,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Dense queue under BTS; bus partially in bottom-left; queue counts approximate due to blur"
+   },
+   {
+    "id": "p137",
+    "usable": true,
+    "total": 16,
+    "car": 5,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "5 cars queued at barrier, many motorcycles including top-left cluster"
+   },
+   {
+    "id": "p138",
+    "usable": true,
+    "total": 3,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Red-painted intersection; 2 motorcycles, 1 distant car at top"
+   },
+   {
+    "id": "p139",
+    "usable": true,
+    "total": 7,
+    "car": 5,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Rainy, under BTS; left-road white car, dark SUV, 2 cars further up, 1 far car on right road; 2 motorcycles"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p119",
+    "usable": true,
+    "total": 7,
+    "car": 4,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Pink taxi and red car at right, a partly visible gray car behind the red car at the right edge, a green-yellow taxi far ahead, 2 motorcycles far ahead, 1 dark motorcycle by the pillar, and 1 motorcycle with rider on the left sidewalk."
+   },
+   {
+    "id": "p120",
+    "usable": true,
+    "total": 25,
+    "car": 6,
+    "motorcycle": 19,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Long road mostly full of motorcycles, counted front to back. 1 gray car at bottom, 3 white cars or vans in the middle distance, 1 far car, and 1 dark blue car parked on the right frontage road. The far motorcycle cluster is approximate."
+   },
+   {
+    "id": "p121",
+    "usable": true,
+    "total": 9,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy and blurry. Main road: white car, 1 motorcycle, 1 far car. Left road: red car, dark car, yellow taxi, and about 3 cars at the top. Counts on the left are approximate."
+   },
+   {
+    "id": "p122",
+    "usable": true,
+    "total": 12,
+    "car": 5,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "3 near motorcycles at the bottom (one green rider), 2 in the middle of the intersection, 1 far left. About 5 cars and a white truck cab under the overpass in the distance. Orange box at left not counted."
+   },
+   {
+    "id": "p123",
+    "usable": true,
+    "total": 12,
+    "car": 11,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Corrupted, artifact-heavy frame but vehicles are visible. Main road: dark car at bottom, white car, 2 dark or gray cars, 3 cars further up, white van far. Left road: 3 cars. 1 motorcycle, plus a yellow car at bottom left. The green shape at the right edge was not counted."
+   },
+   {
+    "id": "p124",
+    "usable": true,
+    "total": 4,
+    "car": 2,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 1,
+    "notes": "2 white cars, 1 motorcycle rider next to the near white car, and a dark green truck parked at the left roadside."
+   },
+   {
+    "id": "p125",
+    "usable": true,
+    "total": 9,
+    "car": 7,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Left expressway: dark truck, dark car, about 3 far cars. Center lower road: 1 car, 1 motorcycle. Right side: 2 cars in the distance. The red traffic light is not a vehicle."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p154",
+    "usable": true,
+    "total": 22,
+    "car": 22,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 4,
+    "notes": "Wide multi-lane road, daytime; cars only; several parked along left curb; far cars small"
+   },
+   {
+    "id": "p155",
+    "usable": true,
+    "total": 23,
+    "car": 17,
+    "motorcycle": 6,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Intersection; 3 motorcycles in foreground plus 3 further back; far queue of small cars estimated individually"
+   },
+   {
+    "id": "p156",
+    "usable": true,
+    "total": 34,
+    "car": 23,
+    "motorcycle": 7,
+    "bus": 0,
+    "truck": 4,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense congestion; refrigerated box truck plus 3 white trucks far; motorcycles filtering between lanes"
+   },
+   {
+    "id": "p157",
+    "usable": true,
+    "total": 35,
+    "car": 21,
+    "motorcycle": 8,
+    "bus": 6,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Junction under BTS; 6 buses incl. 2 large in foreground; 2 motorcycles parked on right sidewalk"
+   },
+   {
+    "id": "p158",
+    "usable": true,
+    "total": 55,
+    "car": 37,
+    "motorcycle": 18,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Very dense rainy rush hour; many motorcycles queued along right side; far back cars small"
+   },
+   {
+    "id": "p159",
+    "usable": true,
+    "total": 29,
+    "car": 20,
+    "motorcycle": 5,
+    "bus": 4,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Elevated view of curving road; 4 buses; small distant vehicles, motorcycles hard to resolve"
+   },
+   {
+    "id": "p160",
+    "usable": true,
+    "total": 19,
+    "car": 12,
+    "motorcycle": 6,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Close-up congested lanes in rain; large vehicle cut off at left edge counted as bus"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p133",
+    "usable": true,
+    "total": 20,
+    "car": 9,
+    "motorcycle": 11,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Junction. Near: white taxi, dark SUV, 4 motorcycles (red helmet, green delivery box, red rider, right rider). Far: about 7 cars and 7 motorcycles up the road. The top-most cars are small and partly merged."
+   },
+   {
+    "id": "p134",
+    "usable": true,
+    "total": 9,
+    "car": 8,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 4,
+    "notes": "Parked silver Toyota and white car on the left curb, green-yellow taxi and a dark boxy vehicle parked on the right. One moving silver car, about 3 small far cars, and 1 motorcycle rider at bottom right. Possible bicycles on the sidewalk not counted."
+   },
+   {
+    "id": "p135",
+    "usable": true,
+    "total": 8,
+    "car": 2,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 2,
+    "notes": "Yellow taxi stopped near the curb with a motorcycle rider beside it. A covered parked motorcycle and a parked scooter on the sidewalk. Far: white box truck, a dark car, 2 motorcycles."
+   },
+   {
+    "id": "p136",
+    "usable": true,
+    "total": 37,
+    "car": 21,
+    "motorcycle": 14,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Dense queue under the BTS. Bus at bottom left, pickup and dark SUV near, white SUV mid. Long queue of cars in the right lanes, including a green taxi and a white box truck. Many motorcycles at the stop line. Far counts are approximate because of blur."
+   },
+   {
+    "id": "p137",
+    "usable": true,
+    "total": 17,
+    "car": 5,
+    "motorcycle": 12,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "5 cars queued behind the barrier. Motorcycles: 1 near center, 2 on the left lane, about 3 at the top left, 2 behind the barrier, 1 beside a car, 3 on the right."
+   },
+   {
+    "id": "p138",
+    "usable": true,
+    "total": 3,
+    "car": 1,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Wet road. One motorcycle moving, one motorcycle with a red light on the right sidewalk edge (likely stopped or parked), one teal car at the far top. Pedestrians not counted."
+   },
+   {
+    "id": "p139",
+    "usable": true,
+    "total": 7,
+    "car": 5,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, BTS pillar. Left road: white car and dark car near, 2 motorcycles, 2 far cars. Right road: 1 far vehicle. Elevated train structure not counted."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p154",
+    "usable": true,
+    "total": 23,
+    "car": 23,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Wide multi-lane road; near white van, cars in left lanes, white SUV right, many small cars far up the road"
+   },
+   {
+    "id": "p155",
+    "usable": true,
+    "total": 24,
+    "car": 19,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "Intersection; beige SUV near, several motorcycles, queue of cars far back; pedestrian not counted"
+   },
+   {
+    "id": "p156",
+    "usable": true,
+    "total": 39,
+    "car": 28,
+    "motorcycle": 8,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 2,
+    "notes": "Dense congestion; refrigerated box truck center, many motorcycles filtering, long queue far"
+   },
+   {
+    "id": "p157",
+    "usable": true,
+    "total": 40,
+    "car": 23,
+    "motorcycle": 10,
+    "bus": 7,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Junction under BTS; blue and red buses near, several buses far, parked motorcycles at right"
+   },
+   {
+    "id": "p158",
+    "usable": true,
+    "total": 55,
+    "car": 38,
+    "motorcycle": 17,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Very dense rainy traffic; ambulance van, many motorcycles filtering on right, cars on far road counted"
+   },
+   {
+    "id": "p159",
+    "usable": true,
+    "total": 29,
+    "car": 22,
+    "motorcycle": 3,
+    "bus": 4,
+    "truck": 0,
+    "other": 0,
+    "parked": 1,
+    "notes": "High wide view; red buses, curving road with many small distant cars"
+   },
+   {
+    "id": "p160",
+    "usable": true,
+    "total": 19,
+    "car": 11,
+    "motorcycle": 7,
+    "bus": 1,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Close overhead view in rain; partial bus at left edge, motorcycles in left gap"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p105",
+    "usable": true,
+    "total": 28,
+    "car": 5,
+    "motorcycle": 21,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 2,
+    "notes": "Buses: large blue city bus in the foreground, plus a dark boxy bus-like vehicle under the BTS (I'm not sure it's a bus). Cars: partial white car at bottom left, dark SUV and dark car on the left road, white car in the far left background, green-yellow taxi at the front of the right cluster. Motorcycles: 1 rider in the centre-left, 2 parked at the left edge, about 14 in the waiting cluster on the right (dense and blurry, counted shape by shape), and about 4 far riders under the BTS. I did not count a white blob in the cluster as a car because it looks like riders' shirts and helmets. The post near the bus front looks like a sign stand, not a bicycle. Low confidence for the cluster and the far area."
+   },
+   {
+    "id": "p106",
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Corrupted frame: two frames are blended into ghosts, with heavy smearing, block artifacts and colour bleeding. You can make out ghost shapes of a bus at the left, a white bus at the far right, a taxi and a dense motorcycle cluster, but the overlapping ghosts would cause double counting, so no reliable count is possible."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p126",
+    "usable": true,
+    "total": 15,
+    "car": 5,
+    "motorcycle": 8,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Left carriageway: green-jacket motorcycle near left edge, white pickup with canopy, white car, motorcycle, red bus and a second bus behind it, dark car beside the buses, dark car further up, 1 faint far car. Main carriageway: about 6 motorcycles running down the lane. Small dark shapes on the left sidewalk might be parked motorcycles but are not counted."
+   },
+   {
+    "id": "p127",
+    "usable": true,
+    "total": 10,
+    "car": 4,
+    "motorcycle": 5,
+    "bus": 0,
+    "truck": 0,
+    "other": 1,
+    "parked": 5,
+    "notes": "4 cars parked along the left curb (white SUV nearest). Vendor cart/vehicle parked at bottom left with a person standing by it. Motorcycles: 2 far in the centre lane, scooter on the right, motorcycle carrying 2 people, 1 cut off at the bottom."
+   },
+   {
+    "id": "p128",
+    "usable": true,
+    "total": 12,
+    "car": 3,
+    "motorcycle": 9,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 3,
+    "notes": "Far group by the bridge: about 6 motorcycles (one with a pink-clad rider) plus a white car. 2 motorcycles closer to the camera, centre-right. Dark car and white car at the far right roadside, probably parked. Red scooter partly visible in the bottom-right corner (parked). The far motorcycles are blurry, so that count is approximate."
+   },
+   {
+    "id": "p129",
+    "usable": true,
+    "total": 8,
+    "car": 3,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 1,
+    "parked": 2,
+    "notes": "Junction is mostly empty. Far side: white pickup, dark blue truck, a small vehicle/cart on the left, and 2 dark cars that look parked under the viaduct. Bottom edge: 3 motorcycle riders cut off by the frame (green-jacket rider on the left, 2 on the right)."
+   },
+   {
+    "id": "p130",
+    "usable": true,
+    "total": 22,
+    "car": 16,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main road (right): white car near, white box truck, motorcycle, about 6 more cars and 2 motorcycles further up. Left road: white car at the bottom-left edge, silver car, 2 dark cars and a white car mid-way, red car, dark car, 2 white cars far, plus 1 motorcycle. A red bus-like vehicle at the far top of the left road is uncertain. Wet road with glare."
+   },
+   {
+    "id": "p131",
+    "usable": true,
+    "total": 18,
+    "car": 11,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 6,
+    "other": 1,
+    "parked": 1,
+    "notes": "Expressway. Trucks: green container truck, white truck behind it, white box truck far on the left carriageway, truck cut off at the bottom, 2 trucks (blue and green-tarped) on the left flyover. Cars/vans: about 5 on the right carriageway, 4 on the left, a red car on the flyover, and a white car on the left service road. Yellow excavator parked in the median counted as other. The parking yard in the background is not counted."
+   },
+   {
+    "id": "p132",
+    "usable": true,
+    "total": 8,
+    "car": 6,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Main flyover is empty except for a faint far motorcycle at the top. About 6 cars on the lower road at top left, partly hidden by trees (approximate). 1 motorcycle on the service road at the right behind the trees."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p140",
+    "usable": true,
+    "total": 33,
+    "car": 21,
+    "motorcycle": 10,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 12,
+    "notes": "Dense queue on left lanes behind blue bus. Oncoming lane has a white sedan, a dark sedan and a green-yellow taxi. About 5 parked motorcycles on each sidewalk and 2 parked cars on the right. One partial dark car in the bottom-left corner. Distant queue counted approximately."
+   },
+   {
+    "id": "p141",
+    "usable": true,
+    "total": 19,
+    "car": 13,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 4,
+    "other": 0,
+    "parked": 4,
+    "notes": "Main road has a black pickup, 3 white trucks and several distant cars. The right frontage road has a white pickup, a dark van and about 4 parked cars. A white truck sits at the left edge."
+   },
+   {
+    "id": "p142",
+    "usable": true,
+    "total": 22,
+    "car": 18,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wide road with a center median. On the left side: green taxi, dark pickup and others. In the centre: white pickup, grey van, white box truck with a dark car ahead. Right side: yellow and pink taxis. Bottom-left: a partial pickup and a motorcyclist in blue. Distant cars are small."
+   },
+   {
+    "id": "p143",
+    "usable": true,
+    "total": 24,
+    "car": 22,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy and congested, with a long queue toward the back right. A traffic officer was not counted. 2 motorcycles are on the right edge."
+   },
+   {
+    "id": "p144",
+    "usable": true,
+    "total": 2,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Heavy glare and haze. Only 1 car in the centre and a faint one far up the road can be seen. Borderline usable."
+   },
+   {
+    "id": "p145",
+    "usable": true,
+    "total": 25,
+    "car": 19,
+    "motorcycle": 4,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wet evening junction under an elevated road. Taxis queue in the left lane and 2 red buses are in the distance. Mid-road there are motorcycles and cars, plus a white pickup and a dark SUV in front. A white sedan is at the bottom right."
+   },
+   {
+    "id": "p146",
+    "usable": true,
+    "total": 2,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, nearly empty elevated roads. 1 small vehicle is far up the left roadway and 1 motorcyclist is on the right roadway."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p140",
+    "usable": true,
+    "total": 33,
+    "car": 21,
+    "motorcycle": 10,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 11,
+    "notes": "Congested left lanes behind blue bus; ~5 parked motorcycles on left sidewalk and 4 on right; 2 cars parked at right curb; far cars dense and approximate"
+   },
+   {
+    "id": "p141",
+    "usable": true,
+    "total": 18,
+    "car": 13,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 3,
+    "other": 0,
+    "parked": 4,
+    "notes": "Black pickup near center; two box trucks plus partial truck bottom-left; cars and pickups in lot/side road on right, 4 appear parked"
+   },
+   {
+    "id": "p142",
+    "usable": true,
+    "total": 28,
+    "car": 24,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Wide divided road; white box truck in center lane; car and motorcyclist cut off at bottom-left; far cars small and approximate"
+   },
+   {
+    "id": "p143",
+    "usable": true,
+    "total": 27,
+    "car": 25,
+    "motorcycle": 2,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy, dense queue; traffic officer not counted; far queue cars small"
+   },
+   {
+    "id": "p144",
+    "usable": true,
+    "total": 2,
+    "car": 2,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Heavy glare/fog; one car clearly visible mid-road, one faint far car"
+   },
+   {
+    "id": "p145",
+    "usable": true,
+    "total": 28,
+    "car": 20,
+    "motorcycle": 5,
+    "bus": 2,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy evening under overpass; two red buses far; many motorcycles at intersection, partly obscured by glare"
+   },
+   {
+    "id": "p146",
+    "usable": true,
+    "total": 2,
+    "car": 1,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Elevated roads nearly empty in rain; one car left road, one motorcycle right road; pedestrian on ramp not counted"
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p059",
+    "usable": true,
+    "total": 16,
+    "car": 10,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0,
+    "notes": "Rainy and wet, the far end is blurry. Near: white sedan, black SUV on the right, white box truck in the right lane, 1 motorcycle in the middle lane and 1 at the right roadside. Left lanes queue: about 6 cars (red/white), with a tall white bus far back. Middle: 2 cars, plus 2 motorcycles near the far white car. The far-end cars are approximate."
+   },
+   {
+    "id": "p062",
+    "usable": true,
+    "total": 43,
+    "car": 34,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 3,
+    "other": 1,
+    "parked": 6,
+    "notes": "Dense jam across 4 left lanes. Counted lane by lane: cut-off white and silver cars at the left edge, white pickups, silver pickup, orange car, red car, dark SUVs, yellow taxi, and several far cars. 3 white box trucks far back, 1 red bus at the top, 1 tuk-tuk-like canopy vehicle mid-frame. Right lanes: 5 far cars, 1 motorcycle with rider far, 1 near motorcycle. 2 motorcycles at the left among the parked cars. Parked: white car and black SUV at the left edge, 3 vehicles (white car, dark car, maroon pickup) along the far left kerb, white car at the right kerb. The far-back count is approximate."
+   }
+  ]
+ },
+ {
+  "label": "",
+  "photos": [
+   {
+    "id": "p099",
+    "usable": true,
+    "total": 22,
+    "car": 18,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0,
+    "notes": "Flyover near section: white van, dark car, white car (left lane), plus 4 cars in right lane, 2 cars at top of near section, 1 unclear car = 9; far section about 7 small car shapes; yellow taxi at bottom. 3 motorcycles on the flyover. Under the flyover: red car at the bottom edge and a rider in a yellow vest. Stalls/tents in the left lot not counted. Far-end dots are uncertain, give or take 2."
+   },
+   {
+    "id": "p100",
+    "usable": true,
+    "total": 14,
+    "car": 10,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 6,
+    "notes": "Cars: white car at crosswalk, silver car and dark car parked at curb, white car parked further up the curb, dark car mid-road, 2 far cars, 3 cars in the lot behind the fence on the right. Motorcycles: rider in center lane, one beside the parked cars, one at the curb near the crosswalk. Brownish-red truck far up the road. Parked: curb dark, silver, far white, plus 3 lot cars."
+   }
+  ]
+ }
+]

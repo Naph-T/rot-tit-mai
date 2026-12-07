@@ -1,0 +1,2580 @@
+{
+ "photos": [
+  {
+   "id": "p000",
+   "a_total": 12,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 12.0,
+    "car": 6.5,
+    "motorcycle": 4.5,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p001",
+   "a_total": 11,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 9.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p002",
+   "a_total": 11,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 6.5,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 1.5,
+    "other": 1.0,
+    "parked": 5.0
+   }
+  },
+  {
+   "id": "p003",
+   "a_total": 1,
+   "b_total": 0,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 0.5,
+    "car": 0.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p004",
+   "a_total": 27,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 28.0,
+    "car": 19.5,
+    "motorcycle": 7.5,
+    "bus": 0.5,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p005",
+   "a_total": 12,
+   "b_total": 14,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.0,
+    "car": 7.0,
+    "motorcycle": 6.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p006",
+   "a_total": 12,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 8.5,
+    "motorcycle": 2.0,
+    "bus": 0.5,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p007",
+   "a_total": 46,
+   "b_total": 43,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 44.5,
+    "car": 43.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p008",
+   "a_total": 39,
+   "b_total": 40,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 39.5,
+    "car": 26.0,
+    "motorcycle": 9.5,
+    "bus": 2.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p009",
+   "a_total": 28,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 28.5,
+    "car": 22.0,
+    "motorcycle": 4.5,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p010",
+   "a_total": 36,
+   "b_total": 34,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 35.0,
+    "car": 24.0,
+    "motorcycle": 7.0,
+    "bus": 0.0,
+    "truck": 4.0,
+    "other": 0.0,
+    "parked": 6.5
+   }
+  },
+  {
+   "id": "p011",
+   "a_total": 27,
+   "b_total": 28,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 27.5,
+    "car": 21.5,
+    "motorcycle": 5.0,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.5,
+    "parked": 8.0
+   }
+  },
+  {
+   "id": "p012",
+   "a_total": 9,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.5,
+    "car": 2.5,
+    "motorcycle": 5.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p013",
+   "a_total": 7,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 7.5,
+    "car": 3.0,
+    "motorcycle": 4.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p014",
+   "a_total": 13,
+   "b_total": 13,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.0,
+    "car": 12.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p015",
+   "a_total": 33,
+   "b_total": 31,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 32.0,
+    "car": 20.0,
+    "motorcycle": 10.0,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 4.0
+   }
+  },
+  {
+   "id": "p016",
+   "a_total": 19,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.0,
+    "car": 17.5,
+    "motorcycle": 0.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p017",
+   "a_total": 18,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 17.0,
+    "car": 1.5,
+    "motorcycle": 15.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p018",
+   "a_total": 11,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 9.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p019",
+   "a_total": 45,
+   "b_total": 37,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 41.0,
+    "car": 18.5,
+    "motorcycle": 20.0,
+    "bus": 0.5,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p020",
+   "a_total": 27,
+   "b_total": 27,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 27.0,
+    "car": 23.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p021",
+   "a_total": 15,
+   "b_total": 14,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 14.5,
+    "car": 9.5,
+    "motorcycle": 5.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p022",
+   "a_total": 14,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.0,
+    "car": 6.5,
+    "motorcycle": 6.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p023",
+   "a_total": 27,
+   "b_total": 25,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 26.0,
+    "car": 16.5,
+    "motorcycle": 7.5,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p024",
+   "a_total": 23,
+   "b_total": 21,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 22.0,
+    "car": 17.0,
+    "motorcycle": 3.5,
+    "bus": 1.5,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p025",
+   "a_total": 3,
+   "b_total": 3,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 3.0,
+    "car": 1.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p026",
+   "a_total": 15,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 7.0,
+    "motorcycle": 8.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p027",
+   "a_total": 5,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 5.5,
+    "car": 5.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p028",
+   "a_total": 23,
+   "b_total": 28,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 25.5,
+    "car": 23.0,
+    "motorcycle": 2.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p029",
+   "a_total": 36,
+   "b_total": 38,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 37.0,
+    "car": 32.5,
+    "motorcycle": 2.5,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p030",
+   "a_total": 34,
+   "b_total": 34,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 34.0,
+    "car": 24.0,
+    "motorcycle": 5.5,
+    "bus": 0.0,
+    "truck": 4.5,
+    "other": 0.0,
+    "parked": 9.5
+   }
+  },
+  {
+   "id": "p031",
+   "a_total": 12,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 9.0,
+    "motorcycle": 1.5,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p032",
+   "a_total": 13,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 12.5,
+    "car": 12.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p033",
+   "a_total": 17,
+   "b_total": 15,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 16.0,
+    "car": 4.5,
+    "motorcycle": 11.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p034",
+   "a_total": 38,
+   "b_total": 35,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 36.5,
+    "car": 21.5,
+    "motorcycle": 14.0,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p035",
+   "a_total": 33,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 31.0,
+    "car": 25.5,
+    "motorcycle": 3.5,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 7.0
+   }
+  },
+  {
+   "id": "p036",
+   "a_total": 2,
+   "b_total": 3,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.5,
+    "car": 2.0,
+    "motorcycle": 0.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p037",
+   "a_total": 11,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.5,
+    "car": 10.5,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p038",
+   "a_total": 8,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.0,
+    "car": 6.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p039",
+   "a_total": 32,
+   "b_total": 32,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 32.0,
+    "car": 25.5,
+    "motorcycle": 4.0,
+    "bus": 0.0,
+    "truck": 2.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p040",
+   "a_total": 11,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 4.0,
+    "motorcycle": 7.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p041",
+   "a_total": 19,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.0,
+    "car": 14.5,
+    "motorcycle": 3.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p042",
+   "a_total": 17,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 16.5,
+    "car": 12.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p043",
+   "a_total": 39,
+   "b_total": 35,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 37.0,
+    "car": 10.5,
+    "motorcycle": 24.5,
+    "bus": 2.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p044",
+   "a_total": 10,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 7.0,
+    "motorcycle": 3.0,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p045",
+   "a_total": 9,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 5.5,
+    "motorcycle": 4.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.5,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p046",
+   "a_total": 33,
+   "b_total": 32,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 32.5,
+    "car": 16.0,
+    "motorcycle": 15.5,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p047",
+   "a_total": 11,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.5,
+    "car": 6.5,
+    "motorcycle": 4.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p048",
+   "a_total": 4,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 5.0,
+    "car": 0.0,
+    "motorcycle": 5.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p049",
+   "a_total": 16,
+   "b_total": 15,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 10.0,
+    "motorcycle": 5.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 5.5
+   }
+  },
+  {
+   "id": "p050",
+   "a_total": 18,
+   "b_total": 19,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.5,
+    "car": 16.0,
+    "motorcycle": 1.5,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p051",
+   "a_total": 15,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 4.5,
+    "motorcycle": 10.5,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p052",
+   "a_total": 6,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.5,
+    "car": 3.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p053",
+   "a_total": 19,
+   "b_total": 18,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.5,
+    "car": 12.0,
+    "motorcycle": 6.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p054",
+   "a_total": 15,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 13.0,
+    "motorcycle": 1.5,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p055",
+   "a_total": 9,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.5,
+    "car": 3.0,
+    "motorcycle": 4.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.0,
+    "parked": 5.5
+   }
+  },
+  {
+   "id": "p056",
+   "a_total": 18,
+   "b_total": 21,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 19.5,
+    "car": 12.0,
+    "motorcycle": 6.0,
+    "bus": 1.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p057",
+   "a_total": 11,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.5,
+    "car": 10.0,
+    "motorcycle": 0.5,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p058",
+   "a_total": 7,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 7.0,
+    "car": 3.0,
+    "motorcycle": 4.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p059",
+   "a_total": 12,
+   "b_total": 17,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 16,
+    "car": 10,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 1,
+    "other": 0,
+    "parked": 0
+   }
+  },
+  {
+   "id": "p060",
+   "a_total": 14,
+   "b_total": 15,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 14.5,
+    "car": 11.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p061",
+   "a_total": 13,
+   "b_total": 14,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.5,
+    "car": 6.0,
+    "motorcycle": 7.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p062",
+   "a_total": 34,
+   "b_total": 44,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 43,
+    "car": 34,
+    "motorcycle": 4,
+    "bus": 1,
+    "truck": 3,
+    "other": 1,
+    "parked": 6
+   }
+  },
+  {
+   "id": "p063",
+   "a_total": 26,
+   "b_total": 24,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 25.0,
+    "car": 17.0,
+    "motorcycle": 1.5,
+    "bus": 4.5,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p064",
+   "a_total": 11,
+   "b_total": 14,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 11,
+    "car": 9,
+    "motorcycle": 1,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 3
+   }
+  },
+  {
+   "id": "p065",
+   "a_total": 16,
+   "b_total": 18,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 17.0,
+    "car": 12.5,
+    "motorcycle": 2.5,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p066",
+   "a_total": 8,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.0,
+    "car": 5.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p067",
+   "a_total": 19,
+   "b_total": 21,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 20.0,
+    "car": 14.5,
+    "motorcycle": 3.5,
+    "bus": 0.0,
+    "truck": 2.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p068",
+   "a_total": 13,
+   "b_total": 13,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.0,
+    "car": 7.0,
+    "motorcycle": 6.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p069",
+   "a_total": 2,
+   "b_total": 2,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.0,
+    "car": 1.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p070",
+   "a_total": 5,
+   "b_total": 5,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 5.0,
+    "car": 4.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p071",
+   "a_total": 26,
+   "b_total": 27,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 26.5,
+    "car": 18.5,
+    "motorcycle": 8.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 10.5
+   }
+  },
+  {
+   "id": "p072",
+   "a_total": 6,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.0,
+    "car": 6.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p073",
+   "a_total": 4,
+   "b_total": 4,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 4.0,
+    "car": 1.0,
+    "motorcycle": 1.0,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p074",
+   "a_total": 5,
+   "b_total": 5,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 5.0,
+    "car": 2.5,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.5,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p075",
+   "a_total": 10,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 6.0,
+    "motorcycle": 1.0,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 1.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p076",
+   "a_total": 19,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.0,
+    "car": 14.0,
+    "motorcycle": 3.0,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p077",
+   "a_total": 15,
+   "b_total": 13,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 14.0,
+    "car": 7.0,
+    "motorcycle": 6.5,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p078",
+   "a_total": 0,
+   "b_total": 0,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 0.0,
+    "car": 0.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p079",
+   "a_total": 9,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 7.5,
+    "motorcycle": 1.0,
+    "bus": 0.5,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p080",
+   "a_total": 11,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 7.0,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p081",
+   "a_total": 3,
+   "b_total": 3,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 3.0,
+    "car": 2.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p082",
+   "a_total": 18,
+   "b_total": 22,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 20.0,
+    "car": 14.5,
+    "motorcycle": 4.5,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p083",
+   "a_total": 14,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.0,
+    "car": 14.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p084",
+   "a_total": 11,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.5,
+    "car": 8.5,
+    "motorcycle": 2.0,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 6.0
+   }
+  },
+  {
+   "id": "p085",
+   "a_total": 30,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 29.5,
+    "car": 20.0,
+    "motorcycle": 9.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p086",
+   "a_total": 35,
+   "b_total": 36,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 35.5,
+    "car": 14.0,
+    "motorcycle": 20.0,
+    "bus": 0.0,
+    "truck": 1.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p087",
+   "a_total": 12,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 12.0,
+    "car": 4.5,
+    "motorcycle": 6.0,
+    "bus": 1.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p088",
+   "a_total": 26,
+   "b_total": 28,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 27.0,
+    "car": 16.0,
+    "motorcycle": 8.5,
+    "bus": 1.0,
+    "truck": 1.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p089",
+   "a_total": 6,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.5,
+    "car": 3.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p090",
+   "a_total": 7,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.5,
+    "car": 6.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p091",
+   "a_total": 16,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 16.5,
+    "car": 8.0,
+    "motorcycle": 8.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 8.5
+   }
+  },
+  {
+   "id": "p092",
+   "a_total": 7,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 7.0,
+    "car": 7.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p093",
+   "a_total": 22,
+   "b_total": 26,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 24.0,
+    "car": 19.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 3.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p094",
+   "a_total": 14,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 5.0,
+    "motorcycle": 10.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p095",
+   "a_total": 24,
+   "b_total": 26,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 25.0,
+    "car": 4.0,
+    "motorcycle": 21.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p096",
+   "a_total": 10,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 6.0,
+    "motorcycle": 3.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.5,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p097",
+   "a_total": 21,
+   "b_total": 25,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 23.0,
+    "car": 17.0,
+    "motorcycle": 2.0,
+    "bus": 3.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p098",
+   "a_total": 29,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 29.0,
+    "car": 23.0,
+    "motorcycle": 1.5,
+    "bus": 1.0,
+    "truck": 3.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p099",
+   "a_total": 16,
+   "b_total": 22,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 22,
+    "car": 18,
+    "motorcycle": 4,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0
+   }
+  },
+  {
+   "id": "p100",
+   "a_total": 11,
+   "b_total": 14,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 14,
+    "car": 10,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 6
+   }
+  },
+  {
+   "id": "p101",
+   "a_total": 13,
+   "b_total": 14,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 13.5,
+    "car": 9.5,
+    "motorcycle": 4.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p102",
+   "a_total": 9,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 9.5,
+    "car": 3.5,
+    "motorcycle": 6.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p103",
+   "a_total": 4,
+   "b_total": 4,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 4.0,
+    "car": 0.0,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p104",
+   "a_total": 2,
+   "b_total": 2,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.0,
+    "car": 0.0,
+    "motorcycle": 1.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.5,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p105",
+   "a_total": 22,
+   "b_total": 31,
+   "source": "third",
+   "final": {
+    "usable": true,
+    "total": 28,
+    "car": 5,
+    "motorcycle": 21,
+    "bus": 2,
+    "truck": 0,
+    "other": 0,
+    "parked": 2
+   }
+  },
+  {
+   "id": "p106",
+   "a_total": 19,
+   "b_total": 0,
+   "source": "third",
+   "final": {
+    "usable": false,
+    "total": 0,
+    "car": 0,
+    "motorcycle": 0,
+    "bus": 0,
+    "truck": 0,
+    "other": 0,
+    "parked": 0
+   }
+  },
+  {
+   "id": "p107",
+   "a_total": 8,
+   "b_total": 9,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.5,
+    "car": 1.5,
+    "motorcycle": 7.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p108",
+   "a_total": 10,
+   "b_total": 11,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.5,
+    "car": 1.5,
+    "motorcycle": 9.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p109",
+   "a_total": 5,
+   "b_total": 5,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 5.0,
+    "car": 3.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p110",
+   "a_total": 0,
+   "b_total": 0,
+   "source": "mean",
+   "final": {
+    "usable": false,
+    "total": 0.0,
+    "car": 0.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p111",
+   "a_total": 15,
+   "b_total": 16,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 15.5,
+    "car": 12.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p112",
+   "a_total": 0,
+   "b_total": 0,
+   "source": "mean",
+   "final": {
+    "usable": false,
+    "total": 0.0,
+    "car": 0.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p113",
+   "a_total": 12,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 4.5,
+    "motorcycle": 4.5,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p114",
+   "a_total": 11,
+   "b_total": 9,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 9.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p115",
+   "a_total": 10,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 10.0,
+    "car": 6.0,
+    "motorcycle": 2.0,
+    "bus": 2.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p116",
+   "a_total": 2,
+   "b_total": 2,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.0,
+    "car": 0.0,
+    "motorcycle": 1.0,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p117",
+   "a_total": 4,
+   "b_total": 4,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 4.0,
+    "car": 3.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p118",
+   "a_total": 6,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.0,
+    "car": 3.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p119",
+   "a_total": 7,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 7.0,
+    "car": 4.0,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p120",
+   "a_total": 22,
+   "b_total": 25,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 23.5,
+    "car": 6.0,
+    "motorcycle": 17.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 1.5
+   }
+  },
+  {
+   "id": "p121",
+   "a_total": 9,
+   "b_total": 9,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 9.0,
+    "car": 8.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p122",
+   "a_total": 10,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 11.0,
+    "car": 4.5,
+    "motorcycle": 5.5,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p123",
+   "a_total": 13,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 12.5,
+    "car": 11.5,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p124",
+   "a_total": 4,
+   "b_total": 4,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 4.0,
+    "car": 2.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p125",
+   "a_total": 7,
+   "b_total": 9,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.0,
+    "car": 6.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p126",
+   "a_total": 13,
+   "b_total": 15,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 14.0,
+    "car": 5.0,
+    "motorcycle": 7.5,
+    "bus": 1.5,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p127",
+   "a_total": 9,
+   "b_total": 10,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 9.5,
+    "car": 4.0,
+    "motorcycle": 4.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 1.0,
+    "parked": 5.0
+   }
+  },
+  {
+   "id": "p128",
+   "a_total": 12,
+   "b_total": 12,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 12.0,
+    "car": 3.5,
+    "motorcycle": 8.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 3.5
+   }
+  },
+  {
+   "id": "p129",
+   "a_total": 9,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.5,
+    "car": 3.5,
+    "motorcycle": 3.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 1.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p130",
+   "a_total": 19,
+   "b_total": 22,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 20.5,
+    "car": 15.5,
+    "motorcycle": 3.0,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p131",
+   "a_total": 17,
+   "b_total": 18,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 17.5,
+    "car": 10.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 6.0,
+    "other": 1.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p132",
+   "a_total": 8,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.0,
+    "car": 6.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p133",
+   "a_total": 20,
+   "b_total": 20,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 20.0,
+    "car": 9.0,
+    "motorcycle": 11.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p134",
+   "a_total": 10,
+   "b_total": 9,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 9.5,
+    "car": 8.5,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 4.0
+   }
+  },
+  {
+   "id": "p135",
+   "a_total": 8,
+   "b_total": 8,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 8.0,
+    "car": 2.5,
+    "motorcycle": 5.0,
+    "bus": 0.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p136",
+   "a_total": 31,
+   "b_total": 37,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 34.0,
+    "car": 20.0,
+    "motorcycle": 12.0,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p137",
+   "a_total": 16,
+   "b_total": 17,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 16.5,
+    "car": 5.0,
+    "motorcycle": 11.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p138",
+   "a_total": 3,
+   "b_total": 3,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 3.0,
+    "car": 1.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p139",
+   "a_total": 7,
+   "b_total": 7,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 7.0,
+    "car": 5.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p140",
+   "a_total": 33,
+   "b_total": 33,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 33.0,
+    "car": 21.0,
+    "motorcycle": 10.0,
+    "bus": 1.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 11.5
+   }
+  },
+  {
+   "id": "p141",
+   "a_total": 19,
+   "b_total": 18,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 18.5,
+    "car": 13.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 3.5,
+    "other": 0.0,
+    "parked": 4.0
+   }
+  },
+  {
+   "id": "p142",
+   "a_total": 22,
+   "b_total": 28,
+   "source": "recount",
+   "final": {
+    "usable": true,
+    "total": 26,
+    "car": 22,
+    "motorcycle": 3,
+    "bus": 0,
+    "truck": 1,
+    "other": 0,
+    "parked": 0
+   }
+  },
+  {
+   "id": "p143",
+   "a_total": 24,
+   "b_total": 27,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 25.5,
+    "car": 23.5,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p144",
+   "a_total": 2,
+   "b_total": 2,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.0,
+    "car": 2.0,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p145",
+   "a_total": 25,
+   "b_total": 28,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 26.5,
+    "car": 19.5,
+    "motorcycle": 4.5,
+    "bus": 2.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p146",
+   "a_total": 2,
+   "b_total": 2,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 2.0,
+    "car": 1.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p147",
+   "a_total": 33,
+   "b_total": 35,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 34.0,
+    "car": 17.0,
+    "motorcycle": 11.5,
+    "bus": 4.5,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p148",
+   "a_total": 7,
+   "b_total": 6,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 6.5,
+    "car": 4.5,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p149",
+   "a_total": 4,
+   "b_total": 4,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 4.0,
+    "car": 3.0,
+    "motorcycle": 1.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p150",
+   "a_total": 36,
+   "b_total": 31,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 33.5,
+    "car": 29.0,
+    "motorcycle": 3.0,
+    "bus": 1.0,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p151",
+   "a_total": 21,
+   "b_total": 19,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 20.0,
+    "car": 17.0,
+    "motorcycle": 2.0,
+    "bus": 0.0,
+    "truck": 1.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p152",
+   "a_total": 48,
+   "b_total": 52,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 50.0,
+    "car": 26.0,
+    "motorcycle": 22.0,
+    "bus": 1.5,
+    "truck": 0.5,
+    "other": 0.0,
+    "parked": 3.0
+   }
+  },
+  {
+   "id": "p153",
+   "a_total": 25,
+   "b_total": 24,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 24.5,
+    "car": 13.0,
+    "motorcycle": 7.5,
+    "bus": 1.0,
+    "truck": 3.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p154",
+   "a_total": 22,
+   "b_total": 23,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 22.5,
+    "car": 22.5,
+    "motorcycle": 0.0,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.5
+   }
+  },
+  {
+   "id": "p155",
+   "a_total": 23,
+   "b_total": 24,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 23.5,
+    "car": 18.0,
+    "motorcycle": 5.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p156",
+   "a_total": 34,
+   "b_total": 39,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 36.5,
+    "car": 25.5,
+    "motorcycle": 7.5,
+    "bus": 0.0,
+    "truck": 3.5,
+    "other": 0.0,
+    "parked": 1.0
+   }
+  },
+  {
+   "id": "p157",
+   "a_total": 35,
+   "b_total": 40,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 37.5,
+    "car": 22.0,
+    "motorcycle": 9.0,
+    "bus": 6.5,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 2.0
+   }
+  },
+  {
+   "id": "p158",
+   "a_total": 55,
+   "b_total": 55,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 55.0,
+    "car": 37.5,
+    "motorcycle": 17.5,
+    "bus": 0.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  },
+  {
+   "id": "p159",
+   "a_total": 29,
+   "b_total": 29,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 29.0,
+    "car": 21.0,
+    "motorcycle": 4.0,
+    "bus": 4.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.5
+   }
+  },
+  {
+   "id": "p160",
+   "a_total": 19,
+   "b_total": 19,
+   "source": "mean",
+   "final": {
+    "usable": true,
+    "total": 19.0,
+    "car": 11.5,
+    "motorcycle": 6.5,
+    "bus": 1.0,
+    "truck": 0.0,
+    "other": 0.0,
+    "parked": 0.0
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# too big for GitHub; the online version uses photo_sample/ instead
+cctv_images/
+data/detections_all.jsonl
+
+# only needed to re-run the counting, not to show the dashboard
+yolo11s.pt
+
+# old copies and working files
+backup_v4_original/
+data/backup_before_count_model/
+count_check/*.jpg
+presentation/photos/
+presentation/screens/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit secrets, if you ever add any
+.streamlit/secrets.toml

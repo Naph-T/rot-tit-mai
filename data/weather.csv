@@ -1,0 +1,673 @@
+timestamp,station,temp_c,dew_point_c,humidity_pct,wind_dir,wind_kmh,gust_kmh,pressure_hpa,precip_mm,condition,is_rain,rain_intensity,source
+2026-08-25 00:00:00,VTBD,30.0,21.0,58.0,WSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 00:30:00,VTBD,30.0,21.0,58.0,WSW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 01:00:00,VTBD,29.0,21.0,62.0,WSW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 01:30:00,VTBD,29.0,22.0,66.0,WSW,17.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 02:00:00,VTBD,29.0,22.0,66.0,WSW,15.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 02:30:00,VTBD,29.0,22.0,66.0,WSW,15.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 03:00:00,VTBD,29.0,21.0,62.0,W,17.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 03:30:00,VTBD,29.0,21.0,62.0,WSW,15.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 04:00:00,VTBD,28.0,21.0,66.0,WSW,15.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 04:30:00,VTBD,28.0,22.0,70.0,WSW,13.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 05:00:00,VTBD,28.0,22.0,70.0,WSW,13.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 05:30:00,VTBD,28.0,22.0,70.0,WSW,11.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 06:00:00,VTBD,28.0,21.0,66.0,WSW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 06:30:00,VTBD,28.0,21.0,66.0,WSW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 07:00:00,VTBD,29.0,22.0,66.0,WSW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 07:30:00,VTBD,29.0,22.0,66.0,WSW,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 08:00:00,VTBD,29.0,22.0,66.0,WSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 08:30:00,VTBD,30.0,22.0,62.0,W,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 09:00:00,VTBD,31.0,22.0,58.0,W,19.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 09:30:00,VTBD,31.0,22.0,58.0,W,20.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 10:00:00,VTBD,32.0,22.0,55.0,W,22.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 10:30:00,VTBD,32.0,22.0,55.0,W,19.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 11:00:00,VTBD,33.0,23.0,55.0,W,22.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 11:30:00,VTBD,33.0,22.0,52.0,W,22.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 12:00:00,VTBD,33.0,22.0,52.0,W,24.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 12:30:00,VTBD,34.0,23.0,52.0,W,24.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 13:00:00,VTBD,33.0,22.0,52.0,W,26.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 13:30:00,VTBD,33.0,22.0,52.0,W,28.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 14:00:00,VTBD,34.0,22.0,49.0,W,26.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 14:30:00,VTBD,33.0,22.0,52.0,W,26.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 15:00:00,VTBD,33.0,23.0,55.0,W,20.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 15:30:00,VTBD,33.0,22.0,52.0,W,22.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 16:00:00,VTBD,33.0,22.0,52.0,WNW,22.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 16:30:00,VTBD,32.0,22.0,55.0,W,24.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 17:00:00,VTBD,32.0,22.0,55.0,W,30.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 17:30:00,VTBD,32.0,22.0,55.0,W,28.0,,1005.64,,Fair,False,0,wunderground.com
+2026-08-25 18:00:00,VTBD,31.0,22.0,58.0,W,28.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 18:30:00,VTBD,31.0,21.0,55.0,W,24.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 19:00:00,VTBD,30.0,21.0,58.0,W,20.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-25 19:30:00,VTBD,30.0,21.0,58.0,W,20.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 20:00:00,VTBD,30.0,21.0,58.0,W,19.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 20:30:00,VTBD,29.0,21.0,62.0,W,17.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-25 21:00:00,VTBD,29.0,22.0,66.0,W,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 21:30:00,VTBD,29.0,22.0,66.0,W,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 22:00:00,VTBD,29.0,22.0,66.0,W,13.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-25 22:30:00,VTBD,29.0,22.0,66.0,W,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 23:00:00,VTBD,29.0,22.0,66.0,W,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-25 23:30:00,VTBD,29.0,22.0,66.0,WSW,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 00:00:00,VTBD,29.0,22.0,66.0,W,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 00:30:00,VTBD,29.0,22.0,66.0,WSW,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 01:00:00,VTBD,29.0,22.0,66.0,SW,13.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 01:30:00,VTBD,28.0,23.0,74.0,SW,13.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-26 02:00:00,VTBD,28.0,23.0,74.0,SW,11.0,,1007.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 02:30:00,VTBD,28.0,23.0,74.0,SW,15.0,,1007.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 03:00:00,VTBD,28.0,23.0,74.0,WSW,11.0,,1007.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 03:30:00,VTBD,28.0,23.0,74.0,WSW,17.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 04:00:00,VTBD,28.0,23.0,74.0,WSW,17.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-26 04:30:00,VTBD,28.0,23.0,74.0,WSW,20.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-26 05:00:00,VTBD,28.0,23.0,74.0,SW,15.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-26 05:30:00,VTBD,28.0,23.0,74.0,SW,19.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-26 06:00:00,VTBD,27.0,23.0,79.0,SW,13.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 06:30:00,VTBD,28.0,23.0,74.0,WSW,15.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 07:00:00,VTBD,28.0,23.0,74.0,WSW,17.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-26 07:30:00,VTBD,28.0,23.0,74.0,SW,15.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 08:00:00,VTBD,28.0,23.0,74.0,WSW,19.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 08:30:00,VTBD,29.0,23.0,70.0,WSW,19.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 09:00:00,VTBD,30.0,23.0,66.0,WSW,17.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 09:30:00,VTBD,30.0,23.0,66.0,WSW,24.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 10:00:00,VTBD,31.0,23.0,62.0,WSW,20.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 10:30:00,VTBD,32.0,23.0,59.0,WSW,20.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 11:00:00,VTBD,32.0,23.0,59.0,WSW,26.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 11:30:00,VTBD,33.0,23.0,55.0,WSW,26.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 12:00:00,VTBD,33.0,22.0,52.0,W,22.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 12:30:00,VTBD,33.0,23.0,55.0,W,26.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 13:00:00,VTBD,33.0,23.0,55.0,W,24.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 13:30:00,VTBD,33.0,23.0,55.0,W,20.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 14:00:00,VTBD,33.0,23.0,55.0,W,22.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 14:30:00,VTBD,34.0,23.0,52.0,WSW,19.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 15:00:00,VTBD,34.0,23.0,52.0,WSW,17.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 15:30:00,VTBD,34.0,23.0,52.0,W,17.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 16:00:00,VTBD,34.0,23.0,52.0,W,22.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 16:30:00,VTBD,34.0,22.0,49.0,WSW,20.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 17:00:00,VTBD,33.0,22.0,52.0,WSW,24.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 17:30:00,VTBD,33.0,22.0,52.0,W,22.0,,1004.64,,Fair,False,0,wunderground.com
+2026-08-26 18:00:00,VTBD,33.0,22.0,52.0,W,19.0,,1004.64,,Fair,False,0,wunderground.com
+2026-08-26 18:30:00,VTBD,32.0,22.0,55.0,WSW,22.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 19:00:00,VTBD,31.0,22.0,58.0,WSW,19.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 19:30:00,VTBD,31.0,22.0,58.0,WSW,22.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 20:00:00,VTBD,31.0,22.0,58.0,WSW,20.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 20:30:00,VTBD,30.0,22.0,62.0,WSW,20.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 21:00:00,VTBD,30.0,22.0,62.0,WSW,15.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 21:30:00,VTBD,30.0,22.0,62.0,SW,19.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-26 22:00:00,VTBD,30.0,22.0,62.0,WSW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 22:30:00,VTBD,30.0,22.0,62.0,SW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 23:00:00,VTBD,29.0,22.0,66.0,SW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-26 23:30:00,VTBD,29.0,23.0,70.0,SSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-27 00:00:00,VTBD,28.0,23.0,74.0,SSW,13.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 00:30:00,VTBD,28.0,23.0,74.0,SW,13.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 01:00:00,VTBD,29.0,23.0,70.0,SW,13.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 01:30:00,VTBD,28.0,23.0,74.0,SSW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 02:00:00,VTBD,28.0,23.0,74.0,SW,9.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-27 02:30:00,VTBD,28.0,23.0,74.0,SW,7.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-27 03:00:00,VTBD,28.0,23.0,74.0,SW,9.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-27 03:30:00,VTBD,28.0,23.0,74.0,WSW,7.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-27 04:00:00,VTBD,29.0,23.0,70.0,WSW,9.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 04:30:00,VTBD,28.0,23.0,74.0,SSW,7.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 05:00:00,VTBD,28.0,23.0,74.0,SSW,9.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 05:30:00,VTBD,28.0,23.0,74.0,SSW,9.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 06:00:00,VTBD,28.0,23.0,74.0,SSW,9.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-27 06:30:00,VTBD,28.0,23.0,74.0,SSW,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 07:00:00,VTBD,28.0,23.0,74.0,SSW,7.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 07:30:00,VTBD,29.0,24.0,74.0,SSW,7.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 08:00:00,VTBD,29.0,24.0,74.0,SSW,13.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 08:30:00,VTBD,30.0,24.0,70.0,SSW,15.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 09:00:00,VTBD,30.0,24.0,70.0,S,15.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 09:30:00,VTBD,31.0,24.0,66.0,S,15.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 10:00:00,VTBD,31.0,24.0,66.0,SSW,15.0,,1008.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 10:30:00,VTBD,31.0,24.0,66.0,SSW,15.0,,1008.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 11:00:00,VTBD,31.0,24.0,66.0,SSW,17.0,,1008.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 11:30:00,VTBD,32.0,24.0,62.0,SSW,19.0,,1008.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 12:00:00,VTBD,32.0,24.0,62.0,SSW,19.0,,1007.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 12:30:00,VTBD,32.0,24.0,62.0,SSW,17.0,,1007.64,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 13:00:00,VTBD,33.0,24.0,59.0,SW,17.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 13:30:00,VTBD,32.0,24.0,62.0,SW,22.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 14:00:00,VTBD,32.0,24.0,62.0,SW,17.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 14:30:00,VTBD,33.0,23.0,55.0,WSW,19.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 15:00:00,VTBD,33.0,23.0,55.0,WSW,17.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 15:30:00,VTBD,33.0,23.0,55.0,W,17.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 16:00:00,VTBD,33.0,23.0,55.0,WSW,22.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 16:30:00,VTBD,32.0,24.0,62.0,SSW,20.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 17:00:00,VTBD,32.0,24.0,62.0,SW,17.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 17:30:00,VTBD,33.0,22.0,52.0,WSW,22.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 18:00:00,VTBD,31.0,24.0,66.0,SSW,19.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 18:30:00,VTBD,30.0,24.0,70.0,SSW,19.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-27 19:00:00,VTBD,30.0,24.0,70.0,SW,17.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 19:30:00,VTBD,31.0,22.0,58.0,SW,22.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 20:00:00,VTBD,31.0,22.0,58.0,WSW,19.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 20:30:00,VTBD,31.0,22.0,58.0,WSW,20.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 21:00:00,VTBD,30.0,22.0,62.0,WSW,17.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-27 21:30:00,VTBD,30.0,22.0,62.0,WSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-27 22:00:00,VTBD,30.0,22.0,62.0,WSW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-27 22:30:00,VTBD,30.0,22.0,62.0,WSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-27 23:00:00,VTBD,30.0,22.0,62.0,WSW,17.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-27 23:30:00,VTBD,29.0,22.0,66.0,WSW,19.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 00:00:00,VTBD,29.0,22.0,66.0,WSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 00:30:00,VTBD,29.0,22.0,66.0,WSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 01:00:00,VTBD,29.0,22.0,66.0,WSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 01:30:00,VTBD,29.0,22.0,66.0,WSW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 02:00:00,VTBD,28.0,22.0,70.0,SW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 02:30:00,VTBD,28.0,22.0,70.0,SW,11.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 03:00:00,VTBD,28.0,22.0,70.0,WSW,9.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-28 03:30:00,VTBD,28.0,22.0,70.0,SW,11.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-28 04:00:00,VTBD,28.0,22.0,70.0,SW,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 04:30:00,VTBD,27.0,22.0,74.0,SSW,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 05:00:00,VTBD,27.0,22.0,74.0,SSW,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 05:30:00,VTBD,28.0,22.0,70.0,SSW,7.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 06:00:00,VTBD,28.0,22.0,70.0,SSW,6.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 06:30:00,VTBD,28.0,23.0,74.0,S,7.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 07:00:00,VTBD,29.0,23.0,70.0,S,6.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-28 07:30:00,VTBD,29.0,23.0,70.0,SSW,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 08:00:00,VTBD,30.0,24.0,70.0,S,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 08:30:00,VTBD,30.0,24.0,70.0,S,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 09:00:00,VTBD,31.0,24.0,66.0,S,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-28 09:30:00,VTBD,31.0,24.0,66.0,S,15.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-28 10:00:00,VTBD,32.0,24.0,62.0,SSW,15.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 10:30:00,VTBD,32.0,24.0,62.0,SSW,15.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 11:00:00,VTBD,32.0,24.0,62.0,SSW,13.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 11:30:00,VTBD,32.0,24.0,62.0,SW,13.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 12:00:00,VTBD,32.0,25.0,66.0,SSW,15.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 12:30:00,VTBD,32.0,24.0,62.0,WSW,11.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 13:00:00,VTBD,33.0,24.0,59.0,WSW,13.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 13:30:00,VTBD,32.0,24.0,62.0,SSW,13.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 14:00:00,VTBD,33.0,24.0,59.0,SW,13.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 14:30:00,VTBD,33.0,25.0,63.0,SSW,11.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 15:00:00,VTBD,33.0,25.0,63.0,SSW,19.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 15:30:00,VTBD,32.0,25.0,66.0,SSW,20.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 16:00:00,VTBD,32.0,25.0,66.0,S,24.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 16:30:00,VTBD,32.0,25.0,66.0,S,22.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 17:00:00,VTBD,31.0,25.0,70.0,S,22.0,,1004.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 17:30:00,VTBD,30.0,25.0,74.0,S,24.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 18:00:00,VTBD,26.0,25.0,94.0,WNW,24.0,,1005.64,,Rain,True,2,wunderground.com
+2026-08-28 18:30:00,VTBD,26.0,26.0,100.0,SSW,7.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-28 19:00:00,VTBD,28.0,26.0,89.0,SW,9.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-28 19:30:00,VTBD,28.0,26.0,89.0,VAR,2.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-28 20:00:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-28 20:30:00,VTBD,28.0,27.0,94.0,VAR,2.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-28 21:00:00,VTBD,28.0,27.0,94.0,S,4.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-28 21:30:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-28 22:00:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-28 22:30:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-28 23:00:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-28 23:30:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-29 00:00:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 00:30:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-29 01:00:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-29 01:30:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-29 02:00:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-29 02:30:00,VTBD,28.0,27.0,94.0,S,6.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-29 03:00:00,VTBD,27.0,26.0,94.0,S,4.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-29 03:30:00,VTBD,27.0,26.0,94.0,S,6.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-29 04:00:00,VTBD,27.0,26.0,94.0,SSW,7.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-29 04:30:00,VTBD,27.0,25.0,89.0,S,6.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 05:00:00,VTBD,27.0,25.0,89.0,SSW,7.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 05:30:00,VTBD,27.0,25.0,89.0,SSW,7.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 06:00:00,VTBD,27.0,25.0,89.0,S,6.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 06:30:00,VTBD,27.0,25.0,89.0,S,6.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 07:00:00,VTBD,28.0,25.0,84.0,S,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 07:30:00,VTBD,28.0,26.0,89.0,SSW,9.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 08:00:00,VTBD,29.0,26.0,84.0,SSW,7.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 08:30:00,VTBD,30.0,25.0,74.0,SSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 09:00:00,VTBD,30.0,25.0,74.0,S,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 09:30:00,VTBD,30.0,25.0,74.0,S,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 10:00:00,VTBD,31.0,25.0,70.0,SSW,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 10:30:00,VTBD,31.0,25.0,70.0,SSW,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 11:00:00,VTBD,31.0,25.0,70.0,SSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 11:30:00,VTBD,32.0,25.0,66.0,SSW,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 12:00:00,VTBD,32.0,24.0,62.0,SSW,9.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 12:30:00,VTBD,32.0,25.0,66.0,SSW,7.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 13:00:00,VTBD,32.0,24.0,62.0,SW,13.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-29 13:30:00,VTBD,33.0,25.0,63.0,SSW,13.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 14:00:00,VTBD,32.0,24.0,62.0,SSW,11.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 14:30:00,VTBD,31.0,25.0,70.0,S,19.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 15:00:00,VTBD,26.0,23.0,83.0,WSW,44.0,,1006.64,,Heavy T-Storm / Windy,True,3,wunderground.com
+2026-08-29 15:30:00,VTBD,24.0,23.0,94.0,SSW,17.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-29 16:00:00,VTBD,25.0,24.0,94.0,S,11.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-29 16:30:00,VTBD,25.0,25.0,100.0,S,13.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-29 17:00:00,VTBD,26.0,25.0,94.0,S,11.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-29 17:30:00,VTBD,27.0,26.0,94.0,S,11.0,,1004.64,,Fair,False,0,wunderground.com
+2026-08-29 18:00:00,VTBD,27.0,25.0,89.0,S,9.0,,1005.64,,Fair,False,0,wunderground.com
+2026-08-29 18:30:00,VTBD,27.0,25.0,89.0,S,11.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-29 19:00:00,VTBD,27.0,26.0,94.0,S,7.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-29 19:30:00,VTBD,27.0,26.0,94.0,S,4.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 20:00:00,VTBD,27.0,26.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-29 20:30:00,VTBD,28.0,26.0,89.0,VAR,4.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 21:00:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 21:30:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-29 22:00:00,VTBD,28.0,26.0,89.0,E,6.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 22:30:00,VTBD,27.0,26.0,94.0,ENE,4.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 23:00:00,VTBD,27.0,26.0,94.0,ENE,6.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-29 23:30:00,VTBD,27.0,26.0,94.0,ENE,6.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-30 00:00:00,VTBD,27.0,26.0,94.0,ENE,9.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-30 00:30:00,VTBD,27.0,26.0,94.0,ENE,6.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 01:00:00,VTBD,27.0,26.0,94.0,ESE,4.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 01:30:00,VTBD,27.0,26.0,94.0,ESE,4.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 02:00:00,VTBD,26.0,26.0,100.0,ESE,4.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 02:30:00,VTBD,26.0,26.0,100.0,SE,4.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 03:00:00,VTBD,26.0,26.0,100.0,VAR,4.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 03:30:00,VTBD,26.0,26.0,100.0,ESE,2.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 04:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 04:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 05:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 05:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 06:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 06:30:00,VTBD,27.0,26.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 07:00:00,VTBD,27.0,26.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 07:30:00,VTBD,28.0,26.0,89.0,S,6.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 08:00:00,VTBD,29.0,26.0,84.0,S,6.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 08:30:00,VTBD,30.0,26.0,79.0,SSW,11.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 09:00:00,VTBD,30.0,26.0,79.0,SSW,9.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 09:30:00,VTBD,31.0,25.0,70.0,SSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 10:00:00,VTBD,31.0,25.0,70.0,SSW,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 10:30:00,VTBD,32.0,25.0,66.0,SSW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 11:00:00,VTBD,32.0,24.0,62.0,SSW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 11:30:00,VTBD,32.0,24.0,62.0,SW,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 12:00:00,VTBD,33.0,24.0,59.0,SW,13.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-30 12:30:00,VTBD,32.0,24.0,62.0,SW,15.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 13:00:00,VTBD,33.0,25.0,63.0,WSW,15.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 13:30:00,VTBD,33.0,24.0,59.0,SW,13.0,,1007.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 14:00:00,VTBD,34.0,24.0,56.0,SW,15.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-30 14:30:00,VTBD,33.0,24.0,59.0,SW,19.0,,1006.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 15:00:00,VTBD,33.0,24.0,59.0,SSW,11.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-30 15:30:00,VTBD,33.0,25.0,63.0,S,11.0,,1005.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 16:00:00,VTBD,30.0,23.0,66.0,SW,28.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-30 16:30:00,VTBD,25.0,24.0,94.0,WSW,22.0,,1006.64,,Rain,True,2,wunderground.com
+2026-08-30 17:00:00,VTBD,26.0,24.0,89.0,SSW,11.0,,1005.64,,Light Rain,True,1,wunderground.com
+2026-08-30 17:30:00,VTBD,27.0,26.0,94.0,SSW,9.0,,1005.64,,Fair,False,0,wunderground.com
+2026-08-30 18:00:00,VTBD,27.0,26.0,94.0,SW,9.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-30 18:30:00,VTBD,28.0,26.0,89.0,S,7.0,,1006.64,,Fair,False,0,wunderground.com
+2026-08-30 19:00:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-30 19:30:00,VTBD,28.0,26.0,89.0,NE,6.0,,1008.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 20:00:00,VTBD,27.0,26.0,94.0,NE,7.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-30 20:30:00,VTBD,27.0,26.0,94.0,NNE,7.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-30 21:00:00,VTBD,27.0,26.0,94.0,NE,9.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-30 21:30:00,VTBD,26.0,25.0,94.0,NE,7.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-30 22:00:00,VTBD,26.0,25.0,94.0,ENE,4.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-30 22:30:00,VTBD,26.0,25.0,94.0,CALM,0.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-30 23:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-30 23:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 00:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 00:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 01:00:00,VTBD,26.0,25.0,94.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 01:30:00,VTBD,26.0,25.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 02:00:00,VTBD,26.0,25.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 02:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 03:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 03:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 04:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 04:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 05:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 05:30:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 06:00:00,VTBD,26.0,26.0,100.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 06:30:00,VTBD,27.0,26.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 07:00:00,VTBD,27.0,26.0,94.0,CALM,0.0,,1007.64,,Fair,False,0,wunderground.com
+2026-08-31 07:30:00,VTBD,28.0,27.0,94.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 08:00:00,VTBD,28.0,26.0,89.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 08:30:00,VTBD,29.0,26.0,84.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 09:00:00,VTBD,30.0,27.0,84.0,CALM,0.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 09:30:00,VTBD,31.0,25.0,70.0,SW,7.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-31 10:00:00,VTBD,31.0,24.0,66.0,SW,11.0,,1009.64,,Fair,False,0,wunderground.com
+2026-08-31 10:30:00,VTBD,31.0,24.0,66.0,WSW,15.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-31 11:00:00,VTBD,31.0,24.0,66.0,W,15.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-31 11:30:00,VTBD,31.0,24.0,66.0,W,15.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 12:00:00,VTBD,31.0,24.0,66.0,W,17.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 12:30:00,VTBD,31.0,24.0,66.0,W,22.0,,1008.64,,Fair,False,0,wunderground.com
+2026-08-31 13:00:00,VTBD,31.0,24.0,66.0,W,17.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 13:30:00,VTBD,30.0,24.0,70.0,W,15.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 14:00:00,VTBD,30.0,24.0,70.0,W,15.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 14:30:00,VTBD,30.0,25.0,74.0,W,11.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 15:00:00,VTBD,30.0,24.0,70.0,W,13.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 15:30:00,VTBD,30.0,24.0,70.0,W,11.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 16:00:00,VTBD,30.0,24.0,70.0,W,17.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 16:30:00,VTBD,30.0,25.0,74.0,W,15.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 17:00:00,VTBD,30.0,25.0,74.0,W,11.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 17:30:00,VTBD,29.0,24.0,74.0,W,15.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 18:00:00,VTBD,28.0,24.0,79.0,W,19.0,,1006.64,,Light Rain,True,1,wunderground.com
+2026-08-31 18:30:00,VTBD,28.0,24.0,79.0,WSW,13.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 19:00:00,VTBD,27.0,24.0,84.0,WSW,11.0,,1007.64,,Light Rain,True,1,wunderground.com
+2026-08-31 19:30:00,VTBD,28.0,24.0,79.0,W,13.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-31 20:00:00,VTBD,27.0,24.0,84.0,WSW,9.0,,1008.64,,Light Rain,True,1,wunderground.com
+2026-08-31 20:30:00,VTBD,27.0,25.0,89.0,W,9.0,,1009.64,,Light Rain,True,1,wunderground.com
+2026-08-31 21:00:00,VTBD,27.0,24.0,84.0,WNW,7.0,,1009.64,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 21:30:00,VTBD,27.0,24.0,84.0,WNW,6.0,,1010.64,,Fair,False,0,wunderground.com
+2026-08-31 22:00:00,VTBD,27.0,24.0,84.0,W,7.0,,1010.64,,Fair,False,0,wunderground.com
+2026-08-31 22:30:00,VTBD,27.0,24.0,84.0,WNW,7.0,,1010.64,,Fair,False,0,wunderground.com
+2026-08-31 23:00:00,VTBD,27.0,24.0,84.0,W,7.0,,1010.64,,Fair,False,0,wunderground.com
+2026-08-31 23:30:00,VTBD,27.0,24.0,84.0,W,9.0,,1010.64,,Fair,False,0,wunderground.com
+2026-08-25 00:00:00,VTBS,30.0,20.0,55.0,WSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 00:30:00,VTBS,29.0,21.0,62.0,WSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 01:00:00,VTBS,29.0,21.0,62.0,WSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 01:30:00,VTBS,29.0,21.0,62.0,W,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 02:00:00,VTBS,29.0,21.0,62.0,W,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 02:30:00,VTBS,29.0,21.0,62.0,WSW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 03:00:00,VTBS,29.0,21.0,62.0,WSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 03:30:00,VTBS,28.0,21.0,66.0,W,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 04:00:00,VTBS,28.0,21.0,66.0,W,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 04:30:00,VTBS,28.0,21.0,66.0,WSW,7.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 05:00:00,VTBS,28.0,21.0,66.0,WSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 05:30:00,VTBS,28.0,21.0,66.0,WSW,7.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 06:00:00,VTBS,28.0,21.0,66.0,SW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 06:30:00,VTBS,28.0,21.0,66.0,SW,7.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 07:00:00,VTBS,28.0,21.0,66.0,WSW,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 07:30:00,VTBS,29.0,22.0,66.0,WSW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 08:00:00,VTBS,30.0,22.0,62.0,WSW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 08:30:00,VTBS,30.0,21.0,58.0,W,15.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 09:00:00,VTBS,31.0,21.0,55.0,W,15.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 09:30:00,VTBS,31.0,21.0,55.0,W,19.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 10:00:00,VTBS,31.0,21.0,55.0,W,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 10:30:00,VTBS,32.0,21.0,52.0,W,15.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 11:00:00,VTBS,33.0,21.0,49.0,W,15.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 11:30:00,VTBS,33.0,21.0,49.0,W,24.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 12:00:00,VTBS,33.0,21.0,49.0,W,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 12:30:00,VTBS,33.0,21.0,49.0,WSW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 13:00:00,VTBS,32.0,22.0,55.0,SSW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 13:30:00,VTBS,31.0,23.0,62.0,SW,19.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-25 14:00:00,VTBS,31.0,22.0,58.0,SW,24.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 14:30:00,VTBS,32.0,22.0,55.0,SSW,15.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 15:00:00,VTBS,32.0,22.0,55.0,SW,19.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 15:30:00,VTBS,31.0,22.0,58.0,SW,26.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 16:00:00,VTBS,31.0,23.0,62.0,SSW,17.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 16:30:00,VTBS,29.0,24.0,74.0,SW,15.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 17:00:00,VTBS,30.0,23.0,66.0,WSW,15.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-25 17:30:00,VTBS,30.0,23.0,66.0,SW,17.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-25 18:00:00,VTBS,30.0,23.0,66.0,WSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 18:30:00,VTBS,30.0,23.0,66.0,SW,9.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 19:00:00,VTBS,30.0,23.0,66.0,WNW,9.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-25 19:30:00,VTBS,30.0,21.0,58.0,WNW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 20:00:00,VTBS,29.0,21.0,62.0,W,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 20:30:00,VTBS,29.0,21.0,62.0,W,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-25 21:00:00,VTBS,29.0,21.0,62.0,WNW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 21:30:00,VTBS,28.0,21.0,66.0,WNW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 22:00:00,VTBS,28.0,22.0,70.0,WNW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-25 22:30:00,VTBS,29.0,22.0,66.0,WNW,7.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 23:00:00,VTBS,29.0,22.0,66.0,W,6.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-25 23:30:00,VTBS,29.0,22.0,66.0,W,9.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 00:00:00,VTBS,29.0,22.0,66.0,W,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 00:30:00,VTBS,29.0,22.0,66.0,WSW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 01:00:00,VTBS,29.0,22.0,66.0,W,11.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 01:30:00,VTBS,29.0,22.0,66.0,WSW,9.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 02:00:00,VTBS,29.0,22.0,66.0,WSW,13.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 02:30:00,VTBS,29.0,22.0,66.0,W,11.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 03:00:00,VTBS,29.0,22.0,66.0,WSW,13.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 03:30:00,VTBS,29.0,22.0,66.0,W,11.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 04:00:00,VTBS,28.0,22.0,70.0,W,11.0,,1006.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 04:30:00,VTBS,29.0,22.0,66.0,WSW,15.0,,1006.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 05:00:00,VTBS,28.0,23.0,74.0,SW,15.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-26 05:30:00,VTBS,28.0,22.0,70.0,SW,17.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 06:00:00,VTBS,28.0,23.0,74.0,SW,15.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 06:30:00,VTBS,28.0,23.0,74.0,WSW,13.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 07:00:00,VTBS,28.0,23.0,74.0,WSW,11.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 07:30:00,VTBS,28.0,22.0,70.0,WSW,11.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 08:00:00,VTBS,29.0,23.0,70.0,SW,17.0,,1008.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 08:30:00,VTBS,29.0,23.0,70.0,SW,17.0,,1008.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 09:00:00,VTBS,30.0,23.0,66.0,W,15.0,,1008.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 09:30:00,VTBS,30.0,23.0,66.0,WSW,20.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 10:00:00,VTBS,31.0,22.0,58.0,WSW,19.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 10:30:00,VTBS,31.0,22.0,58.0,W,22.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 11:00:00,VTBS,32.0,22.0,55.0,W,20.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 11:30:00,VTBS,32.0,22.0,55.0,SW,22.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-26 12:00:00,VTBS,32.0,23.0,59.0,SSW,20.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-26 12:30:00,VTBS,32.0,23.0,59.0,SW,22.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-26 13:00:00,VTBS,31.0,23.0,62.0,SSW,28.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-26 13:30:00,VTBS,32.0,23.0,59.0,SW,26.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 14:00:00,VTBS,32.0,23.0,59.0,SW,22.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 14:30:00,VTBS,32.0,24.0,62.0,SW,19.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 15:00:00,VTBS,32.0,23.0,59.0,SW,17.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 15:30:00,VTBS,32.0,23.0,59.0,SSW,24.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 16:00:00,VTBS,32.0,23.0,59.0,SSW,24.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-26 16:30:00,VTBS,31.0,23.0,62.0,SSW,22.0,,1004.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 17:00:00,VTBS,31.0,23.0,62.0,SSW,26.0,,1004.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 17:30:00,VTBS,31.0,23.0,62.0,SSW,22.0,,1004.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 18:00:00,VTBS,31.0,23.0,62.0,SSW,20.0,,1004.76,,Fair,False,0,wunderground.com
+2026-08-26 18:30:00,VTBS,31.0,23.0,62.0,SSW,20.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 19:00:00,VTBS,31.0,23.0,62.0,SW,24.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 19:30:00,VTBS,30.0,23.0,66.0,SW,20.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 20:00:00,VTBS,30.0,23.0,66.0,SW,20.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 20:30:00,VTBS,30.0,23.0,66.0,SW,15.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-26 21:00:00,VTBS,30.0,23.0,66.0,SSW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-26 21:30:00,VTBS,30.0,23.0,66.0,SW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 22:00:00,VTBS,30.0,23.0,66.0,SSW,15.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 22:30:00,VTBS,29.0,23.0,70.0,SSW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 23:00:00,VTBS,29.0,23.0,70.0,SSW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-26 23:30:00,VTBS,29.0,22.0,66.0,SW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-27 00:00:00,VTBS,29.0,23.0,70.0,SSW,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 00:30:00,VTBS,29.0,23.0,70.0,SSW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 01:00:00,VTBS,29.0,23.0,70.0,SW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 01:30:00,VTBS,29.0,23.0,70.0,SW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 02:00:00,VTBS,29.0,23.0,70.0,SSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 02:30:00,VTBS,29.0,23.0,70.0,SW,9.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 03:00:00,VTBS,28.0,23.0,74.0,SW,9.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 03:30:00,VTBS,29.0,23.0,70.0,SW,13.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 04:00:00,VTBS,29.0,23.0,70.0,SW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 04:30:00,VTBS,29.0,23.0,70.0,SW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 05:00:00,VTBS,29.0,24.0,74.0,SSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 05:30:00,VTBS,29.0,24.0,74.0,SSW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 06:00:00,VTBS,28.0,23.0,74.0,SSW,15.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 06:30:00,VTBS,28.0,24.0,79.0,SSW,17.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 07:00:00,VTBS,29.0,23.0,70.0,SSW,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 07:30:00,VTBS,29.0,24.0,74.0,SSW,22.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 08:00:00,VTBS,30.0,23.0,66.0,SSW,22.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 08:30:00,VTBS,30.0,23.0,66.0,SSW,24.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 09:00:00,VTBS,30.0,23.0,66.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 09:30:00,VTBS,30.0,23.0,66.0,SSW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 10:00:00,VTBS,30.0,23.0,66.0,SSW,24.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 10:30:00,VTBS,30.0,23.0,66.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 11:00:00,VTBS,31.0,24.0,66.0,SSW,26.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 11:30:00,VTBS,31.0,25.0,70.0,SSW,26.0,,1008.76,,Light Rain,True,1,wunderground.com
+2026-08-27 12:00:00,VTBS,31.0,24.0,66.0,SSW,26.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 12:30:00,VTBS,31.0,23.0,62.0,SSW,28.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 13:00:00,VTBS,31.0,24.0,66.0,SW,24.0,,1006.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 13:30:00,VTBS,32.0,24.0,62.0,SSW,28.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-27 14:00:00,VTBS,32.0,23.0,59.0,SW,24.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 14:30:00,VTBS,32.0,23.0,59.0,SW,24.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 15:00:00,VTBS,32.0,23.0,59.0,SSW,26.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 15:30:00,VTBS,32.0,24.0,62.0,SSW,24.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-27 16:00:00,VTBS,32.0,24.0,62.0,SSW,22.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 16:30:00,VTBS,32.0,23.0,59.0,SW,22.0,,1004.76,,Fair,False,0,wunderground.com
+2026-08-27 17:00:00,VTBS,32.0,24.0,62.0,SSW,24.0,,1004.76,,Fair,False,0,wunderground.com
+2026-08-27 17:30:00,VTBS,30.0,24.0,70.0,SSW,28.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 18:00:00,VTBS,30.0,24.0,70.0,SSW,26.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 18:30:00,VTBS,31.0,24.0,66.0,SSW,24.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-27 19:00:00,VTBS,30.0,25.0,74.0,S,20.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 19:30:00,VTBS,30.0,25.0,74.0,SSW,15.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 20:00:00,VTBS,30.0,24.0,70.0,SSW,13.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-27 20:30:00,VTBS,31.0,23.0,62.0,SW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 21:00:00,VTBS,31.0,22.0,58.0,W,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-27 21:30:00,VTBS,30.0,22.0,62.0,WSW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-27 22:00:00,VTBS,30.0,22.0,62.0,WSW,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-27 22:30:00,VTBS,30.0,22.0,62.0,WSW,13.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-27 23:00:00,VTBS,30.0,21.0,58.0,WSW,13.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-27 23:30:00,VTBS,30.0,22.0,62.0,W,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 00:00:00,VTBS,29.0,21.0,62.0,W,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 00:30:00,VTBS,29.0,22.0,66.0,SW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 01:00:00,VTBS,29.0,23.0,70.0,SW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 01:30:00,VTBS,29.0,23.0,70.0,SW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 02:00:00,VTBS,29.0,22.0,66.0,SW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 02:30:00,VTBS,29.0,22.0,66.0,SW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 03:00:00,VTBS,29.0,22.0,66.0,SW,9.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-28 03:30:00,VTBS,29.0,22.0,66.0,SW,11.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-28 04:00:00,VTBS,29.0,22.0,66.0,SW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 04:30:00,VTBS,28.0,23.0,74.0,SSW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 05:00:00,VTBS,28.0,23.0,74.0,SSW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 05:30:00,VTBS,29.0,23.0,70.0,SSW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 06:00:00,VTBS,28.0,22.0,70.0,SSW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 06:30:00,VTBS,28.0,23.0,74.0,SSW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 07:00:00,VTBS,29.0,23.0,70.0,S,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 07:30:00,VTBS,29.0,24.0,74.0,S,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 08:00:00,VTBS,29.0,23.0,70.0,SSW,20.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 08:30:00,VTBS,30.0,23.0,66.0,SSW,22.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 09:00:00,VTBS,30.0,24.0,70.0,SSW,22.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-28 09:30:00,VTBS,30.0,24.0,70.0,S,22.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-28 10:00:00,VTBS,30.0,24.0,70.0,S,24.0,,1009.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 10:30:00,VTBS,31.0,24.0,66.0,SSW,24.0,,1009.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 11:00:00,VTBS,31.0,24.0,66.0,SSW,22.0,,1009.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 11:30:00,VTBS,31.0,24.0,66.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 12:00:00,VTBS,32.0,25.0,66.0,S,20.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 12:30:00,VTBS,32.0,24.0,62.0,SSW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 13:00:00,VTBS,32.0,24.0,62.0,SSW,26.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 13:30:00,VTBS,32.0,24.0,62.0,SSW,24.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 14:00:00,VTBS,33.0,24.0,59.0,SSW,22.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-28 14:30:00,VTBS,32.0,24.0,62.0,S,30.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-28 15:00:00,VTBS,32.0,25.0,66.0,S,30.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 15:30:00,VTBS,31.0,24.0,66.0,S,28.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-28 16:00:00,VTBS,31.0,24.0,66.0,S,30.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-28 16:30:00,VTBS,31.0,25.0,70.0,S,33.0,,1005.76,,Fair / Windy,False,0,wunderground.com
+2026-08-28 17:00:00,VTBS,30.0,24.0,70.0,S,31.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 17:30:00,VTBS,30.0,25.0,74.0,S,30.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 18:00:00,VTBS,29.0,25.0,79.0,S,26.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-28 18:30:00,VTBS,30.0,25.0,74.0,SSW,22.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-28 19:00:00,VTBS,28.0,25.0,84.0,SSW,19.0,,1005.76,,Light Rain,True,1,wunderground.com
+2026-08-28 19:30:00,VTBS,29.0,24.0,74.0,SSW,15.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-28 20:00:00,VTBS,29.0,26.0,84.0,SSW,15.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-28 20:30:00,VTBS,29.0,25.0,79.0,SW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 21:00:00,VTBS,29.0,25.0,79.0,SSW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-28 21:30:00,VTBS,30.0,25.0,74.0,SW,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 22:00:00,VTBS,30.0,25.0,74.0,SW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 22:30:00,VTBS,29.0,25.0,79.0,SW,13.0,,1009.76,,Light Rain,True,1,wunderground.com
+2026-08-28 23:00:00,VTBS,29.0,24.0,74.0,SW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-28 23:30:00,VTBS,29.0,24.0,74.0,SSW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 00:00:00,VTBS,29.0,24.0,74.0,SW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 00:30:00,VTBS,29.0,24.0,74.0,SSW,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 01:00:00,VTBS,29.0,24.0,74.0,SSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 01:30:00,VTBS,29.0,24.0,74.0,SSW,15.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 02:00:00,VTBS,29.0,24.0,74.0,SSW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 02:30:00,VTBS,29.0,24.0,74.0,SW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 03:00:00,VTBS,29.0,24.0,74.0,SSW,17.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 03:30:00,VTBS,28.0,24.0,79.0,SSW,15.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 04:00:00,VTBS,28.0,24.0,79.0,SSW,17.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 04:30:00,VTBS,28.0,24.0,79.0,SSW,15.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 05:00:00,VTBS,28.0,24.0,79.0,SSW,19.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 05:30:00,VTBS,28.0,24.0,79.0,SSW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 06:00:00,VTBS,28.0,25.0,84.0,S,19.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 06:30:00,VTBS,28.0,25.0,84.0,SSW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 07:00:00,VTBS,29.0,25.0,79.0,SSW,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 07:30:00,VTBS,29.0,25.0,79.0,S,20.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 08:00:00,VTBS,29.0,25.0,79.0,SSW,20.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 08:30:00,VTBS,29.0,25.0,79.0,SSW,24.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 09:00:00,VTBS,30.0,24.0,70.0,SSW,22.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 09:30:00,VTBS,30.0,24.0,70.0,SSW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 10:00:00,VTBS,31.0,24.0,66.0,SSW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 10:30:00,VTBS,31.0,25.0,70.0,SSW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 11:00:00,VTBS,31.0,24.0,66.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 11:30:00,VTBS,32.0,24.0,62.0,SSW,19.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 12:00:00,VTBS,32.0,24.0,62.0,SSW,19.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 12:30:00,VTBS,32.0,23.0,59.0,SW,20.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 13:00:00,VTBS,32.0,24.0,62.0,SSW,22.0,,1007.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 13:30:00,VTBS,32.0,23.0,59.0,SSW,22.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 14:00:00,VTBS,32.0,24.0,62.0,SSW,26.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 14:30:00,VTBS,32.0,23.0,59.0,S,26.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-29 15:00:00,VTBS,31.0,24.0,66.0,SSW,31.0,,1005.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-29 15:30:00,VTBS,28.0,26.0,89.0,WSW,20.0,,1006.76,,Light Rain with Thunder,True,3,wunderground.com
+2026-08-29 16:00:00,VTBS,27.0,26.0,94.0,SSW,15.0,,1006.76,,Light Rain with Thunder,True,3,wunderground.com
+2026-08-29 16:30:00,VTBS,27.0,25.0,89.0,S,17.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-29 17:00:00,VTBS,27.0,26.0,94.0,S,15.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-29 17:30:00,VTBS,27.0,27.0,100.0,SSW,17.0,,1005.76,,Fair,False,0,wunderground.com
+2026-08-29 18:00:00,VTBS,27.0,27.0,100.0,S,20.0,,1005.76,,Light Rain,True,1,wunderground.com
+2026-08-29 18:30:00,VTBS,27.0,27.0,100.0,S,17.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-29 19:00:00,VTBS,28.0,28.0,100.0,S,20.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-29 19:30:00,VTBS,28.0,28.0,100.0,SSW,13.0,,1007.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-29 20:00:00,VTBS,28.0,28.0,100.0,SSW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-29 20:30:00,VTBS,28.0,27.0,94.0,SSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 21:00:00,VTBS,28.0,27.0,94.0,SSW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 21:30:00,VTBS,28.0,26.0,89.0,SSW,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-29 22:00:00,VTBS,28.0,25.0,84.0,SSW,7.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-29 22:30:00,VTBS,28.0,24.0,79.0,SW,6.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-29 23:00:00,VTBS,28.0,24.0,79.0,SW,7.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-29 23:30:00,VTBS,28.0,24.0,79.0,SSW,6.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-30 00:00:00,VTBS,28.0,25.0,84.0,CALM,0.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-30 00:30:00,VTBS,28.0,25.0,84.0,VAR,4.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 01:00:00,VTBS,28.0,25.0,84.0,SSW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 01:30:00,VTBS,28.0,24.0,79.0,S,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 02:00:00,VTBS,28.0,25.0,84.0,S,9.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 02:30:00,VTBS,28.0,25.0,84.0,S,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 03:00:00,VTBS,28.0,26.0,89.0,SSW,7.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 03:30:00,VTBS,28.0,27.0,94.0,SSW,7.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 04:00:00,VTBS,28.0,26.0,89.0,S,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 04:30:00,VTBS,27.0,26.0,94.0,SSW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 05:00:00,VTBS,28.0,26.0,89.0,SSW,13.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 05:30:00,VTBS,28.0,26.0,89.0,SSW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 06:00:00,VTBS,28.0,26.0,89.0,SSW,9.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 06:30:00,VTBS,28.0,26.0,89.0,SSW,11.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 07:00:00,VTBS,28.0,27.0,94.0,SSW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 07:30:00,VTBS,29.0,27.0,89.0,SSW,15.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 08:00:00,VTBS,30.0,26.0,79.0,SSW,19.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 08:30:00,VTBS,30.0,26.0,79.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 09:00:00,VTBS,31.0,25.0,70.0,SW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 09:30:00,VTBS,31.0,25.0,70.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 10:00:00,VTBS,31.0,24.0,66.0,SSW,22.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 10:30:00,VTBS,31.0,23.0,62.0,SW,20.0,,1009.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 11:00:00,VTBS,31.0,23.0,62.0,SSW,19.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 11:30:00,VTBS,32.0,23.0,59.0,SSW,19.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 12:00:00,VTBS,32.0,23.0,59.0,SSW,20.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 12:30:00,VTBS,32.0,22.0,55.0,SW,19.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 13:00:00,VTBS,32.0,22.0,55.0,SW,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 13:30:00,VTBS,32.0,23.0,59.0,SSW,19.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 14:00:00,VTBS,32.0,24.0,62.0,S,20.0,,1006.76,,Fair,False,0,wunderground.com
+2026-08-30 14:30:00,VTBS,32.0,25.0,66.0,S,22.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 15:00:00,VTBS,32.0,24.0,62.0,S,26.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 15:30:00,VTBS,32.0,24.0,62.0,S,26.0,,1005.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-30 16:00:00,VTBS,31.0,24.0,66.0,S,26.0,,1005.76,,Showers in the Vicinity,True,2,wunderground.com
+2026-08-30 16:30:00,VTBS,31.0,24.0,66.0,SSW,24.0,,1005.76,,Light Rain,True,1,wunderground.com
+2026-08-30 17:00:00,VTBS,30.0,25.0,74.0,SSW,22.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-30 17:30:00,VTBS,29.0,26.0,84.0,SW,11.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-30 18:00:00,VTBS,29.0,27.0,89.0,SSW,15.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-30 18:30:00,VTBS,29.0,27.0,89.0,SSW,6.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-30 19:00:00,VTBS,29.0,27.0,89.0,SSW,7.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-30 19:30:00,VTBS,29.0,27.0,89.0,VAR,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 20:00:00,VTBS,29.0,27.0,89.0,VAR,4.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-30 20:30:00,VTBS,29.0,27.0,89.0,VAR,2.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-30 21:00:00,VTBS,28.0,27.0,94.0,NNE,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 21:30:00,VTBS,27.0,26.0,94.0,NNE,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-30 22:00:00,VTBS,27.0,26.0,94.0,NNE,9.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-30 22:30:00,VTBS,27.0,27.0,100.0,VAR,4.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-30 23:00:00,VTBS,27.0,27.0,100.0,E,6.0,,1009.76,,Fair,False,0,wunderground.com
+2026-08-30 23:30:00,VTBS,27.0,26.0,94.0,E,6.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 00:00:00,VTBS,27.0,26.0,94.0,E,6.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 00:30:00,VTBS,27.0,27.0,100.0,ESE,6.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 01:00:00,VTBS,27.0,27.0,100.0,ESE,6.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 01:30:00,VTBS,27.0,27.0,100.0,ESE,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 02:00:00,VTBS,27.0,26.0,94.0,ESE,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 02:30:00,VTBS,27.0,27.0,100.0,ESE,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 03:00:00,VTBS,27.0,27.0,100.0,E,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 03:30:00,VTBS,28.0,28.0,100.0,SSE,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 04:00:00,VTBS,27.0,27.0,100.0,VAR,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 04:30:00,VTBS,27.0,27.0,100.0,VAR,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 05:00:00,VTBS,28.0,28.0,100.0,VAR,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 05:30:00,VTBS,28.0,28.0,100.0,ESE,6.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 06:00:00,VTBS,28.0,28.0,100.0,CALM,0.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 06:30:00,VTBS,28.0,28.0,100.0,SSW,4.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 07:00:00,VTBS,28.0,28.0,100.0,VAR,2.0,,1007.76,,Fair,False,0,wunderground.com
+2026-08-31 07:30:00,VTBS,29.0,27.0,89.0,SSW,6.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 08:00:00,VTBS,29.0,26.0,84.0,SSW,7.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 08:30:00,VTBS,30.0,25.0,74.0,SW,11.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 09:00:00,VTBS,30.0,24.0,70.0,SSW,13.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 09:30:00,VTBS,30.0,24.0,70.0,SW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 10:00:00,VTBS,31.0,23.0,62.0,SW,17.0,,1008.76,,Fair,False,0,wunderground.com
+2026-08-31 10:30:00,VTBS,32.0,22.0,55.0,WSW,15.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 11:00:00,VTBS,32.0,22.0,55.0,WSW,17.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 11:30:00,VTBS,32.0,23.0,59.0,WSW,17.0,,1008.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 12:00:00,VTBS,31.0,23.0,62.0,W,15.0,,1008.76,,Light Rain,True,1,wunderground.com
+2026-08-31 12:30:00,VTBS,32.0,23.0,59.0,W,17.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 13:00:00,VTBS,32.0,23.0,59.0,W,15.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 13:30:00,VTBS,31.0,22.0,58.0,W,19.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-31 14:00:00,VTBS,31.0,23.0,62.0,W,19.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-31 14:30:00,VTBS,30.0,24.0,70.0,WSW,15.0,,1006.76,,Light Rain,True,1,wunderground.com
+2026-08-31 15:00:00,VTBS,30.0,23.0,66.0,WSW,17.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 15:30:00,VTBS,30.0,23.0,66.0,W,15.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 16:00:00,VTBS,30.0,23.0,66.0,W,13.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 16:30:00,VTBS,30.0,23.0,66.0,WSW,15.0,,1006.76,,Partly Cloudy,False,0,wunderground.com
+2026-08-31 17:00:00,VTBS,23.0,23.0,100.0,SW,20.0,,1007.76,,Heavy Rain,True,3,wunderground.com
+2026-08-31 17:30:00,VTBS,25.0,24.0,94.0,SW,7.0,,1006.76,,Light Rain with Thunder,True,3,wunderground.com
+2026-08-31 18:00:00,VTBS,25.0,24.0,94.0,SW,11.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 18:30:00,VTBS,26.0,26.0,100.0,SW,7.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 19:00:00,VTBS,26.0,26.0,100.0,SSW,9.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 19:30:00,VTBS,26.0,26.0,100.0,SSW,11.0,,1007.76,,Light Rain,True,1,wunderground.com
+2026-08-31 20:00:00,VTBS,26.0,26.0,100.0,SW,6.0,,1008.76,,Light Rain,True,1,wunderground.com
+2026-08-31 20:30:00,VTBS,26.0,26.0,100.0,CALM,0.0,,1009.76,,Light Rain,True,1,wunderground.com
+2026-08-31 21:00:00,VTBS,26.0,26.0,100.0,CALM,0.0,,1009.76,,Light Rain,True,1,wunderground.com
+2026-08-31 21:30:00,VTBS,26.0,26.0,100.0,N,4.0,,1010.76,,Light Rain,True,1,wunderground.com
+2026-08-31 22:00:00,VTBS,26.0,26.0,100.0,NNE,6.0,,1010.76,,Light Rain,True,1,wunderground.com
+2026-08-31 22:30:00,VTBS,26.0,26.0,100.0,N,6.0,,1010.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-31 23:00:00,VTBS,27.0,26.0,94.0,N,4.0,,1010.76,,Mostly Cloudy,False,0,wunderground.com
+2026-08-31 23:30:00,VTBS,26.0,26.0,100.0,CALM,0.0,,1009.76,,Mostly Cloudy,False,0,wunderground.com

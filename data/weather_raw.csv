@@ -1,0 +1,673 @@
+station,date,time,temperature,dew_point,humidity,wind,wind_speed,wind_gust,pressure,precip,condition,source
+VTBD,2026-08-25,11:30 PM,29 °C,22 °C,66 %,WSW,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,11:00 PM,29 °C,22 °C,66 %,W,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,10:30 PM,29 °C,22 °C,66 %,W,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,10:00 PM,29 °C,22 °C,66 %,W,13 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,9:30 PM,29 °C,22 °C,66 %,W,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,9:00 PM,29 °C,22 °C,66 %,W,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,8:30 PM,29 °C,21 °C,62 %,W,17 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,8:00 PM,30 °C,21 °C,58 %,W,19 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,7:30 PM,30 °C,21 °C,58 %,W,20 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,7:00 PM,30 °C,21 °C,58 %,W,20 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,6:30 PM,31 °C,21 °C,55 %,W,24 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,6:00 PM,31 °C,22 °C,58 %,W,28 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,5:30 PM,32 °C,22 °C,55 %,W,28 km/h,-,1005.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,5:00 PM,32 °C,22 °C,55 %,W,30 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,4:30 PM,32 °C,22 °C,55 %,W,24 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,4:00 PM,33 °C,22 °C,52 %,WNW,22 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,3:30 PM,33 °C,22 °C,52 %,W,22 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,3:00 PM,33 °C,23 °C,55 %,W,20 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,2:30 PM,33 °C,22 °C,52 %,W,26 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,2:00 PM,34 °C,22 °C,49 %,W,26 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-25,1:30 PM,33 °C,22 °C,52 %,W,28 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,1:00 PM,33 °C,22 °C,52 %,W,26 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,12:30 PM,34 °C,23 °C,52 %,W,24 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,12:00 PM,33 °C,22 °C,52 %,W,24 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,11:30 AM,33 °C,22 °C,52 %,W,22 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,11:00 AM,33 °C,23 °C,55 %,W,22 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,10:30 AM,32 °C,22 °C,55 %,W,19 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,10:00 AM,32 °C,22 °C,55 %,W,22 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,9:30 AM,31 °C,22 °C,58 %,W,20 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,9:00 AM,31 °C,22 °C,58 %,W,19 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,8:30 AM,30 °C,22 °C,62 %,W,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,8:00 AM,29 °C,22 °C,66 %,WSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,7:30 AM,29 °C,22 °C,66 %,WSW,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,7:00 AM,29 °C,22 °C,66 %,WSW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,6:30 AM,28 °C,21 °C,66 %,WSW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,6:00 AM,28 °C,21 °C,66 %,WSW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,5:30 AM,28 °C,22 °C,70 %,WSW,11 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,5:00 AM,28 °C,22 °C,70 %,WSW,13 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,4:30 AM,28 °C,22 °C,70 %,WSW,13 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,4:00 AM,28 °C,21 °C,66 %,WSW,15 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,3:30 AM,29 °C,21 °C,62 %,WSW,15 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,3:00 AM,29 °C,21 °C,62 %,W,17 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,2:30 AM,29 °C,22 °C,66 %,WSW,15 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,2:00 AM,29 °C,22 °C,66 %,WSW,15 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,1:30 AM,29 °C,22 °C,66 %,WSW,17 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,1:00 AM,29 °C,21 °C,62 %,WSW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,12:30 AM,30 °C,21 °C,58 %,WSW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-25,12:00 AM,30 °C,21 °C,58 %,WSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,11:30 PM,29 °C,23 °C,70 %,SSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,11:00 PM,29 °C,22 °C,66 %,SW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,10:30 PM,30 °C,22 °C,62 %,SW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,10:00 PM,30 °C,22 °C,62 %,WSW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,9:30 PM,30 °C,22 °C,62 %,SW,19 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,9:00 PM,30 °C,22 °C,62 %,WSW,15 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,8:30 PM,30 °C,22 °C,62 %,WSW,20 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,8:00 PM,31 °C,22 °C,58 %,WSW,20 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,7:30 PM,31 °C,22 °C,58 %,WSW,22 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,7:00 PM,31 °C,22 °C,58 %,WSW,19 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,6:30 PM,32 °C,22 °C,55 %,WSW,22 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,6:00 PM,33 °C,22 °C,52 %,W,19 km/h,-,1004.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,5:30 PM,33 °C,22 °C,52 %,W,22 km/h,-,1004.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,5:00 PM,33 °C,22 °C,52 %,WSW,24 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,4:30 PM,34 °C,22 °C,49 %,WSW,20 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,4:00 PM,34 °C,23 °C,52 %,W,22 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,3:30 PM,34 °C,23 °C,52 %,W,17 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,3:00 PM,34 °C,23 °C,52 %,WSW,17 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,2:30 PM,34 °C,23 °C,52 %,WSW,19 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,2:00 PM,33 °C,23 °C,55 %,W,22 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,1:30 PM,33 °C,23 °C,55 %,W,20 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,1:00 PM,33 °C,23 °C,55 %,W,24 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,12:30 PM,33 °C,23 °C,55 %,W,26 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,12:00 PM,33 °C,22 °C,52 %,W,22 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,11:30 AM,33 °C,23 °C,55 %,WSW,26 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,11:00 AM,32 °C,23 °C,59 %,WSW,26 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,10:30 AM,32 °C,23 °C,59 %,WSW,20 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,10:00 AM,31 °C,23 °C,62 %,WSW,20 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,9:30 AM,30 °C,23 °C,66 %,WSW,24 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,9:00 AM,30 °C,23 °C,66 %,WSW,17 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,8:30 AM,29 °C,23 °C,70 %,WSW,19 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,8:00 AM,28 °C,23 °C,74 %,WSW,19 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,7:30 AM,28 °C,23 °C,74 %,SW,15 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,7:00 AM,28 °C,23 °C,74 %,WSW,17 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-26,6:30 AM,28 °C,23 °C,74 %,WSW,15 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,6:00 AM,27 °C,23 °C,79 %,SW,13 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,5:30 AM,28 °C,23 °C,74 %,SW,19 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,5:00 AM,28 °C,23 °C,74 %,SW,15 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,4:30 AM,28 °C,23 °C,74 %,WSW,20 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,4:00 AM,28 °C,23 °C,74 %,WSW,17 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,3:30 AM,28 °C,23 °C,74 %,WSW,17 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,3:00 AM,28 °C,23 °C,74 %,WSW,11 km/h,-,1007.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-26,2:30 AM,28 °C,23 °C,74 %,SW,15 km/h,-,1007.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-26,2:00 AM,28 °C,23 °C,74 %,SW,11 km/h,-,1007.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-26,1:30 AM,28 °C,23 °C,74 %,SW,13 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-26,1:00 AM,29 °C,22 °C,66 %,SW,13 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-26,12:30 AM,29 °C,22 °C,66 %,WSW,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-26,12:00 AM,29 °C,22 °C,66 %,W,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,11:30 PM,29 °C,22 °C,66 %,WSW,19 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,11:00 PM,30 °C,22 °C,62 %,WSW,17 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,10:30 PM,30 °C,22 °C,62 %,WSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,10:00 PM,30 °C,22 °C,62 %,WSW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,9:30 PM,30 °C,22 °C,62 %,WSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,9:00 PM,30 °C,22 °C,62 %,WSW,17 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,8:30 PM,31 °C,22 °C,58 %,WSW,20 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,8:00 PM,31 °C,22 °C,58 %,WSW,19 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,7:30 PM,31 °C,22 °C,58 %,SW,22 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,7:00 PM,30 °C,24 °C,70 %,SW,17 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,6:30 PM,30 °C,24 °C,70 %,SSW,19 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-27,6:00 PM,31 °C,24 °C,66 %,SSW,19 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,5:30 PM,33 °C,22 °C,52 %,WSW,22 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,5:00 PM,32 °C,24 °C,62 %,SW,17 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,4:30 PM,32 °C,24 °C,62 %,SSW,20 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,4:00 PM,33 °C,23 °C,55 %,WSW,22 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,3:30 PM,33 °C,23 °C,55 %,W,17 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,3:00 PM,33 °C,23 °C,55 %,WSW,17 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,2:30 PM,33 °C,23 °C,55 %,WSW,19 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,2:00 PM,32 °C,24 °C,62 %,SW,17 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,1:30 PM,32 °C,24 °C,62 %,SW,22 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,1:00 PM,33 °C,24 °C,59 %,SW,17 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,12:30 PM,32 °C,24 °C,62 %,SSW,17 km/h,-,1007.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,12:00 PM,32 °C,24 °C,62 %,SSW,19 km/h,-,1007.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,11:30 AM,32 °C,24 °C,62 %,SSW,19 km/h,-,1008.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,11:00 AM,31 °C,24 °C,66 %,SSW,17 km/h,-,1008.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,10:30 AM,31 °C,24 °C,66 %,SSW,15 km/h,-,1008.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,10:00 AM,31 °C,24 °C,66 %,SSW,15 km/h,-,1008.64 hPa,-,Mostly Cloudy,wunderground.com
+VTBD,2026-08-27,9:30 AM,31 °C,24 °C,66 %,S,15 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,9:00 AM,30 °C,24 °C,70 %,S,15 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,8:30 AM,30 °C,24 °C,70 %,SSW,15 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,8:00 AM,29 °C,24 °C,74 %,SSW,13 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,7:30 AM,29 °C,24 °C,74 %,SSW,7 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,7:00 AM,28 °C,23 °C,74 %,SSW,7 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,6:30 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,6:00 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,5:30 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,5:00 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,4:30 AM,28 °C,23 °C,74 %,SSW,7 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,4:00 AM,29 °C,23 °C,70 %,WSW,9 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,3:30 AM,28 °C,23 °C,74 %,WSW,7 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,3:00 AM,28 °C,23 °C,74 %,SW,9 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,2:30 AM,28 °C,23 °C,74 %,SW,7 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,2:00 AM,28 °C,23 °C,74 %,SW,9 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,1:30 AM,28 °C,23 °C,74 %,SSW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,1:00 AM,29 °C,23 °C,70 %,SW,13 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-27,12:30 AM,28 °C,23 °C,74 %,SW,13 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-27,12:00 AM,28 °C,23 °C,74 %,SSW,13 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,11:30 PM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,11:00 PM,28 °C,27 °C,94 %,CALM,0 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,10:30 PM,28 °C,27 °C,94 %,CALM,0 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,10:00 PM,28 °C,26 °C,89 %,CALM,0 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,9:30 PM,28 °C,26 °C,89 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,9:00 PM,28 °C,27 °C,94 %,S,4 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,8:30 PM,28 °C,27 °C,94 %,VAR,2 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,8:00 PM,28 °C,27 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,7:30 PM,28 °C,26 °C,89 %,VAR,2 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,7:00 PM,28 °C,26 °C,89 %,SW,9 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,6:30 PM,26 °C,26 °C,100 %,SSW,7 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-28,6:00 PM,26 °C,25 °C,94 %,WNW,24 km/h,-,1005.64 hPa,-,Rain,wunderground.com
+VTBD,2026-08-28,5:30 PM,30 °C,25 °C,74 %,S,24 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,5:00 PM,31 °C,25 °C,70 %,S,22 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,4:30 PM,32 °C,25 °C,66 %,S,22 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,4:00 PM,32 °C,25 °C,66 %,S,24 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,3:30 PM,32 °C,25 °C,66 %,SSW,20 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,3:00 PM,33 °C,25 °C,63 %,SSW,19 km/h,-,1004.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,2:30 PM,33 °C,25 °C,63 %,SSW,11 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,2:00 PM,33 °C,24 °C,59 %,SW,13 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,1:30 PM,32 °C,24 °C,62 %,SSW,13 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,1:00 PM,33 °C,24 °C,59 %,WSW,13 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,12:30 PM,32 °C,24 °C,62 %,WSW,11 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,12:00 PM,32 °C,25 °C,66 %,SSW,15 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,11:30 AM,32 °C,24 °C,62 %,SW,13 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,11:00 AM,32 °C,24 °C,62 %,SSW,13 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,10:30 AM,32 °C,24 °C,62 %,SSW,15 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,10:00 AM,32 °C,24 °C,62 %,SSW,15 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-28,9:30 AM,31 °C,24 °C,66 %,S,15 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,9:00 AM,31 °C,24 °C,66 %,S,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,8:30 AM,30 °C,24 °C,70 %,S,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,8:00 AM,30 °C,24 °C,70 %,S,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,7:30 AM,29 °C,23 °C,70 %,SSW,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,7:00 AM,29 °C,23 °C,70 %,S,6 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,6:30 AM,28 °C,23 °C,74 %,S,7 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,6:00 AM,28 °C,22 °C,70 %,SSW,6 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,5:30 AM,28 °C,22 °C,70 %,SSW,7 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,5:00 AM,27 °C,22 °C,74 %,SSW,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,4:30 AM,27 °C,22 °C,74 %,SSW,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,4:00 AM,28 °C,22 °C,70 %,SW,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,3:30 AM,28 °C,22 °C,70 %,SW,11 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,3:00 AM,28 °C,22 °C,70 %,WSW,9 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,2:30 AM,28 °C,22 °C,70 %,SW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,2:00 AM,28 °C,22 °C,70 %,SW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,1:30 AM,29 °C,22 °C,66 %,WSW,11 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,1:00 AM,29 °C,22 °C,66 %,WSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,12:30 AM,29 °C,22 °C,66 %,WSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-28,12:00 AM,29 °C,22 °C,66 %,WSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,11:30 PM,27 °C,26 °C,94 %,ENE,6 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,11:00 PM,27 °C,26 °C,94 %,ENE,6 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,10:30 PM,27 °C,26 °C,94 %,ENE,4 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,10:00 PM,28 °C,26 °C,89 %,E,6 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,9:30 PM,28 °C,26 °C,89 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,9:00 PM,28 °C,26 °C,89 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,8:30 PM,28 °C,26 °C,89 %,VAR,4 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,8:00 PM,27 °C,26 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,7:30 PM,27 °C,26 °C,94 %,S,4 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,7:00 PM,27 °C,26 °C,94 %,S,7 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,6:30 PM,27 °C,25 °C,89 %,S,11 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,6:00 PM,27 °C,25 °C,89 %,S,9 km/h,-,1005.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,5:30 PM,27 °C,26 °C,94 %,S,11 km/h,-,1004.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,5:00 PM,26 °C,25 °C,94 %,S,11 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,4:30 PM,25 °C,25 °C,100 %,S,13 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,4:00 PM,25 °C,24 °C,94 %,S,11 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,3:30 PM,24 °C,23 °C,94 %,SSW,17 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,3:00 PM,26 °C,23 °C,83 %,WSW,44 km/h,-,1006.64 hPa,-,Heavy T-Storm / Windy,wunderground.com
+VTBD,2026-08-29,2:30 PM,31 °C,25 °C,70 %,S,19 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,2:00 PM,32 °C,24 °C,62 %,SSW,11 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,1:30 PM,33 °C,25 °C,63 %,SSW,13 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,1:00 PM,32 °C,24 °C,62 %,SW,13 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,12:30 PM,32 °C,25 °C,66 %,SSW,7 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,12:00 PM,32 °C,24 °C,62 %,SSW,9 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,11:30 AM,32 °C,25 °C,66 %,SSW,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,11:00 AM,31 °C,25 °C,70 %,SSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,10:30 AM,31 °C,25 °C,70 %,SSW,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,10:00 AM,31 °C,25 °C,70 %,SSW,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,9:30 AM,30 °C,25 °C,74 %,S,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,9:00 AM,30 °C,25 °C,74 %,S,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,8:30 AM,30 °C,25 °C,74 %,SSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,8:00 AM,29 °C,26 °C,84 %,SSW,7 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,7:30 AM,28 °C,26 °C,89 %,SSW,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,7:00 AM,28 °C,25 °C,84 %,S,9 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,6:30 AM,27 °C,25 °C,89 %,S,6 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,6:00 AM,27 °C,25 °C,89 %,S,6 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,5:30 AM,27 °C,25 °C,89 %,SSW,7 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,5:00 AM,27 °C,25 °C,89 %,SSW,7 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-29,4:30 AM,27 °C,25 °C,89 %,S,6 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-29,4:00 AM,27 °C,26 °C,94 %,SSW,7 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,3:30 AM,27 °C,26 °C,94 %,S,6 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,3:00 AM,27 °C,26 °C,94 %,S,4 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,2:30 AM,28 °C,27 °C,94 %,S,6 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,2:00 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,1:30 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,1:00 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,12:30 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-29,12:00 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,11:30 PM,26 °C,26 °C,100 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,11:00 PM,26 °C,26 °C,100 %,CALM,0 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,10:30 PM,26 °C,25 °C,94 %,CALM,0 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,10:00 PM,26 °C,25 °C,94 %,ENE,4 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,9:30 PM,26 °C,25 °C,94 %,NE,7 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,9:00 PM,27 °C,26 °C,94 %,NE,9 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,8:30 PM,27 °C,26 °C,94 %,NNE,7 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,8:00 PM,27 °C,26 °C,94 %,NE,7 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,7:30 PM,28 °C,26 °C,89 %,NE,6 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,7:00 PM,28 °C,26 °C,89 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,6:30 PM,28 °C,26 °C,89 %,S,7 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,6:00 PM,27 °C,26 °C,94 %,SW,9 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,5:30 PM,27 °C,26 °C,94 %,SSW,9 km/h,-,1005.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,5:00 PM,26 °C,24 °C,89 %,SSW,11 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,4:30 PM,25 °C,24 °C,94 %,WSW,22 km/h,-,1006.64 hPa,-,Rain,wunderground.com
+VTBD,2026-08-30,4:00 PM,30 °C,23 °C,66 %,SW,28 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,3:30 PM,33 °C,25 °C,63 %,S,11 km/h,-,1005.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,3:00 PM,33 °C,24 °C,59 %,SSW,11 km/h,-,1005.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-30,2:30 PM,33 °C,24 °C,59 %,SW,19 km/h,-,1006.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,2:00 PM,34 °C,24 °C,56 %,SW,15 km/h,-,1006.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,1:30 PM,33 °C,24 °C,59 %,SW,13 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,1:00 PM,33 °C,25 °C,63 %,WSW,15 km/h,-,1007.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,12:30 PM,32 °C,24 °C,62 %,SW,15 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,12:00 PM,33 °C,24 °C,59 %,SW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,11:30 AM,32 °C,24 °C,62 %,SW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,11:00 AM,32 °C,24 °C,62 %,SSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,10:30 AM,32 °C,25 °C,66 %,SSW,13 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,10:00 AM,31 °C,25 °C,70 %,SSW,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,9:30 AM,31 °C,25 °C,70 %,SSW,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,9:00 AM,30 °C,26 °C,79 %,SSW,9 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,8:30 AM,30 °C,26 °C,79 %,SSW,11 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,8:00 AM,29 °C,26 °C,84 %,S,6 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,7:30 AM,28 °C,26 °C,89 %,S,6 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,7:00 AM,27 °C,26 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,6:30 AM,27 °C,26 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,6:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,5:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,5:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,4:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,4:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,3:30 AM,26 °C,26 °C,100 %,ESE,2 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,3:00 AM,26 °C,26 °C,100 %,VAR,4 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,2:30 AM,26 °C,26 °C,100 %,SE,4 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,2:00 AM,26 °C,26 °C,100 %,ESE,4 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,1:30 AM,27 °C,26 °C,94 %,ESE,4 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-30,1:00 AM,27 °C,26 °C,94 %,ESE,4 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,12:30 AM,27 °C,26 °C,94 %,ENE,6 km/h,-,1008.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-30,12:00 AM,27 °C,26 °C,94 %,ENE,9 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,11:30 PM,27 °C,24 °C,84 %,W,9 km/h,-,1010.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,11:00 PM,27 °C,24 °C,84 %,W,7 km/h,-,1010.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,10:30 PM,27 °C,24 °C,84 %,WNW,7 km/h,-,1010.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,10:00 PM,27 °C,24 °C,84 %,W,7 km/h,-,1010.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,9:30 PM,27 °C,24 °C,84 %,WNW,6 km/h,-,1010.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,9:00 PM,27 °C,24 °C,84 %,WNW,7 km/h,-,1009.64 hPa,-,Partly Cloudy,wunderground.com
+VTBD,2026-08-31,8:30 PM,27 °C,25 °C,89 %,W,9 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,8:00 PM,27 °C,24 °C,84 %,WSW,9 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,7:30 PM,28 °C,24 °C,79 %,W,13 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,7:00 PM,27 °C,24 °C,84 %,WSW,11 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,6:30 PM,28 °C,24 °C,79 %,WSW,13 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,6:00 PM,28 °C,24 °C,79 %,W,19 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,5:30 PM,29 °C,24 °C,74 %,W,15 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,5:00 PM,30 °C,25 °C,74 %,W,11 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,4:30 PM,30 °C,25 °C,74 %,W,15 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,4:00 PM,30 °C,24 °C,70 %,W,17 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,3:30 PM,30 °C,24 °C,70 %,W,11 km/h,-,1006.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,3:00 PM,30 °C,24 °C,70 %,W,13 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,2:30 PM,30 °C,25 °C,74 %,W,11 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,2:00 PM,30 °C,24 °C,70 %,W,15 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,1:30 PM,30 °C,24 °C,70 %,W,15 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,1:00 PM,31 °C,24 °C,66 %,W,17 km/h,-,1007.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,12:30 PM,31 °C,24 °C,66 %,W,22 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,12:00 PM,31 °C,24 °C,66 %,W,17 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,11:30 AM,31 °C,24 °C,66 %,W,15 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,11:00 AM,31 °C,24 °C,66 %,W,15 km/h,-,1008.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,10:30 AM,31 °C,24 °C,66 %,WSW,15 km/h,-,1009.64 hPa,-,Light Rain,wunderground.com
+VTBD,2026-08-31,10:00 AM,31 °C,24 °C,66 %,SW,11 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,9:30 AM,31 °C,25 °C,70 %,SW,7 km/h,-,1009.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,9:00 AM,30 °C,27 °C,84 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,8:30 AM,29 °C,26 °C,84 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,8:00 AM,28 °C,26 °C,89 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,7:30 AM,28 °C,27 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,7:00 AM,27 °C,26 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,6:30 AM,27 °C,26 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,6:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,5:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,5:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,4:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,4:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,3:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,3:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,2:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,2:00 AM,26 °C,25 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,1:30 AM,26 °C,25 °C,94 %,CALM,0 km/h,-,1007.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,1:00 AM,26 °C,25 °C,94 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,12:30 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBD,2026-08-31,12:00 AM,26 °C,26 °C,100 %,CALM,0 km/h,-,1008.64 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,11:30 PM,29 °C,22 °C,66 %,W,9 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,11:00 PM,29 °C,22 °C,66 %,W,6 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,10:30 PM,29 °C,22 °C,66 %,WNW,7 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,10:00 PM,28 °C,22 °C,70 %,WNW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,9:30 PM,28 °C,21 °C,66 %,WNW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,9:00 PM,29 °C,21 °C,62 %,WNW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,8:30 PM,29 °C,21 °C,62 %,W,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,8:00 PM,29 °C,21 °C,62 %,W,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,7:30 PM,30 °C,21 °C,58 %,WNW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,7:00 PM,30 °C,23 °C,66 %,WNW,9 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,6:30 PM,30 °C,23 °C,66 %,SW,9 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,6:00 PM,30 °C,23 °C,66 %,WSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,5:30 PM,30 °C,23 °C,66 %,SW,17 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,5:00 PM,30 °C,23 °C,66 %,WSW,15 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,4:30 PM,29 °C,24 °C,74 %,SW,15 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,4:00 PM,31 °C,23 °C,62 %,SSW,17 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,3:30 PM,31 °C,22 °C,58 %,SW,26 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,3:00 PM,32 °C,22 °C,55 %,SW,19 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,2:30 PM,32 °C,22 °C,55 %,SSW,15 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,2:00 PM,31 °C,22 °C,58 %,SW,24 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,1:30 PM,31 °C,23 °C,62 %,SW,19 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-25,1:00 PM,32 °C,22 °C,55 %,SSW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,12:30 PM,33 °C,21 °C,49 %,WSW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,12:00 PM,33 °C,21 °C,49 %,W,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,11:30 AM,33 °C,21 °C,49 %,W,24 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,11:00 AM,33 °C,21 °C,49 %,W,15 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,10:30 AM,32 °C,21 °C,52 %,W,15 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-25,10:00 AM,31 °C,21 °C,55 %,W,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,9:30 AM,31 °C,21 °C,55 %,W,19 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,9:00 AM,31 °C,21 °C,55 %,W,15 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,8:30 AM,30 °C,21 °C,58 %,W,15 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,8:00 AM,30 °C,22 °C,62 %,WSW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,7:30 AM,29 °C,22 °C,66 %,WSW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,7:00 AM,28 °C,21 °C,66 %,WSW,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,6:30 AM,28 °C,21 °C,66 %,SW,7 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,6:00 AM,28 °C,21 °C,66 %,SW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,5:30 AM,28 °C,21 °C,66 %,WSW,7 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,5:00 AM,28 °C,21 °C,66 %,WSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,4:30 AM,28 °C,21 °C,66 %,WSW,7 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,4:00 AM,28 °C,21 °C,66 %,W,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,3:30 AM,28 °C,21 °C,66 %,W,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,3:00 AM,29 °C,21 °C,62 %,WSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,2:30 AM,29 °C,21 °C,62 %,WSW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,2:00 AM,29 °C,21 °C,62 %,W,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,1:30 AM,29 °C,21 °C,62 %,W,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,1:00 AM,29 °C,21 °C,62 %,WSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,12:30 AM,29 °C,21 °C,62 %,WSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-25,12:00 AM,30 °C,20 °C,55 %,WSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,11:30 PM,29 °C,22 °C,66 %,SW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,11:00 PM,29 °C,23 °C,70 %,SSW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,10:30 PM,29 °C,23 °C,70 %,SSW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,10:00 PM,30 °C,23 °C,66 %,SSW,15 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,9:30 PM,30 °C,23 °C,66 %,SW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,9:00 PM,30 °C,23 °C,66 %,SSW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,8:30 PM,30 °C,23 °C,66 %,SW,15 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,8:00 PM,30 °C,23 °C,66 %,SW,20 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,7:30 PM,30 °C,23 °C,66 %,SW,20 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,7:00 PM,31 °C,23 °C,62 %,SW,24 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,6:30 PM,31 °C,23 °C,62 %,SSW,20 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,6:00 PM,31 °C,23 °C,62 %,SSW,20 km/h,-,1004.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,5:30 PM,31 °C,23 °C,62 %,SSW,22 km/h,-,1004.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,5:00 PM,31 °C,23 °C,62 %,SSW,26 km/h,-,1004.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,4:30 PM,31 °C,23 °C,62 %,SSW,22 km/h,-,1004.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,4:00 PM,32 °C,23 °C,59 %,SSW,24 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,3:30 PM,32 °C,23 °C,59 %,SSW,24 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,3:00 PM,32 °C,23 °C,59 %,SW,17 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,2:30 PM,32 °C,24 °C,62 %,SW,19 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,2:00 PM,32 °C,23 °C,59 %,SW,22 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,1:30 PM,32 °C,23 °C,59 %,SW,26 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,1:00 PM,31 °C,23 °C,62 %,SSW,28 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,12:30 PM,32 °C,23 °C,59 %,SW,22 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,12:00 PM,32 °C,23 °C,59 %,SSW,20 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,11:30 AM,32 °C,22 °C,55 %,SW,22 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,11:00 AM,32 °C,22 °C,55 %,W,20 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,10:30 AM,31 °C,22 °C,58 %,W,22 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,10:00 AM,31 °C,22 °C,58 %,WSW,19 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,9:30 AM,30 °C,23 °C,66 %,WSW,20 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,9:00 AM,30 °C,23 °C,66 %,W,15 km/h,-,1008.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,8:30 AM,29 °C,23 °C,70 %,SW,17 km/h,-,1008.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,8:00 AM,29 °C,23 °C,70 %,SW,17 km/h,-,1008.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,7:30 AM,28 °C,22 °C,70 %,WSW,11 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,7:00 AM,28 °C,23 °C,74 %,WSW,11 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,6:30 AM,28 °C,23 °C,74 %,WSW,13 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,6:00 AM,28 °C,23 °C,74 %,SW,15 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,5:30 AM,28 °C,22 °C,70 %,SW,17 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,5:00 AM,28 °C,23 °C,74 %,SW,15 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,4:30 AM,29 °C,22 °C,66 %,WSW,15 km/h,-,1006.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,4:00 AM,28 °C,22 °C,70 %,W,11 km/h,-,1006.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,3:30 AM,29 °C,22 °C,66 %,W,11 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,3:00 AM,29 °C,22 °C,66 %,WSW,13 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-26,2:30 AM,29 °C,22 °C,66 %,W,11 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,2:00 AM,29 °C,22 °C,66 %,WSW,13 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,1:30 AM,29 °C,22 °C,66 %,WSW,9 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,1:00 AM,29 °C,22 °C,66 %,W,11 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-26,12:30 AM,29 °C,22 °C,66 %,WSW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-26,12:00 AM,29 °C,22 °C,66 %,W,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,11:30 PM,30 °C,22 °C,62 %,W,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,11:00 PM,30 °C,21 °C,58 %,WSW,13 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,10:30 PM,30 °C,22 °C,62 %,WSW,13 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,10:00 PM,30 °C,22 °C,62 %,WSW,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,9:30 PM,30 °C,22 °C,62 %,WSW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,9:00 PM,31 °C,22 °C,58 %,W,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,8:30 PM,31 °C,23 °C,62 %,SW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,8:00 PM,30 °C,24 °C,70 %,SSW,13 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,7:30 PM,30 °C,25 °C,74 %,SSW,15 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,7:00 PM,30 °C,25 °C,74 %,S,20 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,6:30 PM,31 °C,24 °C,66 %,SSW,24 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,6:00 PM,30 °C,24 °C,70 %,SSW,26 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,5:30 PM,30 °C,24 °C,70 %,SSW,28 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,5:00 PM,32 °C,24 °C,62 %,SSW,24 km/h,-,1004.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,4:30 PM,32 °C,23 °C,59 %,SW,22 km/h,-,1004.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,4:00 PM,32 °C,24 °C,62 %,SSW,22 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,3:30 PM,32 °C,24 °C,62 %,SSW,24 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-27,3:00 PM,32 °C,23 °C,59 %,SSW,26 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,2:30 PM,32 °C,23 °C,59 %,SW,24 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,2:00 PM,32 °C,23 °C,59 %,SW,24 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,1:30 PM,32 °C,24 °C,62 %,SSW,28 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,1:00 PM,31 °C,24 °C,66 %,SW,24 km/h,-,1006.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-27,12:30 PM,31 °C,23 °C,62 %,SSW,28 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,12:00 PM,31 °C,24 °C,66 %,SSW,26 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,11:30 AM,31 °C,25 °C,70 %,SSW,26 km/h,-,1008.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-27,11:00 AM,31 °C,24 °C,66 %,SSW,26 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,10:30 AM,30 °C,23 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,10:00 AM,30 °C,23 °C,66 %,SSW,24 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,9:30 AM,30 °C,23 °C,66 %,SSW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,9:00 AM,30 °C,23 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,8:30 AM,30 °C,23 °C,66 %,SSW,24 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-27,8:00 AM,30 °C,23 °C,66 %,SSW,22 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,7:30 AM,29 °C,24 °C,74 %,SSW,22 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,7:00 AM,29 °C,23 °C,70 %,SSW,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,6:30 AM,28 °C,24 °C,79 %,SSW,17 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,6:00 AM,28 °C,23 °C,74 %,SSW,15 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,5:30 AM,29 °C,24 °C,74 %,SSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,5:00 AM,29 °C,24 °C,74 %,SSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,4:30 AM,29 °C,23 °C,70 %,SW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,4:00 AM,29 °C,23 °C,70 %,SW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,3:30 AM,29 °C,23 °C,70 %,SW,13 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,3:00 AM,28 °C,23 °C,74 %,SW,9 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,2:30 AM,29 °C,23 °C,70 %,SW,9 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,2:00 AM,29 °C,23 °C,70 %,SSW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,1:30 AM,29 °C,23 °C,70 %,SW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,1:00 AM,29 °C,23 °C,70 %,SW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,12:30 AM,29 °C,23 °C,70 %,SSW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-27,12:00 AM,29 °C,23 °C,70 %,SSW,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,11:30 PM,29 °C,24 °C,74 %,SSW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,11:00 PM,29 °C,24 °C,74 %,SW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,10:30 PM,29 °C,25 °C,79 %,SW,13 km/h,-,1009.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-28,10:00 PM,30 °C,25 °C,74 %,SW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,9:30 PM,30 °C,25 °C,74 %,SW,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,9:00 PM,29 °C,25 °C,79 %,SSW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,8:30 PM,29 °C,25 °C,79 %,SW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,8:00 PM,29 °C,26 °C,84 %,SSW,15 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,7:30 PM,29 °C,24 °C,74 %,SSW,15 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,7:00 PM,28 °C,25 °C,84 %,SSW,19 km/h,-,1005.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-28,6:30 PM,30 °C,25 °C,74 %,SSW,22 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-28,6:00 PM,29 °C,25 °C,79 %,S,26 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-28,5:30 PM,30 °C,25 °C,74 %,S,30 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,5:00 PM,30 °C,24 °C,70 %,S,31 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,4:30 PM,31 °C,25 °C,70 %,S,33 km/h,-,1005.76 hPa,-,Fair / Windy,wunderground.com
+VTBS,2026-08-28,4:00 PM,31 °C,24 °C,66 %,S,30 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,3:30 PM,31 °C,24 °C,66 %,S,28 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-28,3:00 PM,32 °C,25 °C,66 %,S,30 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,2:30 PM,32 °C,24 °C,62 %,S,30 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,2:00 PM,33 °C,24 °C,59 %,SSW,22 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,1:30 PM,32 °C,24 °C,62 %,SSW,24 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,1:00 PM,32 °C,24 °C,62 %,SSW,26 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,12:30 PM,32 °C,24 °C,62 %,SSW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,12:00 PM,32 °C,25 °C,66 %,S,20 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,11:30 AM,31 °C,24 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,11:00 AM,31 °C,24 °C,66 %,SSW,22 km/h,-,1009.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,10:30 AM,31 °C,24 °C,66 %,SSW,24 km/h,-,1009.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,10:00 AM,30 °C,24 °C,70 %,S,24 km/h,-,1009.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-28,9:30 AM,30 °C,24 °C,70 %,S,22 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,9:00 AM,30 °C,24 °C,70 %,SSW,22 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,8:30 AM,30 °C,23 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,8:00 AM,29 °C,23 °C,70 %,SSW,20 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,7:30 AM,29 °C,24 °C,74 %,S,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,7:00 AM,29 °C,23 °C,70 %,S,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,6:30 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,6:00 AM,28 °C,22 °C,70 %,SSW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,5:30 AM,29 °C,23 °C,70 %,SSW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,5:00 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,4:30 AM,28 °C,23 °C,74 %,SSW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,4:00 AM,29 °C,22 °C,66 %,SW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,3:30 AM,29 °C,22 °C,66 %,SW,11 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,3:00 AM,29 °C,22 °C,66 %,SW,9 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,2:30 AM,29 °C,22 °C,66 %,SW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,2:00 AM,29 °C,22 °C,66 %,SW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,1:30 AM,29 °C,23 °C,70 %,SW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,1:00 AM,29 °C,23 °C,70 %,SW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,12:30 AM,29 °C,22 °C,66 %,SW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-28,12:00 AM,29 °C,21 °C,62 %,W,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,11:30 PM,28 °C,24 °C,79 %,SSW,6 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,11:00 PM,28 °C,24 °C,79 %,SW,7 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,10:30 PM,28 °C,24 °C,79 %,SW,6 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,10:00 PM,28 °C,25 °C,84 %,SSW,7 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,9:30 PM,28 °C,26 °C,89 %,SSW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,9:00 PM,28 °C,27 °C,94 %,SSW,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,8:30 PM,28 °C,27 °C,94 %,SSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,8:00 PM,28 °C,28 °C,100 %,SSW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,7:30 PM,28 °C,28 °C,100 %,SSW,13 km/h,-,1007.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-29,7:00 PM,28 °C,28 °C,100 %,S,20 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-29,6:30 PM,27 °C,27 °C,100 %,S,17 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-29,6:00 PM,27 °C,27 °C,100 %,S,20 km/h,-,1005.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-29,5:30 PM,27 °C,27 °C,100 %,SSW,17 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,5:00 PM,27 °C,26 °C,94 %,S,15 km/h,-,1005.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,4:30 PM,27 °C,25 °C,89 %,S,17 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-29,4:00 PM,27 °C,26 °C,94 %,SSW,15 km/h,-,1006.76 hPa,-,Light Rain with Thunder,wunderground.com
+VTBS,2026-08-29,3:30 PM,28 °C,26 °C,89 %,WSW,20 km/h,-,1006.76 hPa,-,Light Rain with Thunder,wunderground.com
+VTBS,2026-08-29,3:00 PM,31 °C,24 °C,66 %,SSW,31 km/h,-,1005.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-29,2:30 PM,32 °C,23 °C,59 %,S,26 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,2:00 PM,32 °C,24 °C,62 %,SSW,26 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,1:30 PM,32 °C,23 °C,59 %,SSW,22 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,1:00 PM,32 °C,24 °C,62 %,SSW,22 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,12:30 PM,32 °C,23 °C,59 %,SW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,12:00 PM,32 °C,24 °C,62 %,SSW,19 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,11:30 AM,32 °C,24 °C,62 %,SSW,19 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,11:00 AM,31 °C,24 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,10:30 AM,31 °C,25 °C,70 %,SSW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,10:00 AM,31 °C,24 °C,66 %,SSW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,9:30 AM,30 °C,24 °C,70 %,SSW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,9:00 AM,30 °C,24 °C,70 %,SSW,22 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,8:30 AM,29 °C,25 °C,79 %,SSW,24 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,8:00 AM,29 °C,25 °C,79 %,SSW,20 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,7:30 AM,29 °C,25 °C,79 %,S,20 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,7:00 AM,29 °C,25 °C,79 %,SSW,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,6:30 AM,28 °C,25 °C,84 %,SSW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,6:00 AM,28 °C,25 °C,84 %,S,19 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,5:30 AM,28 °C,24 °C,79 %,SSW,20 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,5:00 AM,28 °C,24 °C,79 %,SSW,19 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,4:30 AM,28 °C,24 °C,79 %,SSW,15 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,4:00 AM,28 °C,24 °C,79 %,SSW,17 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,3:30 AM,28 °C,24 °C,79 %,SSW,15 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,3:00 AM,29 °C,24 °C,74 %,SSW,17 km/h,-,1007.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-29,2:30 AM,29 °C,24 °C,74 %,SW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,2:00 AM,29 °C,24 °C,74 %,SSW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,1:30 AM,29 °C,24 °C,74 %,SSW,15 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,1:00 AM,29 °C,24 °C,74 %,SSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,12:30 AM,29 °C,24 °C,74 %,SSW,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-29,12:00 AM,29 °C,24 °C,74 %,SW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,11:30 PM,27 °C,26 °C,94 %,E,6 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,11:00 PM,27 °C,27 °C,100 %,E,6 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,10:30 PM,27 °C,27 °C,100 %,VAR,4 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,10:00 PM,27 °C,26 °C,94 %,NNE,9 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,9:30 PM,27 °C,26 °C,94 %,NNE,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,9:00 PM,28 °C,27 °C,94 %,NNE,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,8:30 PM,29 °C,27 °C,89 %,VAR,2 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,8:00 PM,29 °C,27 °C,89 %,VAR,4 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,7:30 PM,29 °C,27 °C,89 %,VAR,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,7:00 PM,29 °C,27 °C,89 %,SSW,7 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,6:30 PM,29 °C,27 °C,89 %,SSW,6 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,6:00 PM,29 °C,27 °C,89 %,SSW,15 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,5:30 PM,29 °C,26 °C,84 %,SW,11 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,5:00 PM,30 °C,25 °C,74 %,SSW,22 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,4:30 PM,31 °C,24 °C,66 %,SSW,24 km/h,-,1005.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-30,4:00 PM,31 °C,24 °C,66 %,S,26 km/h,-,1005.76 hPa,-,Showers in the Vicinity,wunderground.com
+VTBS,2026-08-30,3:30 PM,32 °C,24 °C,62 %,S,26 km/h,-,1005.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,3:00 PM,32 °C,24 °C,62 %,S,26 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,2:30 PM,32 °C,25 °C,66 %,S,22 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,2:00 PM,32 °C,24 °C,62 %,S,20 km/h,-,1006.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,1:30 PM,32 °C,23 °C,59 %,SSW,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,1:00 PM,32 °C,22 °C,55 %,SW,19 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,12:30 PM,32 °C,22 °C,55 %,SW,19 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,12:00 PM,32 °C,23 °C,59 %,SSW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,11:30 AM,32 °C,23 °C,59 %,SSW,19 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,11:00 AM,31 °C,23 °C,62 %,SSW,19 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,10:30 AM,31 °C,23 °C,62 %,SW,20 km/h,-,1009.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,10:00 AM,31 °C,24 °C,66 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,9:30 AM,31 °C,25 °C,70 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,9:00 AM,31 °C,25 °C,70 %,SW,20 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,8:30 AM,30 °C,26 °C,79 %,SSW,22 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-30,8:00 AM,30 °C,26 °C,79 %,SSW,19 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,7:30 AM,29 °C,27 °C,89 %,SSW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,7:00 AM,28 °C,27 °C,94 %,SSW,15 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,6:30 AM,28 °C,26 °C,89 %,SSW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,6:00 AM,28 °C,26 °C,89 %,SSW,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,5:30 AM,28 °C,26 °C,89 %,SSW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,5:00 AM,28 °C,26 °C,89 %,SSW,13 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,4:30 AM,27 °C,26 °C,94 %,SSW,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,4:00 AM,28 °C,26 °C,89 %,S,11 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,3:30 AM,28 °C,27 °C,94 %,SSW,7 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,3:00 AM,28 °C,26 °C,89 %,SSW,7 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,2:30 AM,28 °C,25 °C,84 %,S,9 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,2:00 AM,28 °C,25 °C,84 %,S,9 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,1:30 AM,28 °C,24 °C,79 %,S,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,1:00 AM,28 °C,25 °C,84 %,SSW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,12:30 AM,28 °C,25 °C,84 %,VAR,4 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-30,12:00 AM,28 °C,25 °C,84 %,CALM,0 km/h,-,1009.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,11:30 PM,26 °C,26 °C,100 %,CALM,0 km/h,-,1009.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-31,11:00 PM,27 °C,26 °C,94 %,N,4 km/h,-,1010.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-31,10:30 PM,26 °C,26 °C,100 %,N,6 km/h,-,1010.76 hPa,-,Mostly Cloudy,wunderground.com
+VTBS,2026-08-31,10:00 PM,26 °C,26 °C,100 %,NNE,6 km/h,-,1010.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,9:30 PM,26 °C,26 °C,100 %,N,4 km/h,-,1010.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,9:00 PM,26 °C,26 °C,100 %,CALM,0 km/h,-,1009.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,8:30 PM,26 °C,26 °C,100 %,CALM,0 km/h,-,1009.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,8:00 PM,26 °C,26 °C,100 %,SW,6 km/h,-,1008.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,7:30 PM,26 °C,26 °C,100 %,SSW,11 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,7:00 PM,26 °C,26 °C,100 %,SSW,9 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,6:30 PM,26 °C,26 °C,100 %,SW,7 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,6:00 PM,25 °C,24 °C,94 %,SW,11 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,5:30 PM,25 °C,24 °C,94 %,SW,7 km/h,-,1006.76 hPa,-,Light Rain with Thunder,wunderground.com
+VTBS,2026-08-31,5:00 PM,23 °C,23 °C,100 %,SW,20 km/h,-,1007.76 hPa,-,Heavy Rain,wunderground.com
+VTBS,2026-08-31,4:30 PM,30 °C,23 °C,66 %,WSW,15 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,4:00 PM,30 °C,23 °C,66 %,W,13 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,3:30 PM,30 °C,23 °C,66 %,W,15 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,3:00 PM,30 °C,23 °C,66 %,WSW,17 km/h,-,1006.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,2:30 PM,30 °C,24 °C,70 %,WSW,15 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,2:00 PM,31 °C,23 °C,62 %,W,19 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,1:30 PM,31 °C,22 °C,58 %,W,19 km/h,-,1006.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,1:00 PM,32 °C,23 °C,59 %,W,15 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,12:30 PM,32 °C,23 °C,59 %,W,17 km/h,-,1007.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,12:00 PM,31 °C,23 °C,62 %,W,15 km/h,-,1008.76 hPa,-,Light Rain,wunderground.com
+VTBS,2026-08-31,11:30 AM,32 °C,23 °C,59 %,WSW,17 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,11:00 AM,32 °C,22 °C,55 %,WSW,17 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,10:30 AM,32 °C,22 °C,55 %,WSW,15 km/h,-,1008.76 hPa,-,Partly Cloudy,wunderground.com
+VTBS,2026-08-31,10:00 AM,31 °C,23 °C,62 %,SW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,9:30 AM,30 °C,24 °C,70 %,SW,17 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,9:00 AM,30 °C,24 °C,70 %,SSW,13 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,8:30 AM,30 °C,25 °C,74 %,SW,11 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,8:00 AM,29 °C,26 °C,84 %,SSW,7 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,7:30 AM,29 °C,27 °C,89 %,SSW,6 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,7:00 AM,28 °C,28 °C,100 %,VAR,2 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,6:30 AM,28 °C,28 °C,100 %,SSW,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,6:00 AM,28 °C,28 °C,100 %,CALM,0 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,5:30 AM,28 °C,28 °C,100 %,ESE,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,5:00 AM,28 °C,28 °C,100 %,VAR,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,4:30 AM,27 °C,27 °C,100 %,VAR,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,4:00 AM,27 °C,27 °C,100 %,VAR,4 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,3:30 AM,28 °C,28 °C,100 %,SSE,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,3:00 AM,27 °C,27 °C,100 %,E,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,2:30 AM,27 °C,27 °C,100 %,ESE,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,2:00 AM,27 °C,26 °C,94 %,ESE,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,1:30 AM,27 °C,27 °C,100 %,ESE,6 km/h,-,1007.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,1:00 AM,27 °C,27 °C,100 %,ESE,6 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,12:30 AM,27 °C,27 °C,100 %,ESE,6 km/h,-,1008.76 hPa,-,Fair,wunderground.com
+VTBS,2026-08-31,12:00 AM,27 °C,26 °C,94 %,E,6 km/h,-,1008.76 hPa,-,Fair,wunderground.com

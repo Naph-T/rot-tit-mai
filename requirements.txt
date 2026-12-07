@@ -1,0 +1,10 @@
+# What the dashboard needs to run (this is what Streamlit Cloud installs).
+# To re-run the whole pipeline (YOLO counting, weather scraping) use requirements-full.txt instead.
+pandas>=2.1
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+pykalman>=0.10
+streamlit>=1.50
+plotly>=5.24
+pillow>=10
